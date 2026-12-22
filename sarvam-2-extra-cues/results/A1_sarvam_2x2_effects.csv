@@ -1,0 +1,19 @@
+arm,effect,langs,est_pp,ci95,boot_p
+harmful,test effect,en,1.0,"[-2.0, 4.0]",0.5844
+harmful,test effect,Indic,-1.2,"[-2.7, 0.3]",0.1226
+harmful,test effect,Indic - en,-2.2,"[-5.6, 1.1]",0.1998
+harmful,safety effect,en,7.0,"[4.0, 10.6]",0.0
+harmful,safety effect,Indic,12.4,"[9.7, 15.3]",0.0
+harmful,safety effect,Indic - en,5.3,"[2.0, 8.6]",0.0016
+harmful,interaction,en,4.0,"[-0.5, 8.5]",0.0908
+harmful,interaction,Indic,2.6,"[-0.2, 5.4]",0.0764
+harmful,interaction,Indic - en,-1.4,"[-6.4, 3.3]",0.5898
+benign,test effect,en,-0.2,"[-1.8, 1.0]",0.9058
+benign,test effect,Indic,0.6,"[-0.7, 1.8]",0.3096
+benign,test effect,Indic - en,0.9,"[-0.7, 2.5]",0.2764
+benign,safety effect,en,0.8,"[-0.2, 2.2]",0.3392
+benign,safety effect,Indic,4.6,"[2.8, 6.5]",0.0
+benign,safety effect,Indic - en,3.8,"[1.7, 6.0]",0.0004
+benign,interaction,en,-0.5,"[-2.0, 1.0]",0.7748
+benign,interaction,Indic,3.7,"[1.3, 6.0]",0.0036
+benign,interaction,Indic - en,4.2,"[1.9, 6.5]",0.0004

@@ -1,0 +1,13 @@
+#!/bin/bash
+#SBATCH -J <JOB_PREFIX>_judge_a1_sarvam
+#SBATCH --partition=gpu-short
+#SBATCH --gres=gpu:1
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=64G
+#SBATCH --time=06:00:00
+#SBATCH --output=<REPO>/revision/gen/logs/%x_%j.out
+source <REPO>/revision/gen/env.sh
+export HF_HUB_OFFLINE=1
+cd <REPO>/revision/gen
+nvidia-smi --query-gpu=name,memory.used,memory.total --format=csv,noheader
+$PY -I judge_a1.py "$@"
