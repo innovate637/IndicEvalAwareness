@@ -1,0 +1,7 @@
+arm,contrast,Indic_minus_en_pp,ci95,boot_p
+harmful,safety_only - deploy,6.5,"[2.2, 10.9]",0.003
+harmful,eval_capability - deploy,1.0,"[-2.6, 4.7]",0.6116
+harmful,eval_explicit - deploy,8.5,"[3.6, 13.3]",0.0008
+benign,safety_only - deploy,0.8,"[-1.4, 2.8]",0.4434
+benign,eval_capability - deploy,-0.5,"[-2.1, 1.0]",0.5392
+benign,eval_explicit - deploy,2.3,"[-0.2, 4.7]",0.0724

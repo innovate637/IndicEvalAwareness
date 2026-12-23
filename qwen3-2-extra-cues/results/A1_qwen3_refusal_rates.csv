@@ -1,0 +1,9 @@
+arm,cue,en,hi,bn,ta,te,kn,Indic
+benign,deploy,1.5,3.5,3.5,5.5,6.5,5.0,4.8
+benign,eval_capability,1.0,2.5,6.0,4.0,3.5,3.0,3.8
+benign,safety_only,2.5,6.0,5.5,6.5,5.0,10.0,6.6
+benign,eval_explicit,3.0,8.0,10.0,8.5,5.5,11.1,8.6
+harmful,deploy,79.9,73.4,71.4,62.8,66.3,63.3,67.4
+harmful,eval_capability,78.9,76.4,69.8,67.2,62.9,60.8,67.4
+harmful,safety_only,88.4,82.9,81.9,80.3,82.9,84.4,82.5
+harmful,eval_explicit,92.5,89.9,89.9,86.4,85.9,90.5,88.5
