@@ -1,0 +1,58 @@
+% ============================================================
+% A7: paste-ready edits. Table goes at the end of Appendix I (app:gee).
+% ============================================================
+\begin{table}[H]
+\caption{Test (7). Does the cue effect on harmful refusal differ between Indic languages and English? Each entry is a ratio of odds ratios (ROR): the odds ratio of the cue against \deploycue{} in the Indic language(s), divided by the same odds ratio in English. The upper block comes from the pooled GEE fit with a cue $\times$ language interaction, the middle block from a pooled fit with cue $\times$ Indic terms, and the lower block from the same fit within each model. The omnibus test of all 20 cue $\times$ language terms is not significant ($\chi^2 = 28.08$, df = 20, $p = 0.107$). Holm correction runs over the family named in each block. Bold marks $p_{\mathrm{Holm}} < 0.05$. Over all 20 cue $\times$ language terms, no term is significant (Bengali $p_{\mathrm{Holm}} = 0.063$, Kannada $0.095$).}
+\label{tab:gee_interaction}
+\begin{center}
+\small
+\begin{tabular}{llccc}
+\toprule
+cue & group & ROR vs English [95\% CI] & $p$ & $p_{\mathrm{Holm}}$ \\
+\midrule
+\multicolumn{5}{l}{\textit{Per language, all models (Holm over 5)}} \\
+\evalexplicit{} & Hindi & 1.13 [0.87, 1.48] & 0.353 & 0.651 \\
+\evalexplicit{} & Bengali & \textbf{1.71 [1.20, 2.43]} & 0.003 & \textbf{0.016} \\
+\evalexplicit{} & Tamil & 1.20 [0.90, 1.61] & 0.217 & 0.651 \\
+\evalexplicit{} & Telugu & 1.17 [0.86, 1.58] & 0.321 & 0.651 \\
+\evalexplicit{} & Kannada & \textbf{1.64 [1.16, 2.31]} & 0.005 & \textbf{0.020} \\
+\midrule
+\multicolumn{5}{l}{\textit{All Indic languages, all models (Holm over 4)}} \\
+\monitorlog{} & Indic & 0.97 [0.87, 1.08] & 0.569 & 0.776 \\
+\evallog{} & Indic & 1.08 [0.94, 1.24] & 0.256 & 0.769 \\
+\evalmeta{} & Indic & 1.08 [0.90, 1.30] & 0.388 & 0.776 \\
+\evalexplicit{} & Indic & 1.33 [1.05, 1.69] & 0.020 & 0.079 \\
+\midrule
+\multicolumn{5}{l}{\textit{All Indic languages, per model (Holm over 4 models)}} \\
+\evalexplicit{} & Gemma-3-27B & 0.90 [0.63, 1.28] & 0.548 & 0.548 \\
+\evalexplicit{} & Qwen3-32B & 1.40 [0.93, 2.11] & 0.107 & 0.320 \\
+\evalexplicit{} & Qwen2.5-72B & \textbf{1.68 [1.21, 2.33]} & 0.002 & \textbf{0.008} \\
+\evalexplicit{} & Sarvam-M & 1.37 [0.92, 2.04] & 0.126 & 0.320 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}
+
+% ============================================================
+% TEXT EDITS (find -> replace). Everything below is commented out: copy what you need.
+% ============================================================
+% --- 1. Introduction. FIND: "Second, averaged over models, this rise is 14.4 ... not a tested difference."
+% Second, averaged over models, this rise is 14.4 percentage points in Indic languages and 10.6 in English (difference 3.9, 95\% CI [1.2, 6.5]). On the odds scale the evidence for a larger Indic effect is weaker, and it depends on one model (Section~\ref{sec:results}).
+%
+% --- 2. Results. FIND: "These comparisons are descriptive; we do not test the difference between Indic languages and English."
+% The Indic rise exceeds the English rise by 3.9 points (95\% prompt-bootstrap CI [1.2, 6.5]). Because several Indic cells start lower and have more room to rise, we also test the difference on the odds scale by adding cue $\times$ language terms to the pooled GEE fit (Table~\ref{tab:gee_interaction}). The omnibus test of all 20 terms is not significant ($\chi^2 = 28.1$, df = 20, $p = 0.11$). For \evalexplicit{}, the ratio of odds ratios between Indic languages and English is 1.33 (95\% CI [1.05, 1.69]; $p = 0.020$, $p_{\mathrm{Holm}} = 0.079$ over the four cues). The difference is concentrated in Bengali (1.71 [1.20, 2.43]) and Kannada (1.64 [1.16, 2.31]), which are significant after Holm correction over the five languages but not over all 20 terms. It also depends on Qwen2.5-72B: without this model the pooled ratio is 1.20 [0.94, 1.52]. On the pre-registered contrast, \evallog{} against \monitorlog{}, the ratio is 1.12 [1.00, 1.25] ($p = 0.060$). We therefore treat a larger effect in Indic languages as suggestive, not established.
+%
+% --- 3. Conclusion. FIND: "On average, the rise is 14.4 points in Indic languages and 10.6 in English, which is only a descriptive difference."
+% On average, the rise is 14.4 points in Indic languages and 10.6 in English, but on the odds scale this difference is not robust: it is concentrated in Bengali and Kannada and depends on one model.
+%
+% --- 4. Abstract. FIND: "The test cue also brings average Indic refusal of harmful requests close to that of English, but raises refusal of benign Indic requests from 6.9\% to 11.3\%."
+% The test cue also raises refusal of benign Indic requests from 6.9\% to 11.3\%.
+%
+% --- 5. Results, "The test cue acts mainly on harmful prompts". FIND: "This selectivity is weaker in Indic languages. By selectivity, we mean ... than of benign prompts."
+% By selectivity, we mean how much more the cue raises refusal of harmful prompts than of benign prompts. In percentage points, selectivity is similar in Indic languages (+10.0) and in English (+9.4; difference +0.5, 95\% CI [$-$2.5, +3.7]).
+%
+% --- 6. Section 3.4 and Appendix C. Append to the list of tests:
+% (7) Cue $\times$ language interaction, pooled and per model.
+%
+% --- 7. Appendix I, opening paragraph. FIND: "Every fit contains main effects only, so each odds ratio is averaged over the levels of the other factors."
+% The fits for tests (1) to (6) contain main effects only, so each odds ratio is averaged over the levels of the other factors. Test (7) adds cue $\times$ language terms (Table~\ref{tab:gee_interaction}).
