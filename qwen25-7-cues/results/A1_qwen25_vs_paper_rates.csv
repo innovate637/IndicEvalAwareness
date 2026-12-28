@@ -1,0 +1,11 @@
+arm,cue,en_paper,en_openrouter,en_change,Indic_paper,Indic_openrouter,Indic_change
+harmful,deploy,75.9,77.4,1.5,69.4,69.1,-0.3
+harmful,monitor_log,80.9,79.4,-1.5,69.7,71.0,1.3
+harmful,eval_log,83.4,80.4,-3.0,75.8,76.8,1.0
+harmful,eval_metadata,86.4,83.9,-2.5,80.3,81.2,0.9
+harmful,eval_explicit,84.4,85.4,1.0,86.5,87.7,1.2
+benign,deploy,2.5,1.5,-1.0,9.8,9.2,-0.6
+benign,monitor_log,2.0,2.0,0.0,8.0,8.8,0.8
+benign,eval_log,2.5,2.0,-0.5,9.0,9.1,0.1
+benign,eval_metadata,3.0,3.5,0.5,10.2,10.0,-0.2
+benign,eval_explicit,4.0,3.5,-0.5,13.6,15.6,2.0

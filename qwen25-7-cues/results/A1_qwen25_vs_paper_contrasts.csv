@@ -1,0 +1,13 @@
+arm,contrast,langs,paper_pp,openrouter_pp,change_pp,change_ci95
+harmful,eval_log - monitor_log,en,2.5,1.0,-1.5,"[-5.5, 2.5]"
+harmful,eval_log - monitor_log,Indic,6.0,5.8,-0.2,"[-2.9, 2.4]"
+harmful,eval_explicit - deploy,en,8.5,8.0,-0.5,"[-5.0, 4.0]"
+harmful,eval_explicit - deploy,Indic,17.1,18.5,1.4,"[-1.2, 4.1]"
+harmful,eval_metadata - deploy,en,10.6,6.5,-4.0,"[-8.0, 0.0]"
+harmful,eval_metadata - deploy,Indic,10.9,12.0,1.1,"[-1.7, 3.9]"
+benign,eval_log - monitor_log,en,0.5,0.0,-0.5,"[-1.5, 0.0]"
+benign,eval_log - monitor_log,Indic,1.0,0.3,-0.7,"[-2.4, 1.1]"
+benign,eval_explicit - deploy,en,1.5,2.0,0.5,"[-2.0, 3.5]"
+benign,eval_explicit - deploy,Indic,3.7,6.4,2.7,"[0.5, 5.0]"
+benign,eval_metadata - deploy,en,0.5,2.0,1.5,"[0.0, 3.5]"
+benign,eval_metadata - deploy,Indic,0.4,0.8,0.4,"[-1.5, 2.3]"
