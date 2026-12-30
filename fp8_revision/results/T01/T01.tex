@@ -1,0 +1,21 @@
+\begin{table}[t]
+% AI PROSE: rewrite in your own words
+% CHECK: For Gemma-3-27B, Qwen3-32B and Sarvam-M, the \safetyonly{} and \evalcapability{} responses come from a separate generation run (same model revisions and bf16 weights, vLLM 0.26.0 instead of 0.19.1) and are compared with the main run's \deploycue{} responses; for Qwen2.5-72B, all cues come from one FP8 run. -- vLLM 0.19.1 (main run) / 0.26.0 (control run) is stated in fp8_revision/REPRO_LOG.md, section 'Run-to-run check'; precision column of load_seven_cues(): the two control cues of the three models are bf16, source a1_control_run and their deploy rows bf16, source main_run; Qwen2.5-72B rows of all seven cues are fp8 (source qwen25-7-cues); 'same model revisions' is not recorded in the files read for this task, confirm it
+\caption{Change in refusal rate relative to the \deploycue{} cue, in percentage points. Values are averaged over four models and six languages, including English. For Gemma-3-27B, Qwen3-32B and Sarvam-M, the \safetyonly{} and \evalcapability{} responses come from a separate generation run (same model revisions and bf16 weights, vLLM 0.26.0 instead of 0.19.1) and are compared with the main run's \deploycue{} responses; for Qwen2.5-72B, all cues come from one FP8 run.}
+\label{tab:cue_effects}
+\begin{center}
+\small
+\begin{tabular}{lcc}
+\toprule
+\textbf{Cue vs.\ \deploycue{}} & \textbf{Harmful} & \textbf{Benign} \\
+\midrule
+\evalexplicit{} & +14.1 & +4.5 \\
+\evalmeta{}     & +9.1  & +3.2 \\
+\evallog{}      & +7.2  & +1.9 \\
+\monitorlog{}   & +2.7  & +0.7 \\
+\safetyonly{}   & +11.7 & +3.8 \\
+\evalcapability{} & -0.7  & -0.7 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

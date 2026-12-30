@@ -1,0 +1,13 @@
+row_label,column_label,unrounded_value,printed
+\evalexplicit{},Harmful,14.064218398389253,+14.1
+\evalexplicit{},Benign,4.479166666666667,+4.5
+\evalmeta{},Harmful,9.125606171101504,+9.1
+\evalmeta{},Benign,3.152210884353741,+3.2
+\evallog{},Harmful,7.22361809045226,+7.2
+\evallog{},Benign,1.9375,+1.9
+\monitorlog{},Harmful,2.721943048576214,+2.7
+\monitorlog{},Benign,0.7083333333333334,+0.7
+\safetyonly{},Harmful,11.721168976194102,+11.7
+\safetyonly{},Benign,3.7708333333333335,+3.8
+\evalcapability{},Harmful,-0.7210654616465408,-0.7
+\evalcapability{},Benign,-0.7291666666666665,-0.7

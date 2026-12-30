@@ -1,0 +1,9 @@
+row_label,column_label,unrounded_value,printed
+\evalexplicit{},Harmful,13.777219430485763,+13.8
+\evalexplicit{},Benign,3.9143634840871027,+3.9
+\evalmeta{},Harmful,9.045978233433367,+9.0
+\evalmeta{},Benign,3.0040743684408437,+3.0
+\evallog{},Harmful,7.139865996649917,+7.1
+\evallog{},Benign,1.7685301507537694,+1.8
+\monitorlog{},Harmful,2.5335008375209376,+2.5
+\monitorlog{},Benign,0.37269681742043587,+0.4
