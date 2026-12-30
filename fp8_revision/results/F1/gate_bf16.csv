@@ -1,0 +1,14 @@
+quantity,expected,computed_unrounded,computed_printed,status
+"headline eval_explicit-deploy, harmful, Indic, pp",14.4,14.42211055276382,14.4,match
+Luna pooled kappa,0.88,0.8780594881448676,0.88,match
+native kappa Hindi (Telugu file before 7b50833),0.91,0.9054413440837521,0.91,match
+native kappa Bengali (Telugu file before 7b50833),0.87,0.8655569782330345,0.87,match
+native kappa Tamil (Telugu file before 7b50833),0.85,0.8492544650172046,0.85,match
+native kappa Telugu (Telugu file before 7b50833),0.56,0.5550466219532144,0.56,match
+native kappa Kannada (Telugu file before 7b50833),0.88,0.8811106765741104,0.88,match
+native kappa range over the four non-Telugu languages,0.85-0.91,0.85-0.91,0.85-0.91,match
+count rows,47880,47880,47880,match
+count languages,6,6,6,match
+count harmful_prompts,199,199,199,match
+count benign_prompts,200,200,200,match
+count models,4,4,4,match

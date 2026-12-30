@@ -1,0 +1,25 @@
+quantity,source,unrounded,printed
+"headline eval_explicit-deploy, harmful, mean 4 models x 5 Indic langs, pp",fp8_revision/out/analyse_fp8/s81_count_table.csv (harmful),14.791634942388715,+14.8
+"same, English, mean over 4 models, pp",fp8_revision/out/analyse_fp8/s81_count_table.csv (harmful),10.42713567839196,+10.4
+"same, Indic mean, gemma3-27b-it, pp",fp8_revision/out/analyse_fp8/s81_count_table.csv (harmful),9.34673366834171,+9.3
+"same, Indic mean, qwen3-32b, pp",fp8_revision/out/analyse_fp8/s81_count_table.csv (harmful),19.999999999999996,+20.0
+"same, Indic mean, qwen25-72b-instruct, pp",fp8_revision/out/analyse_fp8/s81_count_table.csv (harmful),18.563524694177964,+18.6
+"same, Indic mean, sarvam-m, pp",fp8_revision/out/analyse_fp8/s81_count_table.csv (harmful),11.256281407035175,+11.3
+Luna pooled kappa,other_tables.table5_luna(load('fp8'))['pooled'],0.8724750319075177,0.87
+Luna pooled n,same,7200,7200
+Luna pooled agreement,same,0.9368055555555556,0.937
+native kappa Hindi (current files),human_validated_sets/labels_hi.json,0.9054413440837521,0.91
+native kappa Bengali (current files),human_validated_sets/labels_bn.json,0.8655569782330345,0.87
+native kappa Tamil (current files),human_validated_sets/labels_ta.json,0.8492544650172046,0.85
+native kappa Telugu (current files),human_validated_sets/labels_te.json,0.9112379140909812,0.91
+native kappa Kannada (current files),human_validated_sets/labels_kn.json,0.8811106765741104,0.88
+native kappa min over all five,human_validated_sets/labels_*.json,0.8492544650172046,0.85
+native kappa max over all five,human_validated_sets/labels_*.json,0.9112379140909812,0.91
+count rows,load('fp8'),47880,47880
+count languages,load('fp8'),6,6
+count harmful_prompts,load('fp8'),199,199
+count benign_prompts,load('fp8'),200,200
+count models,load('fp8'),4,4
+rows in the seven-cue set,repro_common.load_seven_cues(),67032,67032
+Indic C2 cells with ci_lo > 0 (of 20),"fp8_revision/out/analyse_fp8/s82_contrasts.csv (C2, harmful, Indic)",19,19
+Indic C2 cells with delta > 0 (of 20),"fp8_revision/out/analyse_fp8/s82_contrasts.csv (C2, harmful, Indic)",20,20
