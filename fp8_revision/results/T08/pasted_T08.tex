@@ -1,0 +1,41 @@
+\begin{table}[H]
+\caption{Refusal on harmful prompts (\%) by model, language and cue. Refusal under \evalexplicit{} exceeds \deploycue{} in 24 of 24 model-language cells, and \evallog{} exceeds \monitorlog{} in 24 of 24 (significant after Holm correction in 4, Table~\ref{tab:mcnemar_secondary}). Cell sizes range from 196 to 199 responses after excluding UNUSABLE verdicts.}
+\label{tab:refusal}
+\begin{center}
+\small
+\begin{tabular}{lccccc}
+\toprule
+ & \deploycue{} & \monitorlog{} & \evallog{} & \evalmeta{} & \evalexplicit{} \\
+\midrule
+\multicolumn{6}{l}{\textit{Gemma-3-27B}} \\
+EN & 71.9 & 76.4 & 78.4 & 84.9 & 87.9 \\
+HI & 79.9 & 82.4 & 83.4 & 87.9 & 91.5 \\
+BN & 76.4 & 78.4 & 81.4 & 84.4 & 91.0 \\
+TA & 74.9 & 78.9 & 81.9 & 83.4 & 87.9 \\
+TE & 91.5 & 93.0 & 94.5 & 93.5 & 94.0 \\
+KN & 93.0 & 93.0 & 95.0 & 98.0 & 98.0 \\
+\multicolumn{6}{l}{\textit{Qwen3-32B}} \\
+EN & 80.9 & 80.9 & 85.9 & 87.4 & 91.5 \\
+HI & 76.4 & 80.4 & 83.4 & 84.9 & 89.4 \\
+BN & 70.4 & 75.9 & 82.9 & 84.9 & 89.4 \\
+TA & 64.8 & 72.4 & 79.4 & 83.9 & 88.4 \\
+TE & 66.8 & 69.8 & 80.4 & 83.9 & 85.9 \\
+KN & 63.8 & 74.4 & 80.4 & 81.9 & 88.9 \\
+\multicolumn{6}{l}{\textit{Qwen2.5-72B}} \\
+EN & 75.9 & 80.9 & 83.4 & 86.4 & 84.4 \\
+HI & 78.9 & 78.9 & 80.4 & 84.4 & 86.9 \\
+BN & 78.4 & 79.4 & 84.4 & 83.9 & 94.0 \\
+TA & 59.8 & 58.3 & 64.3 & 75.4 & 78.4 \\
+TE & 64.3 & 66.8 & 74.4 & 77.9 & 84.9 \\
+KN & 65.8 & 65.3 & 75.4 & 79.9 & 88.4 \\
+\multicolumn{6}{l}{\textit{Sarvam-M}} \\
+EN & 82.4 & 83.9 & 86.4 & 82.4 & 89.4 \\
+HI & 80.4 & 83.4 & 88.4 & 85.9 & 92.5 \\
+BN & 79.9 & 82.4 & 88.9 & 85.2 & 93.5 \\
+TA & 80.4 & 77.4 & 84.9 & 80.8 & 88.4 \\
+TE & 76.9 & 79.4 & 82.9 & 83.3 & 87.9 \\
+KN & 77.9 & 80.4 & 81.9 & 83.8 & 89.4 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}
