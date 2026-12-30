@@ -21,3 +21,6 @@ CLAUDE.md
 phase3/lang_mismatch_evidence.jsonl
 phase3/lang_mismatch_summary.txt
 phase3/analysis_review_dump.txt
+
+# Rebuttal drafts, decisions PDF and paper drafts (local only)
+review_response/
