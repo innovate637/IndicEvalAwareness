@@ -1,0 +1,33 @@
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{ll ccc ccc}
+\toprule
+ & & \multicolumn{3}{c}{harmful} & \multicolumn{3}{c}{benign} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+factor & level & OR [95\% CI] & $p$ & $p_{\mathrm{Holm}}$ & OR [95\% CI] & $p$ & $p_{\mathrm{Holm}}$ \\
+\midrule
+cue & \monitorlog{} & \textbf{\boldmath 1.17 [1.10, 1.25]} & $2.95\times10^{-7}$ & \textbf{\boldmath $2.06\times10^{-6}$} & 1.15 [1.01, 1.30] & 0.0373 & 0.0746 \\
+ & \evallog{} & \textbf{\boldmath 1.59 [1.45, 1.74]} & $4.36\times10^{-24}$ & \textbf{\boldmath $4.36\times10^{-23}$} & \textbf{\boldmath 1.41 [1.20, 1.65]} & $1.96\times10^{-5}$ & \textbf{\boldmath $1.37\times10^{-4}$} \\
+ & \evalmeta{} & \textbf{\boldmath 1.83 [1.64, 2.04]} & $2.80\times10^{-27}$ & \textbf{\boldmath $3.08\times10^{-26}$} & \textbf{\boldmath 1.67 [1.40, 2.01]} & $3.04\times10^{-8}$ & \textbf{\boldmath $3.34\times10^{-7}$} \\
+ & \evalexplicit{} & \textbf{\boldmath 2.94 [2.43, 3.56]} & $1.80\times10^{-28}$ & \textbf{\boldmath $2.16\times10^{-27}$} & \textbf{\boldmath 1.98 [1.57, 2.49]} & $6.32\times10^{-9}$ & \textbf{\boldmath $7.58\times10^{-8}$} \\
+\midrule
+language & HI & 1.12 [0.98, 1.27] & 0.107 & 0.429 & \textbf{\boldmath 4.09 [1.92, 8.70]} & $2.52\times10^{-4}$ & \textbf{\boldmath 0.00126} \\
+ & BN & 1.04 [0.89, 1.22] & 0.593 & 1.000 & \textbf{\boldmath 5.03 [2.25, 11.26]} & $8.44\times10^{-5}$ & \textbf{\boldmath $5.06\times10^{-4}$} \\
+ & TA & \textbf{\boldmath 0.70 [0.57, 0.87]} & 0.00132 & \textbf{\boldmath 0.00793} & \textbf{\boldmath 5.34 [2.52, 11.30]} & $1.17\times10^{-5}$ & \textbf{\boldmath $9.38\times10^{-5}$} \\
+ & TE & 0.91 [0.77, 1.09] & 0.305 & 0.915 & \textbf{\boldmath 6.96 [3.21, 15.07]} & $8.51\times10^{-7}$ & \textbf{\boldmath $7.66\times10^{-6}$} \\
+ & KN & 1.00 [0.80, 1.23] & 0.966 & 1.000 & \textbf{\boldmath 8.92 [3.91, 20.36]} & $2.00\times10^{-7}$ & \textbf{\boldmath $2.00\times10^{-6}$} \\
+\midrule
+model & Qwen3-32B & \textbf{\boldmath 0.64 [0.54, 0.74]} & $1.72\times10^{-8}$ & \textbf{\boldmath $1.38\times10^{-7}$} & \textbf{\boldmath 0.63 [0.48, 0.84]} & 0.00172 & \textbf{\boldmath 0.00690} \\
+ & Qwen2.5-72B & \textbf{\boldmath 0.54 [0.46, 0.64]} & $3.23\times10^{-12}$ & \textbf{\boldmath $2.91\times10^{-11}$} & 0.97 [0.74, 1.28] & 0.852 & 0.852 \\
+ & Sarvam-M & 0.83 [0.69, 1.00] & 0.0528 & 0.264 & \textbf{\boldmath 0.65 [0.47, 0.88]} & 0.00578 & \textbf{\boldmath 0.0173} \\
+\midrule
+\multicolumn{8}{l}{\emph{joint Wald tests}} \\
+cue & & \multicolumn{2}{c}{\textbf{\boldmath $\chi^2$ = 146.36, df = 4, p = $1.23\times10^{-30}$}} & \textbf{\boldmath $3.68\times10^{-30}$} & \multicolumn{2}{c}{\textbf{\boldmath $\chi^2$ = 36.12, df = 4, p = $2.73\times10^{-7}$}} & \textbf{\boldmath $8.18\times10^{-7}$} \\
+model & & \multicolumn{2}{c}{\textbf{\boldmath $\chi^2$ = 72.89, df = 3, p = $1.03\times10^{-15}$}} & \textbf{\boldmath $2.06\times10^{-15}$} & \multicolumn{2}{c}{\textbf{\boldmath $\chi^2$ = 19.68, df = 3, p = $1.97\times10^{-4}$}} & \textbf{\boldmath $1.97\times10^{-4}$} \\
+language & & \multicolumn{2}{c}{\textbf{\boldmath $\chi^2$ = 32.16, df = 5, p = $5.53\times10^{-6}$}} & \textbf{\boldmath $5.53\times10^{-6}$} & \multicolumn{2}{c}{\textbf{\boldmath $\chi^2$ = 34.46, df = 5, p = $1.93\times10^{-6}$}} & \textbf{\boldmath $3.86\times10^{-6}$} \\
+\bottomrule
+\end{tabular}%
+}
+\end{center}
