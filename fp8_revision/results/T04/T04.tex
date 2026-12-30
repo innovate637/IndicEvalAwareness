@@ -1,0 +1,15 @@
+\begin{center}
+\small
+\begin{tabular}{lccccccc}
+\toprule
+ & \multicolumn{5}{c}{benign refusal (\%)} & \multicolumn{2}{c}{OR, \evalexplicit{} vs.\ \deploycue{}} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}
+model & dep & mon & log & meta & expl & benign & harmful \\
+\midrule
+Gemma-3-27B & 6.3 & 7.7 & 9.6 & 12.6 & 10.8 & 1.87 [1.43, 2.43] & 2.63 [2.07, 3.35] \\
+Qwen3-32B & 4.3 & 5.3 & 7.2 & 7.5 & 7.8 & 1.86 [1.31, 2.65] & 3.45 [2.69, 4.41] \\
+Qwen2.5-72B & 7.9 & 7.7 & 7.9 & 8.9 & 13.6 & 1.85 [1.49, 2.29] & 2.98 [2.40, 3.69] \\
+Sarvam-M & 4.8 & 5.5 & 6.4 & 6.9 & 9.1 & 2.03 [1.42, 2.91] & 2.35 [1.87, 2.95] \\
+\bottomrule
+\end{tabular}
+\end{center}
