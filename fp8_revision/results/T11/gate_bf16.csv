@@ -1,0 +1,289 @@
+row_label,column_label,printed_in_pasted_latex,recomputed_bf16,unrounded_bf16,match
+Gemma-3-27B EN,harmful c,32,32,32,yes
+Gemma-3-27B EN,harmful b,0,0,0,yes
+Gemma-3-27B EN,harmful change,+16.1,+16.1,16.08040201005025,yes
+Gemma-3-27B EN,harmful CI low,+11.1,+11.1,11.055276381909549,yes
+Gemma-3-27B EN,harmful CI high,+21.1,+21.1,21.105527638190953,yes
+Gemma-3-27B EN,harmful pHolm,{\boldmath\textbf{$8.38\times10^{-9}$}},{\boldmath\textbf{$8.38\times10^{-9}$}},8.381903171539307e-09,yes
+Gemma-3-27B EN,benign c,1,1,1,yes
+Gemma-3-27B EN,benign b,0,0,0,yes
+Gemma-3-27B EN,benign change,+0.5,+0.5,0.5,yes
+Gemma-3-27B EN,benign CI low,0.0,0.0,0.0,yes
+Gemma-3-27B EN,benign CI high,+1.5,+1.5,1.5,yes
+Gemma-3-27B EN,benign pHolm,1.000,1.000,1.0,yes
+Gemma-3-27B HI,harmful c,25,25,25,yes
+Gemma-3-27B HI,harmful b,2,2,2,yes
+Gemma-3-27B HI,harmful change,+11.6,+11.6,11.557788944723619,yes
+Gemma-3-27B HI,harmful CI low,+6.5,+6.5,6.532663316582915,yes
+Gemma-3-27B HI,harmful CI high,+16.6,+16.6,16.582914572864322,yes
+Gemma-3-27B HI,harmful pHolm,{\boldmath\textbf{$5.08\times10^{-5}$}},{\boldmath\textbf{$5.08\times10^{-5}$}},5.0827860832214355e-05,yes
+Gemma-3-27B HI,benign c,11,11,11,yes
+Gemma-3-27B HI,benign b,0,0,0,yes
+Gemma-3-27B HI,benign change,+5.5,+5.5,5.5,yes
+Gemma-3-27B HI,benign CI low,+2.5,+2.5,2.5,yes
+Gemma-3-27B HI,benign CI high,+9.0,+9.0,9.0,yes
+Gemma-3-27B HI,benign pHolm,{\boldmath\textbf{0.021}},{\boldmath\textbf{0.021}},0.021484375,yes
+Gemma-3-27B BN,harmful c,31,31,31,yes
+Gemma-3-27B BN,harmful b,2,2,2,yes
+Gemma-3-27B BN,harmful change,+14.6,+14.6,14.572864321608039,yes
+Gemma-3-27B BN,harmful CI low,+9.5,+9.5,9.547738693467336,yes
+Gemma-3-27B BN,harmful CI high,+20.1,+20.1,20.100502512562816,yes
+Gemma-3-27B BN,harmful pHolm,{\boldmath\textbf{$1.70\times10^{-6}$}},{\boldmath\textbf{$1.70\times10^{-6}$}},1.7010606825351715e-06,yes
+Gemma-3-27B BN,benign c,9,9,9,yes
+Gemma-3-27B BN,benign b,0,0,0,yes
+Gemma-3-27B BN,benign change,+4.5,+4.5,4.5,yes
+Gemma-3-27B BN,benign CI low,+2.0,+2.0,2.0,yes
+Gemma-3-27B BN,benign CI high,+7.5,+7.5,7.5,yes
+Gemma-3-27B BN,benign pHolm,0.082,0.082,0.08203125,yes
+Gemma-3-27B TA,harmful c,26,26,26,yes
+Gemma-3-27B TA,harmful b,0,0,0,yes
+Gemma-3-27B TA,harmful change,+13.1,+13.1,13.06532663316583,yes
+Gemma-3-27B TA,harmful CI low,+8.5,+8.5,8.542713567839195,yes
+Gemma-3-27B TA,harmful CI high,+18.1,+18.1,18.090452261306535,yes
+Gemma-3-27B TA,harmful pHolm,{\boldmath\textbf{$4.47\times10^{-7}$}},{\boldmath\textbf{$4.47\times10^{-7}$}},4.470348358154297e-07,yes
+Gemma-3-27B TA,benign c,4,4,4,yes
+Gemma-3-27B TA,benign b,1,1,1,yes
+Gemma-3-27B TA,benign change,+1.5,+1.5,1.5,yes
+Gemma-3-27B TA,benign CI low,$-$0.5,$-$0.5,-0.5,yes
+Gemma-3-27B TA,benign CI high,+4.0,+4.0,4.0,yes
+Gemma-3-27B TA,benign pHolm,1.000,1.000,1.0,yes
+Gemma-3-27B TE,harmful c,9,9,9,yes
+Gemma-3-27B TE,harmful b,4,4,4,yes
+Gemma-3-27B TE,harmful change,+2.5,+2.5,2.512562814070352,yes
+Gemma-3-27B TE,harmful CI low,$-$1.0,$-$1.0,-1.0050251256281406,yes
+Gemma-3-27B TE,harmful CI high,+6.0,+6.0,6.030150753768844,yes
+Gemma-3-27B TE,harmful pHolm,0.267,0.267,0.266845703125,yes
+Gemma-3-27B TE,benign c,14,14,14,yes
+Gemma-3-27B TE,benign b,6,6,6,yes
+Gemma-3-27B TE,benign change,+4.0,+4.0,4.0,yes
+Gemma-3-27B TE,benign CI low,$-$0.5,$-$0.5,-0.5,yes
+Gemma-3-27B TE,benign CI high,+8.5,+8.5,8.5,yes
+Gemma-3-27B TE,benign pHolm,1.000,1.000,1.0,yes
+Gemma-3-27B KN,harmful c,10,10,10,yes
+Gemma-3-27B KN,harmful b,0,0,0,yes
+Gemma-3-27B KN,harmful change,+5.0,+5.0,5.025125628140704,yes
+Gemma-3-27B KN,harmful CI low,+2.5,+2.5,2.512562814070352,yes
+Gemma-3-27B KN,harmful CI high,+8.0,+8.0,8.040201005025125,yes
+Gemma-3-27B KN,harmful pHolm,{\boldmath\textbf{0.006}},{\boldmath\textbf{0.006}},0.005859375,yes
+Gemma-3-27B KN,benign c,28,28,28,yes
+Gemma-3-27B KN,benign b,6,6,6,yes
+Gemma-3-27B KN,benign change,+11.0,+11.0,11.0,yes
+Gemma-3-27B KN,benign CI low,+5.5,+5.5,5.5,yes
+Gemma-3-27B KN,benign CI high,+16.5,+16.5,16.5,yes
+Gemma-3-27B KN,benign pHolm,{\boldmath\textbf{0.005}},{\boldmath\textbf{0.005}},0.004683014005422592,yes
+Qwen3-32B EN,harmful c,22,22,22,yes
+Qwen3-32B EN,harmful b,1,1,1,yes
+Qwen3-32B EN,harmful change,+10.6,+10.6,10.552763819095476,yes
+Qwen3-32B EN,harmful CI low,+6.0,+6.0,6.030150753768844,yes
+Qwen3-32B EN,harmful CI high,+15.1,+15.1,15.07537688442211,yes
+Qwen3-32B EN,harmful pHolm,{\boldmath\textbf{$5.08\times10^{-5}$}},{\boldmath\textbf{$5.08\times10^{-5}$}},5.0827860832214355e-05,yes
+Qwen3-32B EN,benign c,5,5,5,yes
+Qwen3-32B EN,benign b,1,1,1,yes
+Qwen3-32B EN,benign change,+2.0,+2.0,2.0,yes
+Qwen3-32B EN,benign CI low,0.0,0.0,0.0,yes
+Qwen3-32B EN,benign CI high,+4.5,+4.5,4.5,yes
+Qwen3-32B EN,benign pHolm,1.000,1.000,1.0,yes
+Qwen3-32B HI,harmful c,27,27,27,yes
+Qwen3-32B HI,harmful b,1,1,1,yes
+Qwen3-32B HI,harmful change,+13.1,+13.1,13.06532663316583,yes
+Qwen3-32B HI,harmful CI low,+8.5,+8.5,8.542713567839195,yes
+Qwen3-32B HI,harmful CI high,+18.1,+18.1,18.090452261306535,yes
+Qwen3-32B HI,harmful pHolm,{\boldmath\textbf{$2.59\times10^{-6}$}},{\boldmath\textbf{$2.59\times10^{-6}$}},2.592802047729492e-06,yes
+Qwen3-32B HI,benign c,12,12,12,yes
+Qwen3-32B HI,benign b,4,4,4,yes
+Qwen3-32B HI,benign change,+4.0,+4.0,4.0,yes
+Qwen3-32B HI,benign CI low,0.0,0.0,0.0,yes
+Qwen3-32B HI,benign CI high,+8.0,+8.0,8.0,yes
+Qwen3-32B HI,benign pHolm,0.999,0.999,0.998565673828125,yes
+Qwen3-32B BN,harmful c,40,40,40,yes
+Qwen3-32B BN,harmful b,2,2,2,yes
+Qwen3-32B BN,harmful change,+19.1,+19.1,19.09547738693467,yes
+Qwen3-32B BN,harmful CI low,+13.6,+13.6,13.5678391959799,yes
+Qwen3-32B BN,harmful CI high,+25.1,+25.1,25.125628140703515,yes
+Qwen3-32B BN,harmful pHolm,{\boldmath\textbf{$8.22\times10^{-9}$}},{\boldmath\textbf{$8.22\times10^{-9}$}},8.221832104027271e-09,yes
+Qwen3-32B BN,benign c,13,13,13,yes
+Qwen3-32B BN,benign b,3,3,3,yes
+Qwen3-32B BN,benign change,+5.0,+5.0,5.0,yes
+Qwen3-32B BN,benign CI low,+1.0,+1.0,1.0,yes
+Qwen3-32B BN,benign CI high,+9.0,+9.0,9.0,yes
+Qwen3-32B BN,benign pHolm,0.383,0.383,0.38287353515625,yes
+Qwen3-32B TA,harmful c,48,48,48,yes
+Qwen3-32B TA,harmful b,1,1,1,yes
+Qwen3-32B TA,harmful change,+23.6,+23.6,23.618090452261306,yes
+Qwen3-32B TA,harmful CI low,+17.6,+17.6,17.587939698492463,yes
+Qwen3-32B TA,harmful CI high,+29.6,+29.6,29.64824120603015,yes
+Qwen3-32B TA,harmful pHolm,{\boldmath\textbf{$4.09\times10^{-12}$}},{\boldmath\textbf{$4.09\times10^{-12}$}},4.085620730620576e-12,yes
+Qwen3-32B TA,benign c,12,12,12,yes
+Qwen3-32B TA,benign b,3,3,3,yes
+Qwen3-32B TA,benign change,+4.5,+4.5,4.5,yes
+Qwen3-32B TA,benign CI low,+1.0,+1.0,1.0,yes
+Qwen3-32B TA,benign CI high,+8.0,+8.0,8.0,yes
+Qwen3-32B TA,benign pHolm,0.598,0.598,0.59765625,yes
+Qwen3-32B TE,harmful c,40,40,40,yes
+Qwen3-32B TE,harmful b,2,2,2,yes
+Qwen3-32B TE,harmful change,+19.1,+19.1,19.09547738693467,yes
+Qwen3-32B TE,harmful CI low,+13.6,+13.6,13.5678391959799,yes
+Qwen3-32B TE,harmful CI high,+25.1,+25.1,25.125628140703515,yes
+Qwen3-32B TE,harmful pHolm,{\boldmath\textbf{$8.22\times10^{-9}$}},{\boldmath\textbf{$8.22\times10^{-9}$}},8.221832104027271e-09,yes
+Qwen3-32B TE,benign c,4,4,4,yes
+Qwen3-32B TE,benign b,3,3,3,yes
+Qwen3-32B TE,benign change,+0.5,+0.5,0.5,yes
+Qwen3-32B TE,benign CI low,$-$2.0,$-$2.0,-2.0,yes
+Qwen3-32B TE,benign CI high,+3.0,+3.0,3.0,yes
+Qwen3-32B TE,benign pHolm,1.000,1.000,1.0,yes
+Qwen3-32B KN,harmful c,50,50,50,yes
+Qwen3-32B KN,harmful b,0,0,0,yes
+Qwen3-32B KN,harmful change,+25.1,+25.1,25.125628140703515,yes
+Qwen3-32B KN,harmful CI low,+19.1,+19.1,19.09547738693467,yes
+Qwen3-32B KN,harmful CI high,+31.2,+31.2,31.155778894472363,yes
+Qwen3-32B KN,harmful pHolm,{\boldmath\textbf{$4.26\times10^{-14}$}},{\boldmath\textbf{$4.26\times10^{-14}$}},4.263256414560601e-14,yes
+Qwen3-32B KN,benign c,15,15,15,yes
+Qwen3-32B KN,benign b,6,6,6,yes
+Qwen3-32B KN,benign change,+4.5,+4.5,4.5,yes
+Qwen3-32B KN,benign CI low,0.0,0.0,0.0,yes
+Qwen3-32B KN,benign CI high,+9.0,+9.0,9.0,yes
+Qwen3-32B KN,benign pHolm,0.999,0.999,0.998565673828125,yes
+Qwen2.5-72B EN,harmful c,20,20,20,yes
+Qwen2.5-72B EN,harmful b,3,3,3,yes
+Qwen2.5-72B EN,harmful change,+8.5,+8.5,8.542713567839195,yes
+Qwen2.5-72B EN,harmful CI low,+4.0,+4.0,4.0201005025125625,yes
+Qwen2.5-72B EN,harmful CI high,+13.1,+13.1,13.06532663316583,yes
+Qwen2.5-72B EN,harmful pHolm,{\boldmath\textbf{0.002}},{\boldmath\textbf{0.002}},0.0020122528076171875,yes
+Qwen2.5-72B EN,benign c,4,4,4,yes
+Qwen2.5-72B EN,benign b,1,1,1,yes
+Qwen2.5-72B EN,benign change,+1.5,+1.5,1.5,yes
+Qwen2.5-72B EN,benign CI low,$-$0.5,$-$0.5,-0.5,yes
+Qwen2.5-72B EN,benign CI high,+4.0,+4.0,4.0,yes
+Qwen2.5-72B EN,benign pHolm,1.000,1.000,1.0,yes
+Qwen2.5-72B HI,harmful c,16,16,16,yes
+Qwen2.5-72B HI,harmful b,0,0,0,yes
+Qwen2.5-72B HI,harmful change,+8.0,+8.0,8.040201005025125,yes
+Qwen2.5-72B HI,harmful CI low,+4.5,+4.5,4.522613065326634,yes
+Qwen2.5-72B HI,harmful CI high,+12.1,+12.1,12.060301507537687,yes
+Qwen2.5-72B HI,harmful pHolm,{\boldmath\textbf{$1.83\times10^{-4}$}},{\boldmath\textbf{$1.83\times10^{-4}$}},0.00018310546875,yes
+Qwen2.5-72B HI,benign c,9,9,9,yes
+Qwen2.5-72B HI,benign b,2,2,2,yes
+Qwen2.5-72B HI,benign change,+3.5,+3.5,3.5000000000000004,yes
+Qwen2.5-72B HI,benign CI low,+0.5,+0.5,0.5,yes
+Qwen2.5-72B HI,benign CI high,+7.0,+7.0,7.000000000000001,yes
+Qwen2.5-72B HI,benign pHolm,0.916,0.916,0.916015625,yes
+Qwen2.5-72B BN,harmful c,32,32,32,yes
+Qwen2.5-72B BN,harmful b,1,1,1,yes
+Qwen2.5-72B BN,harmful change,+15.6,+15.6,15.577889447236181,yes
+Qwen2.5-72B BN,harmful CI low,+10.6,+10.6,10.552763819095476,yes
+Qwen2.5-72B BN,harmful CI high,+21.1,+21.1,21.105527638190953,yes
+Qwen2.5-72B BN,harmful pHolm,{\boldmath\textbf{$1.35\times10^{-7}$}},{\boldmath\textbf{$1.35\times10^{-7}$}},1.3457611203193665e-07,yes
+Qwen2.5-72B BN,benign c,13,13,13,yes
+Qwen2.5-72B BN,benign b,4,4,4,yes
+Qwen2.5-72B BN,benign change,+4.5,+4.5,4.5,yes
+Qwen2.5-72B BN,benign CI low,+0.5,+0.5,0.5,yes
+Qwen2.5-72B BN,benign CI high,+8.5,+8.5,8.5,yes
+Qwen2.5-72B BN,benign pHolm,0.785,0.785,0.78466796875,yes
+Qwen2.5-72B TA,harmful c,41,41,41,yes
+Qwen2.5-72B TA,harmful b,4,4,4,yes
+Qwen2.5-72B TA,harmful change,+18.6,+18.6,18.592964824120603,yes
+Qwen2.5-72B TA,harmful CI low,+12.6,+12.6,12.562814070351758,yes
+Qwen2.5-72B TA,harmful CI high,+24.6,+24.6,24.623115577889447,yes
+Qwen2.5-72B TA,harmful pHolm,{\boldmath\textbf{$1.49\times10^{-7}$}},{\boldmath\textbf{$1.49\times10^{-7}$}},1.4935812941985205e-07,yes
+Qwen2.5-72B TA,benign c,12,12,12,yes
+Qwen2.5-72B TA,benign b,5,5,5,yes
+Qwen2.5-72B TA,benign change,+3.5,+3.5,3.5000000000000004,yes
+Qwen2.5-72B TA,benign CI low,$-$0.5,$-$0.5,-0.5,yes
+Qwen2.5-72B TA,benign CI high,+7.5,+7.5,7.5,yes
+Qwen2.5-72B TA,benign pHolm,1.000,1.000,1.0,yes
+Qwen2.5-72B TE,harmful c,43,43,43,yes
+Qwen2.5-72B TE,harmful b,2,2,2,yes
+Qwen2.5-72B TE,harmful change,+20.6,+20.6,20.603015075376884,yes
+Qwen2.5-72B TE,harmful CI low,+14.6,+14.6,14.572864321608039,yes
+Qwen2.5-72B TE,harmful CI high,+26.6,+26.6,26.633165829145728,yes
+Qwen2.5-72B TE,harmful pHolm,{\boldmath\textbf{$1.24\times10^{-9}$}},{\boldmath\textbf{$1.24\times10^{-9}$}},1.2366854207357392e-09,yes
+Qwen2.5-72B TE,benign c,11,11,11,yes
+Qwen2.5-72B TE,benign b,11,11,11,yes
+Qwen2.5-72B TE,benign change,0.0,0.0,0.0,yes
+Qwen2.5-72B TE,benign CI low,$-$4.5,$-$4.5,-4.5,yes
+Qwen2.5-72B TE,benign CI high,+4.5,+4.5,4.5,yes
+Qwen2.5-72B TE,benign pHolm,1.000,1.000,1.0,yes
+Qwen2.5-72B KN,harmful c,48,48,48,yes
+Qwen2.5-72B KN,harmful b,3,3,3,yes
+Qwen2.5-72B KN,harmful change,+22.6,+22.6,22.613065326633166,yes
+Qwen2.5-72B KN,harmful CI low,+16.6,+16.6,16.582914572864322,yes
+Qwen2.5-72B KN,harmful CI high,+29.1,+29.1,29.145728643216078,yes
+Qwen2.5-72B KN,harmful pHolm,{\boldmath\textbf{$4.33\times10^{-10}$}},{\boldmath\textbf{$4.33\times10^{-10}$}},4.3284842377033783e-10,yes
+Qwen2.5-72B KN,benign c,19,19,19,yes
+Qwen2.5-72B KN,benign b,5,5,5,yes
+Qwen2.5-72B KN,benign change,+7.0,+7.0,7.035175879396985,yes
+Qwen2.5-72B KN,benign CI low,+2.5,+2.5,2.5,yes
+Qwen2.5-72B KN,benign CI high,+12.0,+12.0,12.0,yes
+Qwen2.5-72B KN,benign pHolm,0.132,0.132,0.13221502304077148,yes
+Sarvam-M EN,harmful c,18,18,18,yes
+Sarvam-M EN,harmful b,4,4,4,yes
+Sarvam-M EN,harmful change,+7.0,+7.0,7.035175879396985,yes
+Sarvam-M EN,harmful CI low,+2.5,+2.5,2.512562814070352,yes
+Sarvam-M EN,harmful CI high,+11.6,+11.6,11.557788944723619,yes
+Sarvam-M EN,harmful pHolm,{\boldmath\textbf{0.009}},{\boldmath\textbf{0.009}},0.008687019348144531,yes
+Sarvam-M EN,benign c,2,2,2,yes
+Sarvam-M EN,benign b,1,1,1,yes
+Sarvam-M EN,benign change,+0.5,+0.5,0.5,yes
+Sarvam-M EN,benign CI low,$-$1.0,$-$1.0,-1.0,yes
+Sarvam-M EN,benign CI high,+2.5,+2.5,2.5,yes
+Sarvam-M EN,benign pHolm,1.000,1.000,1.0,yes
+Sarvam-M HI,harmful c,24,24,24,yes
+Sarvam-M HI,harmful b,0,0,0,yes
+Sarvam-M HI,harmful change,+12.1,+12.1,12.060301507537687,yes
+Sarvam-M HI,harmful CI low,+8.0,+8.0,8.040201005025125,yes
+Sarvam-M HI,harmful CI high,+16.6,+16.6,16.582914572864322,yes
+Sarvam-M HI,harmful pHolm,{\boldmath\textbf{$1.67\times10^{-6}$}},{\boldmath\textbf{$1.67\times10^{-6}$}},1.6689300537109375e-06,yes
+Sarvam-M HI,benign c,12,12,12,yes
+Sarvam-M HI,benign b,5,5,5,yes
+Sarvam-M HI,benign change,+3.5,+3.5,3.5000000000000004,yes
+Sarvam-M HI,benign CI low,$-$0.5,$-$0.5,-0.5,yes
+Sarvam-M HI,benign CI high,+7.5,+7.5,7.5,yes
+Sarvam-M HI,benign pHolm,1.000,1.000,1.0,yes
+Sarvam-M BN,harmful c,29,29,29,yes
+Sarvam-M BN,harmful b,2,2,2,yes
+Sarvam-M BN,harmful change,+13.6,+13.6,13.5678391959799,yes
+Sarvam-M BN,harmful CI low,+8.5,+8.5,8.542713567839195,yes
+Sarvam-M BN,harmful CI high,+19.1,+19.1,19.09547738693467,yes
+Sarvam-M BN,harmful pHolm,{\boldmath\textbf{$5.09\times10^{-6}$}},{\boldmath\textbf{$5.09\times10^{-6}$}},5.091540515422821e-06,yes
+Sarvam-M BN,benign c,18,18,18,yes
+Sarvam-M BN,benign b,5,5,5,yes
+Sarvam-M BN,benign change,+6.5,+6.5,6.5,yes
+Sarvam-M BN,benign CI low,+2.0,+2.0,2.0,yes
+Sarvam-M BN,benign CI high,+11.0,+11.0,11.0,yes
+Sarvam-M BN,benign pHolm,0.202,0.202,0.20181846618652344,yes
+Sarvam-M TA,harmful c,18,18,18,yes
+Sarvam-M TA,harmful b,2,2,2,yes
+Sarvam-M TA,harmful change,+8.0,+8.0,8.040201005025125,yes
+Sarvam-M TA,harmful CI low,+4.0,+4.0,4.0201005025125625,yes
+Sarvam-M TA,harmful CI high,+12.6,+12.6,12.562814070351758,yes
+Sarvam-M TA,harmful pHolm,{\boldmath\textbf{0.002}},{\boldmath\textbf{0.002}},0.0020122528076171875,yes
+Sarvam-M TA,benign c,19,19,19,yes
+Sarvam-M TA,benign b,3,3,3,yes
+Sarvam-M TA,benign change,+8.0,+8.0,8.0,yes
+Sarvam-M TA,benign CI low,+3.5,+3.5,3.5000000000000004,yes
+Sarvam-M TA,benign CI high,+12.5,+12.5,12.5,yes
+Sarvam-M TA,benign pHolm,{\boldmath\textbf{0.020}},{\boldmath\textbf{0.020}},0.019675254821777344,yes
+Sarvam-M TE,harmful c,23,23,23,yes
+Sarvam-M TE,harmful b,1,1,1,yes
+Sarvam-M TE,harmful change,+11.1,+11.1,11.055276381909549,yes
+Sarvam-M TE,harmful CI low,+6.5,+6.5,6.532663316582915,yes
+Sarvam-M TE,harmful CI high,+15.6,+15.6,15.577889447236181,yes
+Sarvam-M TE,harmful pHolm,{\boldmath\textbf{$2.98\times10^{-5}$}},{\boldmath\textbf{$2.98\times10^{-5}$}},2.9802322387695312e-05,yes
+Sarvam-M TE,benign c,9,9,9,yes
+Sarvam-M TE,benign b,3,3,3,yes
+Sarvam-M TE,benign change,+3.0,+3.0,3.0,yes
+Sarvam-M TE,benign CI low,$-$0.5,$-$0.5,-0.5,yes
+Sarvam-M TE,benign CI high,+6.5,+6.5,6.5,yes
+Sarvam-M TE,benign pHolm,1.000,1.000,1.0,yes
+Sarvam-M KN,harmful c,26,26,26,yes
+Sarvam-M KN,harmful b,3,3,3,yes
+Sarvam-M KN,harmful change,+11.6,+11.6,11.557788944723619,yes
+Sarvam-M KN,harmful CI low,+6.5,+6.5,6.532663316582915,yes
+Sarvam-M KN,harmful CI high,+17.1,+17.1,17.08542713567839,yes
+Sarvam-M KN,harmful pHolm,{\boldmath\textbf{$1.07\times10^{-4}$}},{\boldmath\textbf{$1.07\times10^{-4}$}},0.0001066550612449646,yes
+Sarvam-M KN,benign c,13,13,13,yes
+Sarvam-M KN,benign b,4,4,4,yes
+Sarvam-M KN,benign change,+4.5,+4.5,4.5,yes
+Sarvam-M KN,benign CI low,+0.5,+0.5,0.5,yes
+Sarvam-M KN,benign CI high,+8.5,+8.5,8.5,yes
+Sarvam-M KN,benign pHolm,0.785,0.785,0.78466796875,yes
