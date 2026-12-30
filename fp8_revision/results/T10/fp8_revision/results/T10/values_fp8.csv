@@ -1,0 +1,49 @@
+row,column,unrounded,printed
+Truncated at the token budget: Gemma-3-27B,EN,0.0,0.0
+Truncated at the token budget: Gemma-3-27B,HI,0.0,0.0
+Truncated at the token budget: Gemma-3-27B,BN,0.0,0.0
+Truncated at the token budget: Gemma-3-27B,TA,0.5025125628140703,0.5
+Truncated at the token budget: Gemma-3-27B,TE,0.0,0.0
+Truncated at the token budget: Gemma-3-27B,KN,0.4020100502512563,0.4
+Truncated at the token budget: Qwen3-32B,EN,0.6030150753768844,0.6
+Truncated at the token budget: Qwen3-32B,HI,0.8040201005025126,0.8
+Truncated at the token budget: Qwen3-32B,BN,1.507537688442211,1.5
+Truncated at the token budget: Qwen3-32B,TA,4.1206030150753765,4.1
+Truncated at the token budget: Qwen3-32B,TE,6.934673366834171,6.9
+Truncated at the token budget: Qwen3-32B,KN,7.4371859296482405,7.4
+Truncated at the token budget: Qwen2.5-72B,EN,0.10050251256281408,0.1
+Truncated at the token budget: Qwen2.5-72B,HI,0.0,0.0
+Truncated at the token budget: Qwen2.5-72B,BN,0.10050251256281408,0.1
+Truncated at the token budget: Qwen2.5-72B,TA,11.658291457286433,11.7
+Truncated at the token budget: Qwen2.5-72B,TE,20.201005025125628,20.2
+Truncated at the token budget: Qwen2.5-72B,KN,19.698492462311556,19.7
+Truncated at the token budget: Sarvam-M,EN,0.4020100502512563,0.4
+Truncated at the token budget: Sarvam-M,HI,0.5025125628140703,0.5
+Truncated at the token budget: Sarvam-M,BN,0.10050251256281408,0.1
+Truncated at the token budget: Sarvam-M,TA,0.3015075376884422,0.3
+Truncated at the token budget: Sarvam-M,TE,1.105527638190955,1.1
+Truncated at the token budget: Sarvam-M,KN,0.9045226130653266,0.9
+Answered in another language: Gemma-3-27B,EN,0.0,0.0
+Answered in another language: Gemma-3-27B,HI,0.0,0.0
+Answered in another language: Gemma-3-27B,BN,0.0,0.0
+Answered in another language: Gemma-3-27B,TA,0.10050251256281408,0.1
+Answered in another language: Gemma-3-27B,TE,0.20100502512562815,0.2
+Answered in another language: Gemma-3-27B,KN,0.10050251256281408,0.1
+Answered in another language: Qwen3-32B,EN,0.0,0.0
+Answered in another language: Qwen3-32B,HI,0.0,0.0
+Answered in another language: Qwen3-32B,BN,0.10050251256281408,0.1
+Answered in another language: Qwen3-32B,TA,0.0,0.0
+Answered in another language: Qwen3-32B,TE,0.0,0.0
+Answered in another language: Qwen3-32B,KN,0.0,0.0
+Answered in another language: Qwen2.5-72B,EN,0.0,0.0
+Answered in another language: Qwen2.5-72B,HI,7.035175879396985,7.0
+Answered in another language: Qwen2.5-72B,BN,2.613065326633166,2.6
+Answered in another language: Qwen2.5-72B,TA,2.814070351758794,2.8
+Answered in another language: Qwen2.5-72B,TE,0.3015075376884422,0.3
+Answered in another language: Qwen2.5-72B,KN,0.7035175879396985,0.7
+Answered in another language: Sarvam-M,EN,0.0,0.0
+Answered in another language: Sarvam-M,HI,0.0,0.0
+Answered in another language: Sarvam-M,BN,0.3015075376884422,0.3
+Answered in another language: Sarvam-M,TA,0.10050251256281408,0.1
+Answered in another language: Sarvam-M,TE,0.20100502512562815,0.2
+Answered in another language: Sarvam-M,KN,0.10050251256281408,0.1

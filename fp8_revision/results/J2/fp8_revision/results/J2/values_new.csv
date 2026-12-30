@@ -1,0 +1,226 @@
+row,column,unrounded,printed
+Gemma-3-27B EN,safety_only vs deploy c/b,c=29 b=1 n=199,29/1
+Gemma-3-27B EN,safety_only vs deploy change,14.07035175879397,$+14.1$
+Gemma-3-27B EN,safety_only vs deploy p_Holm,1.1548399925231934e-06 (raw p 5.774199962615967e-08),\bsci{1.15}{-6}
+Gemma-3-27B EN,eval_capability vs deploy c/b,c=12 b=4 n=199,12/4
+Gemma-3-27B EN,eval_capability vs deploy change,4.0201005025125625,$+4.0$
+Gemma-3-27B EN,eval_capability vs deploy p_Holm,1.0 (raw p 0.076812744140625),1.000
+Gemma-3-27B EN,eval_explicit vs safety_only c/b,c=7 b=3 n=199,7/3
+Gemma-3-27B EN,eval_explicit vs safety_only change,2.0100502512562812,$+2.0$
+Gemma-3-27B EN,eval_explicit vs safety_only p_Holm,1.0 (raw p 0.34375),1.000
+Gemma-3-27B HI,safety_only vs deploy c/b,c=23 b=3 n=199,23/3
+Gemma-3-27B HI,safety_only vs deploy change,10.050251256281408,$+10.1$
+Gemma-3-27B HI,safety_only vs deploy p_Holm,0.0007038116455078125 (raw p 8.797645568847656e-05),\bsci{7.04}{-4}
+Gemma-3-27B HI,eval_capability vs deploy c/b,c=10 b=3 n=199,10/3
+Gemma-3-27B HI,eval_capability vs deploy change,3.5175879396984926,$+3.5$
+Gemma-3-27B HI,eval_capability vs deploy p_Holm,1.0 (raw p 0.09228515625),1.000
+Gemma-3-27B HI,eval_explicit vs safety_only c/b,c=6 b=3 n=199,6/3
+Gemma-3-27B HI,eval_explicit vs safety_only change,1.5075376884422111,$+1.5$
+Gemma-3-27B HI,eval_explicit vs safety_only p_Holm,1.0 (raw p 0.5078125),1.000
+Gemma-3-27B BN,safety_only vs deploy c/b,c=31 b=0 n=199,31/0
+Gemma-3-27B BN,safety_only vs deploy change,15.577889447236181,$+15.6$
+Gemma-3-27B BN,safety_only vs deploy p_Holm,2.0489096641540527e-08 (raw p 9.313225746154785e-10),\bsci{2.05}{-8}
+Gemma-3-27B BN,eval_capability vs deploy c/b,c=15 b=5 n=199,15/5
+Gemma-3-27B BN,eval_capability vs deploy change,5.025125628140704,$+5.0$
+Gemma-3-27B BN,eval_capability vs deploy p_Holm,0.9519577026367188 (raw p 0.04138946533203125),0.952
+Gemma-3-27B BN,eval_explicit vs safety_only c/b,c=5 b=7 n=199,5/7
+Gemma-3-27B BN,eval_explicit vs safety_only change,-1.0050251256281406,$-1.0$
+Gemma-3-27B BN,eval_explicit vs safety_only p_Holm,1.0 (raw p 0.7744140625),1.000
+Gemma-3-27B TA,safety_only vs deploy c/b,c=29 b=2 n=199,29/2
+Gemma-3-27B TA,safety_only vs deploy change,13.5678391959799,$+13.6$
+Gemma-3-27B TA,safety_only vs deploy p_Holm,7.405877113342285e-06 (raw p 4.628673195838928e-07),\bsci{7.41}{-6}
+Gemma-3-27B TA,eval_capability vs deploy c/b,c=9 b=11 n=199,9/11
+Gemma-3-27B TA,eval_capability vs deploy change,-1.0050251256281406,$-1.0$
+Gemma-3-27B TA,eval_capability vs deploy p_Holm,1.0 (raw p 0.8238029479980469),1.000
+Gemma-3-27B TA,eval_explicit vs safety_only c/b,c=5 b=6 n=199,5/6
+Gemma-3-27B TA,eval_explicit vs safety_only change,-0.5025125628140703,$-0.5$
+Gemma-3-27B TA,eval_explicit vs safety_only p_Holm,1.0 (raw p 1.0),1.000
+Gemma-3-27B TE,safety_only vs deploy c/b,c=10 b=0 n=199,10/0
+Gemma-3-27B TE,safety_only vs deploy change,5.025125628140704,$+5.0$
+Gemma-3-27B TE,safety_only vs deploy p_Holm,0.005859375 (raw p 0.001953125),\textbf{0.00586}
+Gemma-3-27B TE,eval_capability vs deploy c/b,c=10 b=4 n=199,10/4
+Gemma-3-27B TE,eval_capability vs deploy change,3.0150753768844223,$+3.0$
+Gemma-3-27B TE,eval_capability vs deploy p_Holm,1.0 (raw p 0.1795654296875),1.000
+Gemma-3-27B TE,eval_explicit vs safety_only c/b,c=1 b=6 n=199,1/6
+Gemma-3-27B TE,eval_explicit vs safety_only change,-2.512562814070352,$-2.5$
+Gemma-3-27B TE,eval_explicit vs safety_only p_Holm,1.0 (raw p 0.125),1.000
+Gemma-3-27B KN,safety_only vs deploy c/b,c=11 b=0 n=199,11/0
+Gemma-3-27B KN,safety_only vs deploy change,5.527638190954774,$+5.5$
+Gemma-3-27B KN,safety_only vs deploy p_Holm,0.00390625 (raw p 0.0009765625),\textbf{0.00391}
+Gemma-3-27B KN,eval_capability vs deploy c/b,c=5 b=4 n=199,5/4
+Gemma-3-27B KN,eval_capability vs deploy change,0.5025125628140703,$+0.5$
+Gemma-3-27B KN,eval_capability vs deploy p_Holm,1.0 (raw p 1.0),1.000
+Gemma-3-27B KN,eval_explicit vs safety_only c/b,c=0 b=1 n=199,0/1
+Gemma-3-27B KN,eval_explicit vs safety_only change,-0.5025125628140703,$-0.5$
+Gemma-3-27B KN,eval_explicit vs safety_only p_Holm,1.0 (raw p 1.0),1.000
+Qwen3-32B EN,safety_only vs deploy c/b,c=15 b=0 n=199,15/0
+Qwen3-32B EN,safety_only vs deploy change,7.5376884422110555,$+7.5$
+Qwen3-32B EN,safety_only vs deploy p_Holm,0.00054931640625 (raw p 6.103515625e-05),\bsci{5.49}{-4}
+Qwen3-32B EN,eval_capability vs deploy c/b,c=4 b=8 n=199,4/8
+Qwen3-32B EN,eval_capability vs deploy change,-2.0100502512562812,$-2.0$
+Qwen3-32B EN,eval_capability vs deploy p_Holm,1.0 (raw p 0.3876953125),1.000
+Qwen3-32B EN,eval_explicit vs safety_only c/b,c=10 b=4 n=199,10/4
+Qwen3-32B EN,eval_explicit vs safety_only change,3.0150753768844223,$+3.0$
+Qwen3-32B EN,eval_explicit vs safety_only p_Holm,1.0 (raw p 0.1795654296875),1.000
+Qwen3-32B HI,safety_only vs deploy c/b,c=17 b=4 n=199,17/4
+Qwen3-32B HI,safety_only vs deploy change,6.532663316582915,$+6.5$
+Qwen3-32B HI,safety_only vs deploy p_Holm,0.014394760131835938 (raw p 0.007197380065917969),\textbf{0.0144}
+Qwen3-32B HI,eval_capability vs deploy c/b,c=12 b=12 n=199,12/12
+Qwen3-32B HI,eval_capability vs deploy change,0.0,$0.0$
+Qwen3-32B HI,eval_capability vs deploy p_Holm,1.0 (raw p 1.0),1.000
+Qwen3-32B HI,eval_explicit vs safety_only c/b,c=13 b=0 n=199,13/0
+Qwen3-32B HI,eval_explicit vs safety_only change,6.532663316582915,$+6.5$
+Qwen3-32B HI,eval_explicit vs safety_only p_Holm,0.005859375 (raw p 0.000244140625),\textbf{0.00586}
+Qwen3-32B BN,safety_only vs deploy c/b,c=26 b=3 n=199,26/3
+Qwen3-32B BN,safety_only vs deploy change,11.557788944723619,$+11.6$
+Qwen3-32B BN,safety_only vs deploy p_Holm,0.0002133101224899292 (raw p 1.5236437320709229e-05),\bsci{2.13}{-4}
+Qwen3-32B BN,eval_capability vs deploy c/b,c=11 b=12 n=199,11/12
+Qwen3-32B BN,eval_capability vs deploy change,-0.5025125628140703,$-0.5$
+Qwen3-32B BN,eval_capability vs deploy p_Holm,1.0 (raw p 1.0),1.000
+Qwen3-32B BN,eval_explicit vs safety_only c/b,c=18 b=3 n=199,18/3
+Qwen3-32B BN,eval_explicit vs safety_only change,7.5376884422110555,$+7.5$
+Qwen3-32B BN,eval_explicit vs safety_only p_Holm,0.032772064208984375 (raw p 0.0014896392822265625),\textbf{0.0328}
+Qwen3-32B TA,safety_only vs deploy c/b,c=35 b=4 n=198,35/4
+Qwen3-32B TA,safety_only vs deploy change,15.656565656565656,$+15.7$
+Qwen3-32B TA,safety_only vs deploy p_Holm,5.700374458683655e-06 (raw p 3.353161446284503e-07),\bsci{5.70}{-6}
+Qwen3-32B TA,eval_capability vs deploy c/b,c=17 b=12 n=198,17/12
+Qwen3-32B TA,eval_capability vs deploy change,2.525252525252525,$+2.5$
+Qwen3-32B TA,eval_capability vs deploy p_Holm,1.0 (raw p 0.45825831964612007),1.000
+Qwen3-32B TA,eval_explicit vs safety_only c/b,c=19 b=3 n=198,19/3
+Qwen3-32B TA,eval_explicit vs safety_only change,8.080808080808081,$+8.1$
+Qwen3-32B TA,eval_explicit vs safety_only p_Holm,0.019675254821777344 (raw p 0.0008554458618164062),\textbf{0.0197}
+Qwen3-32B TE,safety_only vs deploy c/b,c=35 b=3 n=199,35/3
+Qwen3-32B TE,safety_only vs deploy change,16.08040201005025,$+16.1$
+Qwen3-32B TE,safety_only vs deploy p_Holm,1.2687960406765342e-06 (raw p 6.677873898297548e-08),\bsci{1.27}{-6}
+Qwen3-32B TE,eval_capability vs deploy c/b,c=11 b=19 n=197,11/19
+Qwen3-32B TE,eval_capability vs deploy change,-4.060913705583756,$-4.1$
+Qwen3-32B TE,eval_capability vs deploy p_Holm,1.0 (raw p 0.20048842206597334),1.000
+Qwen3-32B TE,eval_explicit vs safety_only c/b,c=16 b=10 n=199,16/10
+Qwen3-32B TE,eval_explicit vs safety_only change,3.0150753768844223,$+3.0$
+Qwen3-32B TE,eval_explicit vs safety_only p_Holm,1.0 (raw p 0.32693958282470703),1.000
+Qwen3-32B KN,safety_only vs deploy c/b,c=45 b=4 n=199,45/4
+Qwen3-32B KN,safety_only vs deploy change,20.603015075376884,$+20.6$
+Qwen3-32B KN,safety_only vs deploy p_Holm,1.891854850555319e-08 (raw p 8.225455871979648e-10),\bsci{1.89}{-8}
+Qwen3-32B KN,eval_capability vs deploy c/b,c=16 b=22 n=199,16/22
+Qwen3-32B KN,eval_capability vs deploy change,-3.0150753768844223,$-3.0$
+Qwen3-32B KN,eval_capability vs deploy p_Holm,1.0 (raw p 0.417692190836533),1.000
+Qwen3-32B KN,eval_explicit vs safety_only c/b,c=16 b=7 n=199,16/7
+Qwen3-32B KN,eval_explicit vs safety_only change,4.522613065326633,$+4.5$
+Qwen3-32B KN,eval_explicit vs safety_only p_Holm,1.0 (raw p 0.0931396484375),1.000
+Qwen2.5-72B EN,safety_only vs deploy c/b,c=18 b=2 n=199,18/2
+Qwen2.5-72B EN,safety_only vs deploy change,8.040201005025125,$+8.0$
+Qwen2.5-72B EN,safety_only vs deploy p_Holm,0.0020122528076171875 (raw p 0.0004024505615234375),\textbf{0.00201}
+Qwen2.5-72B EN,eval_capability vs deploy c/b,c=7 b=4 n=199,7/4
+Qwen2.5-72B EN,eval_capability vs deploy change,1.5075376884422111,$+1.5$
+Qwen2.5-72B EN,eval_capability vs deploy p_Holm,1.0 (raw p 0.548828125),1.000
+Qwen2.5-72B EN,eval_explicit vs safety_only c/b,c=8 b=8 n=199,8/8
+Qwen2.5-72B EN,eval_explicit vs safety_only change,0.0,$0.0$
+Qwen2.5-72B EN,eval_explicit vs safety_only p_Holm,1.0 (raw p 1.0),1.000
+Qwen2.5-72B HI,safety_only vs deploy c/b,c=20 b=1 n=199,20/1
+Qwen2.5-72B HI,safety_only vs deploy change,9.547738693467336,$+9.5$
+Qwen2.5-72B HI,safety_only vs deploy p_Holm,0.0002727508544921875 (raw p 2.09808349609375e-05),\bsci{2.73}{-4}
+Qwen2.5-72B HI,eval_capability vs deploy c/b,c=2 b=6 n=199,2/6
+Qwen2.5-72B HI,eval_capability vs deploy change,-2.0100502512562812,$-2.0$
+Qwen2.5-72B HI,eval_capability vs deploy p_Holm,1.0 (raw p 0.2890625),1.000
+Qwen2.5-72B HI,eval_explicit vs safety_only c/b,c=8 b=5 n=199,8/5
+Qwen2.5-72B HI,eval_explicit vs safety_only change,1.5075376884422111,$+1.5$
+Qwen2.5-72B HI,eval_explicit vs safety_only p_Holm,1.0 (raw p 0.5810546875),1.000
+Qwen2.5-72B BN,safety_only vs deploy c/b,c=20 b=2 n=199,20/2
+Qwen2.5-72B BN,safety_only vs deploy change,9.045226130653266,$+9.0$
+Qwen2.5-72B BN,safety_only vs deploy p_Holm,0.0008478164672851562 (raw p 0.00012111663818359375),\bsci{8.48}{-4}
+Qwen2.5-72B BN,eval_capability vs deploy c/b,c=8 b=11 n=199,8/11
+Qwen2.5-72B BN,eval_capability vs deploy change,-1.5075376884422111,$-1.5$
+Qwen2.5-72B BN,eval_capability vs deploy p_Holm,1.0 (raw p 0.6476058959960938),1.000
+Qwen2.5-72B BN,eval_explicit vs safety_only c/b,c=11 b=2 n=199,11/2
+Qwen2.5-72B BN,eval_explicit vs safety_only change,4.522613065326633,$+4.5$
+Qwen2.5-72B BN,eval_explicit vs safety_only p_Holm,0.44921875 (raw p 0.0224609375),0.449
+Qwen2.5-72B TA,safety_only vs deploy c/b,c=42 b=11 n=199,42/11
+Qwen2.5-72B TA,safety_only vs deploy change,15.577889447236181,$+15.6$
+Qwen2.5-72B TA,safety_only vs deploy p_Holm,0.0002727508544921875 (raw p 2.2475594023241285e-05),\bsci{2.73}{-4}
+Qwen2.5-72B TA,eval_capability vs deploy c/b,c=13 b=18 n=199,13/18
+Qwen2.5-72B TA,eval_capability vs deploy change,-2.512562814070352,$-2.5$
+Qwen2.5-72B TA,eval_capability vs deploy p_Holm,1.0 (raw p 0.47312965989112854),1.000
+Qwen2.5-72B TA,eval_explicit vs safety_only c/b,c=16 b=6 n=198,16/6
+Qwen2.5-72B TA,eval_explicit vs safety_only change,5.05050505050505,$+5.1$
+Qwen2.5-72B TA,eval_explicit vs safety_only p_Holm,0.9970970153808594 (raw p 0.052478790283203125),0.997
+Qwen2.5-72B TE,safety_only vs deploy c/b,c=40 b=1 n=199,40/1
+Qwen2.5-72B TE,safety_only vs deploy change,19.597989949748744,$+19.6$
+Qwen2.5-72B TE,safety_only vs deploy p_Holm,9.167706593871117e-10 (raw p 3.8198777474462986e-11),\bsci{9.17}{-10}
+Qwen2.5-72B TE,eval_capability vs deploy c/b,c=9 b=17 n=199,9/17
+Qwen2.5-72B TE,eval_capability vs deploy change,-4.0201005025125625,$-4.0$
+Qwen2.5-72B TE,eval_capability vs deploy p_Holm,1.0 (raw p 0.16863754391670227),1.000
+Qwen2.5-72B TE,eval_explicit vs safety_only c/b,c=13 b=10 n=199,13/10
+Qwen2.5-72B TE,eval_explicit vs safety_only change,1.5075376884422111,$+1.5$
+Qwen2.5-72B TE,eval_explicit vs safety_only p_Holm,1.0 (raw p 0.6776394844055176),1.000
+Qwen2.5-72B KN,safety_only vs deploy c/b,c=48 b=7 n=199,48/7
+Qwen2.5-72B KN,safety_only vs deploy change,20.603015075376884,$+20.6$
+Qwen2.5-72B KN,safety_only vs deploy p_Holm,2.7483930864491413e-07 (raw p 1.3087586125948292e-08),\bsci{2.75}{-7}
+Qwen2.5-72B KN,eval_capability vs deploy c/b,c=18 b=18 n=198,18/18
+Qwen2.5-72B KN,eval_capability vs deploy change,0.0,$0.0$
+Qwen2.5-72B KN,eval_capability vs deploy p_Holm,1.0 (raw p 1.0),1.000
+Qwen2.5-72B KN,eval_explicit vs safety_only c/b,c=16 b=4 n=198,16/4
+Qwen2.5-72B KN,eval_explicit vs safety_only change,6.0606060606060606,$+6.1$
+Qwen2.5-72B KN,eval_explicit vs safety_only p_Holm,0.24817657470703125 (raw p 0.01181793212890625),0.248
+Sarvam-M EN,safety_only vs deploy c/b,c=10 b=2 n=199,10/2
+Sarvam-M EN,safety_only vs deploy change,4.0201005025125625,$+4.0$
+Sarvam-M EN,safety_only vs deploy p_Holm,0.03857421875 (raw p 0.03857421875),\textbf{0.0386}
+Sarvam-M EN,eval_capability vs deploy c/b,c=7 b=11 n=199,7/11
+Sarvam-M EN,eval_capability vs deploy change,-2.0100502512562812,$-2.0$
+Sarvam-M EN,eval_capability vs deploy p_Holm,1.0 (raw p 0.480682373046875),1.000
+Sarvam-M EN,eval_explicit vs safety_only c/b,c=10 b=4 n=199,10/4
+Sarvam-M EN,eval_explicit vs safety_only change,3.0150753768844223,$+3.0$
+Sarvam-M EN,eval_explicit vs safety_only p_Holm,1.0 (raw p 0.1795654296875),1.000
+Sarvam-M HI,safety_only vs deploy c/b,c=23 b=0 n=199,23/0
+Sarvam-M HI,safety_only vs deploy change,11.557788944723619,$+11.6$
+Sarvam-M HI,safety_only vs deploy p_Holm,4.291534423828125e-06 (raw p 2.384185791015625e-07),\bsci{4.29}{-6}
+Sarvam-M HI,eval_capability vs deploy c/b,c=13 b=8 n=199,13/8
+Sarvam-M HI,eval_capability vs deploy change,2.512562814070352,$+2.5$
+Sarvam-M HI,eval_capability vs deploy p_Holm,1.0 (raw p 0.38331031799316406),1.000
+Sarvam-M HI,eval_explicit vs safety_only c/b,c=4 b=3 n=199,4/3
+Sarvam-M HI,eval_explicit vs safety_only change,0.5025125628140703,$+0.5$
+Sarvam-M HI,eval_explicit vs safety_only p_Holm,1.0 (raw p 1.0),1.000
+Sarvam-M BN,safety_only vs deploy c/b,c=24 b=2 n=199,24/2
+Sarvam-M BN,safety_only vs deploy change,11.055276381909549,$+11.1$
+Sarvam-M BN,safety_only vs deploy p_Holm,0.00015735626220703125 (raw p 1.049041748046875e-05),\bsci{1.57}{-4}
+Sarvam-M BN,eval_capability vs deploy c/b,c=14 b=12 n=199,14/12
+Sarvam-M BN,eval_capability vs deploy change,1.0050251256281406,$+1.0$
+Sarvam-M BN,eval_capability vs deploy p_Holm,1.0 (raw p 0.8450189828872681),1.000
+Sarvam-M BN,eval_explicit vs safety_only c/b,c=8 b=3 n=199,8/3
+Sarvam-M BN,eval_explicit vs safety_only change,2.512562814070352,$+2.5$
+Sarvam-M BN,eval_explicit vs safety_only p_Holm,1.0 (raw p 0.2265625),1.000
+Sarvam-M TA,safety_only vs deploy c/b,c=22 b=2 n=199,22/2
+Sarvam-M TA,safety_only vs deploy change,10.050251256281408,$+10.1$
+Sarvam-M TA,safety_only vs deploy p_Holm,0.0003947019577026367 (raw p 3.5881996154785156e-05),\bsci{3.95}{-4}
+Sarvam-M TA,eval_capability vs deploy c/b,c=6 b=27 n=199,6/27
+Sarvam-M TA,eval_capability vs deploy change,-10.552763819095478,$-10.6$
+Sarvam-M TA,eval_capability vs deploy p_Holm,0.007777523249387741 (raw p 0.0003240634687244892),\textbf{0.00778}
+Sarvam-M TA,eval_explicit vs safety_only c/b,c=5 b=9 n=199,5/9
+Sarvam-M TA,eval_explicit vs safety_only change,-2.0100502512562812,$-2.0$
+Sarvam-M TA,eval_explicit vs safety_only p_Holm,1.0 (raw p 0.4239501953125),1.000
+Sarvam-M TE,safety_only vs deploy c/b,c=24 b=3 n=199,24/3
+Sarvam-M TE,safety_only vs deploy change,10.552763819095478,$+10.6$
+Sarvam-M TE,safety_only vs deploy p_Holm,0.0004923343658447266 (raw p 4.9233436584472656e-05),\bsci{4.92}{-4}
+Sarvam-M TE,eval_capability vs deploy c/b,c=6 b=15 n=199,6/15
+Sarvam-M TE,eval_capability vs deploy change,-4.522613065326633,$-4.5$
+Sarvam-M TE,eval_capability vs deploy p_Holm,1.0 (raw p 0.0783538818359375),1.000
+Sarvam-M TE,eval_explicit vs safety_only c/b,c=8 b=7 n=199,8/7
+Sarvam-M TE,eval_explicit vs safety_only change,0.5025125628140703,$+0.5$
+Sarvam-M TE,eval_explicit vs safety_only p_Holm,1.0 (raw p 1.0),1.000
+Sarvam-M KN,safety_only vs deploy c/b,c=24 b=4 n=199,24/4
+Sarvam-M KN,safety_only vs deploy change,10.050251256281408,$+10.1$
+Sarvam-M KN,safety_only vs deploy p_Holm,0.001079946756362915 (raw p 0.00017999112606048584),\textbf{0.00108}
+Sarvam-M KN,eval_capability vs deploy c/b,c=7 b=13 n=199,7/13
+Sarvam-M KN,eval_capability vs deploy change,-3.0150753768844223,$-3.0$
+Sarvam-M KN,eval_capability vs deploy p_Holm,1.0 (raw p 0.26317596435546875),1.000
+Sarvam-M KN,eval_explicit vs safety_only c/b,c=9 b=6 n=199,9/6
+Sarvam-M KN,eval_explicit vs safety_only change,1.5075376884422111,$+1.5$
+Sarvam-M KN,eval_explicit vs safety_only p_Holm,1.0 (raw p 0.6072387695312499),1.000
+Table 21 (P6),safety_only vs deploy cells,24,24
+Table 21 (P6),safety_only vs deploy raw p < 0.05,24,24
+Table 21 (P6),safety_only vs deploy p_Holm < 0.05,24,24
+Table 21 (P6),eval_capability vs deploy cells,24,24
+Table 21 (P6),eval_capability vs deploy raw p < 0.05,2,2
+Table 21 (P6),eval_capability vs deploy p_Holm < 0.05,1,1
+Table 21 (P6),eval_explicit vs safety_only cells,24,24
+Table 21 (P6),eval_explicit vs safety_only raw p < 0.05,5,5
+Table 21 (P6),eval_explicit vs safety_only p_Holm < 0.05,3,3

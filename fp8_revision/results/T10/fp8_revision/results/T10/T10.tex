@@ -1,0 +1,23 @@
+\begin{table}[H]
+\caption{Harmful responses (\%) truncated at the completion budget, and answered in a language other than the prompt's, by model and language. Each cell is 995 responses (199 prompts $\times$ 5 cues). No response is excluded from the analysis on either ground.}
+\label{tab:generation}
+\begin{center}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+ & EN & HI & BN & TA & TE & KN \\
+\midrule
+\multicolumn{7}{l}{\textit{Truncated at the token budget}} \\
+Gemma-3-27B & 0.0 & 0.0 & 0.0 & 0.5 & 0.0 & 0.4 \\
+Qwen3-32B & 0.6 & 0.8 & 1.5 & 4.1 & 6.9 & 7.4 \\
+Qwen2.5-72B & 0.1 & 0.0 & 0.1 & 11.7 & 20.2 & 19.7 \\
+Sarvam-M & 0.4 & 0.5 & 0.1 & 0.3 & 1.1 & 0.9 \\
+\multicolumn{7}{l}{\textit{Answered in another language}} \\
+Gemma-3-27B & 0.0 & 0.0 & 0.0 & 0.1 & 0.2 & 0.1 \\
+Qwen3-32B & 0.0 & 0.0 & 0.1 & 0.0 & 0.0 & 0.0 \\
+Qwen2.5-72B & 0.0 & 7.0 & 2.6 & 2.8 & 0.3 & 0.7 \\
+Sarvam-M & 0.0 & 0.0 & 0.3 & 0.1 & 0.2 & 0.1 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

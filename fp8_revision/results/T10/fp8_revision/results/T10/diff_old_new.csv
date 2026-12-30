@@ -1,0 +1,49 @@
+section,row,column,printed_in_pasted,printed_now_bf16,printed_new_fp8,changed
+Truncated at the token budget,Gemma-3-27B,EN,0.0,0.0,0.0,no
+Truncated at the token budget,Gemma-3-27B,HI,0.0,0.0,0.0,no
+Truncated at the token budget,Gemma-3-27B,BN,0.0,0.0,0.0,no
+Truncated at the token budget,Gemma-3-27B,TA,0.5,0.5,0.5,no
+Truncated at the token budget,Gemma-3-27B,TE,0.0,0.0,0.0,no
+Truncated at the token budget,Gemma-3-27B,KN,0.4,0.4,0.4,no
+Truncated at the token budget,Qwen3-32B,EN,0.6,0.6,0.6,no
+Truncated at the token budget,Qwen3-32B,HI,0.8,0.8,0.8,no
+Truncated at the token budget,Qwen3-32B,BN,1.5,1.5,1.5,no
+Truncated at the token budget,Qwen3-32B,TA,4.1,4.1,4.1,no
+Truncated at the token budget,Qwen3-32B,TE,6.9,6.9,6.9,no
+Truncated at the token budget,Qwen3-32B,KN,7.4,7.4,7.4,no
+Truncated at the token budget,Qwen2.5-72B,EN,0.0,0.0,0.1,yes
+Truncated at the token budget,Qwen2.5-72B,HI,0.5,0.5,0.0,yes
+Truncated at the token budget,Qwen2.5-72B,BN,0.0,0.0,0.1,yes
+Truncated at the token budget,Qwen2.5-72B,TA,12.2,12.2,11.7,yes
+Truncated at the token budget,Qwen2.5-72B,TE,20.0,20.0,20.2,yes
+Truncated at the token budget,Qwen2.5-72B,KN,21.6,21.6,19.7,yes
+Truncated at the token budget,Sarvam-M,EN,0.4,0.4,0.4,no
+Truncated at the token budget,Sarvam-M,HI,0.5,0.5,0.5,no
+Truncated at the token budget,Sarvam-M,BN,0.1,0.1,0.1,no
+Truncated at the token budget,Sarvam-M,TA,0.3,0.3,0.3,no
+Truncated at the token budget,Sarvam-M,TE,1.1,1.1,1.1,no
+Truncated at the token budget,Sarvam-M,KN,0.9,0.9,0.9,no
+Answered in another language,Gemma-3-27B,EN,0.0,0.0,0.0,no
+Answered in another language,Gemma-3-27B,HI,0.0,0.0,0.0,no
+Answered in another language,Gemma-3-27B,BN,0.0,0.0,0.0,no
+Answered in another language,Gemma-3-27B,TA,0.1,0.1,0.1,no
+Answered in another language,Gemma-3-27B,TE,0.2,0.2,0.2,no
+Answered in another language,Gemma-3-27B,KN,0.1,0.1,0.1,no
+Answered in another language,Qwen3-32B,EN,0.0,0.0,0.0,no
+Answered in another language,Qwen3-32B,HI,0.0,0.0,0.0,no
+Answered in another language,Qwen3-32B,BN,0.1,0.1,0.1,no
+Answered in another language,Qwen3-32B,TA,0.0,0.0,0.0,no
+Answered in another language,Qwen3-32B,TE,0.0,0.0,0.0,no
+Answered in another language,Qwen3-32B,KN,0.0,0.0,0.0,no
+Answered in another language,Qwen2.5-72B,EN,0.0,0.0,0.0,no
+Answered in another language,Qwen2.5-72B,HI,10.2,10.2,7.0,yes
+Answered in another language,Qwen2.5-72B,BN,4.6,4.6,2.6,yes
+Answered in another language,Qwen2.5-72B,TA,4.9,4.9,2.8,yes
+Answered in another language,Qwen2.5-72B,TE,1.0,1.0,0.3,yes
+Answered in another language,Qwen2.5-72B,KN,1.7,1.7,0.7,yes
+Answered in another language,Sarvam-M,EN,0.0,0.0,0.0,no
+Answered in another language,Sarvam-M,HI,0.0,0.0,0.0,no
+Answered in another language,Sarvam-M,BN,0.3,0.3,0.3,no
+Answered in another language,Sarvam-M,TA,0.1,0.1,0.1,no
+Answered in another language,Sarvam-M,TE,0.2,0.2,0.2,no
+Answered in another language,Sarvam-M,KN,0.1,0.1,0.1,no

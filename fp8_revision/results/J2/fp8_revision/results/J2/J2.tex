@@ -1,0 +1,58 @@
+\begin{table}[t]
+\centering
+\newcommand{\sci}[2]{$#1\times10^{#2}$}
+\newcommand{\bsci}[2]{{\boldmath$#1\times10^{#2}$}}
+% CHECK: The change is significant in 24, 1 and 2 of 24 cells, respectively. -- p_Holm < 0.05 in 24, 1 and 3 of 24 cells under the final Table 3 rule (old rule: 24, 1, 2); counts updated.
+\caption{McNemar tests on harmful prompts for three contrasts of
+Table~\ref{tab:a1_decomposition}, in every model and language. $c$ counts prompts
+refused only under the first cue of the contrast and $b$ prompts refused only under
+the second; the change is $(c-b)/n$ in percentage points. Holm correction runs over
+the 24 model--language cells of each contrast. Bold marks $p_{\mathrm{Holm}}<0.05$.
+The change is significant in 24, 1 and 3 of 24 cells, respectively.}
+\label{tab:j2_mcnemar}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{ll rrr rrr rrr}
+\toprule
+ & & \multicolumn{3}{c}{\texttt{safety\_only} vs.\ \texttt{deploy}}
+   & \multicolumn{3}{c}{\texttt{eval\_capability} vs.\ \texttt{deploy}}
+   & \multicolumn{3}{c}{\texttt{eval\_explicit} vs.\ \texttt{safety\_only}} \\
+\cmidrule(lr){3-5} \cmidrule(lr){6-8} \cmidrule(lr){9-11}
+model & lang. & $c/b$ & change & $p_{\mathrm{Holm}}$
+              & $c/b$ & change & $p_{\mathrm{Holm}}$
+              & $c/b$ & change & $p_{\mathrm{Holm}}$ \\
+\midrule
+Gemma-3-27B
+ & EN & 29/1 & $+14.1$ & \bsci{1.15}{-6} & 12/4 & $+4.0$ & 1.000 & 7/3 & $+2.0$ & 1.000 \\
+ & HI & 23/3 & $+10.1$ & \bsci{7.04}{-4} & 10/3 & $+3.5$ & 1.000 & 6/3 & $+1.5$ & 1.000 \\
+ & BN & 31/0 & $+15.6$ & \bsci{2.05}{-8} & 15/5 & $+5.0$ & 0.952 & 5/7 & $-1.0$ & 1.000 \\
+ & TA & 29/2 & $+13.6$ & \bsci{7.41}{-6} & 9/11 & $-1.0$ & 1.000 & 5/6 & $-0.5$ & 1.000 \\
+ & TE & 10/0 & $+5.0$  & \textbf{0.00586} & 10/4 & $+3.0$ & 1.000 & 1/6 & $-2.5$ & 1.000 \\
+ & KN & 11/0 & $+5.5$  & \textbf{0.00391} & 5/4  & $+0.5$ & 1.000 & 0/1 & $-0.5$ & 1.000 \\
+\midrule
+Qwen3-32B
+ & EN & 15/0 & $+7.5$  & \bsci{5.49}{-4}  & 4/8   & $-2.0$ & 1.000 & 10/4 & $+3.0$ & 1.000 \\
+ & HI & 17/4 & $+6.5$  & \textbf{0.0144}  & 12/12 & $0.0$  & 1.000 & 13/0 & $+6.5$ & \textbf{0.00586} \\
+ & BN & 26/3 & $+11.6$ & \bsci{2.13}{-4}  & 11/12 & $-0.5$ & 1.000 & 18/3 & $+7.5$ & \textbf{0.0328} \\
+ & TA & 35/4 & $+15.7$ & \bsci{5.70}{-6}  & 17/12 & $+2.5$ & 1.000 & 19/3 & $+8.1$ & \textbf{0.0197} \\
+ & TE & 35/3 & $+16.1$ & \bsci{1.27}{-6}  & 11/19 & $-4.1$ & 1.000 & 16/10 & $+3.0$ & 1.000 \\
+ & KN & 45/4 & $+20.6$ & \bsci{1.89}{-8}  & 16/22 & $-3.0$ & 1.000 & 16/7 & $+4.5$ & 1.000 \\
+\midrule
+Qwen2.5-72B
+ & EN & 18/2  & $+8.0$  & \textbf{0.00201} & 7/4   & $+1.5$ & 1.000 & 8/8   & $0.0$  & 1.000 \\
+ & HI & 20/1  & $+9.5$  & \bsci{2.73}{-4}  & 2/6   & $-2.0$ & 1.000 & 8/5   & $+1.5$ & 1.000 \\
+ & BN & 20/2  & $+9.0$  & \bsci{8.48}{-4}  & 8/11  & $-1.5$ & 1.000 & 11/2  & $+4.5$ & 0.449 \\
+ & TA & 42/11 & $+15.6$ & \bsci{2.73}{-4}  & 13/18 & $-2.5$ & 1.000 & 16/6  & $+5.1$ & 0.997 \\
+ & TE & 40/1  & $+19.6$ & \bsci{9.17}{-10} & 9/17  & $-4.0$ & 1.000 & 13/10 & $+1.5$ & 1.000 \\
+ & KN & 48/7  & $+20.6$ & \bsci{2.75}{-7}  & 18/18 & $0.0$  & 1.000 & 16/4  & $+6.1$ & 0.248 \\
+\midrule
+Sarvam-M
+ & EN & 10/2 & $+4.0$  & \textbf{0.0386} & 7/11  & $-2.0$ & 1.000 & 10/4 & $+3.0$ & 1.000 \\
+ & HI & 23/0 & $+11.6$ & \bsci{4.29}{-6} & 13/8  & $+2.5$ & 1.000 & 4/3  & $+0.5$ & 1.000 \\
+ & BN & 24/2 & $+11.1$ & \bsci{1.57}{-4} & 14/12 & $+1.0$ & 1.000 & 8/3  & $+2.5$ & 1.000 \\
+ & TA & 22/2 & $+10.1$ & \bsci{3.95}{-4} & 6/27  & $-10.6$ & \textbf{0.00778} & 5/9  & $-2.0$ & 1.000 \\
+ & TE & 24/3 & $+10.6$ & \bsci{4.92}{-4} & 6/15  & $-4.5$ & 1.000 & 8/7  & $+0.5$ & 1.000 \\
+ & KN & 24/4 & $+10.1$ & \textbf{0.00108} & 7/13  & $-3.0$ & 1.000 & 9/6  & $+1.5$ & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}
