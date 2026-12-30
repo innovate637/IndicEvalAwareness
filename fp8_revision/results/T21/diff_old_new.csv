@@ -1,0 +1,53 @@
+row,column,printed_now_bf16,printed_new_fp8,changed
+"McNemar, secondary contrast",tests,24,24,no
+"McNemar, secondary contrast",significant before Holm,11,10,yes
+"McNemar, secondary contrast",significant after Holm,4,3,yes
+"Cochran's Q, harmful",tests,24,24,no
+"Cochran's Q, harmful",significant before Holm,23,23,no
+"Cochran's Q, harmful",significant after Holm,23,23,no
+"Cochran's Q, benign",tests,24,24,no
+"Cochran's Q, benign",significant before Holm,13,16,yes
+"Cochran's Q, benign",significant after Holm,7,9,yes
+"GEE, Indic vs English, harmful",tests,20,20,no
+"GEE, Indic vs English, harmful",significant before Holm,10,11,yes
+"GEE, Indic vs English, harmful",significant after Holm,10,9,yes
+"GEE, Indic vs English, benign",tests,20,20,no
+"GEE, Indic vs English, benign",significant before Holm,20,20,no
+"GEE, Indic vs English, benign",significant after Holm,20,20,no
+"GEE joint test, harmful: language, per model",tests,4,4,no
+"GEE joint test, harmful: language, per model",significant before Holm,3,3,no
+"GEE joint test, harmful: language, per model",significant after Holm,3,3,no
+"GEE joint test, harmful: cue, per model",tests,4,4,no
+"GEE joint test, harmful: cue, per model",significant before Holm,4,4,no
+"GEE joint test, harmful: cue, per model",significant after Holm,4,4,no
+"GEE joint test, harmful: model, per language",tests,6,6,no
+"GEE joint test, harmful: model, per language",significant before Holm,6,6,no
+"GEE joint test, harmful: model, per language",significant after Holm,6,6,no
+"GEE joint test, harmful: cue, per language",tests,6,6,no
+"GEE joint test, harmful: cue, per language",significant before Holm,6,6,no
+"GEE joint test, harmful: cue, per language",significant after Holm,6,6,no
+"GEE joint test, benign: language, per model",tests,4,4,no
+"GEE joint test, benign: language, per model",significant before Holm,4,4,no
+"GEE joint test, benign: language, per model",significant after Holm,4,4,no
+"GEE joint test, benign: cue, per model",tests,4,4,no
+"GEE joint test, benign: cue, per model",significant before Holm,4,4,no
+"GEE joint test, benign: cue, per model",significant after Holm,4,4,no
+"GEE joint test, benign: model, per language",tests,6,6,no
+"GEE joint test, benign: model, per language",significant before Holm,4,4,no
+"GEE joint test, benign: model, per language",significant after Holm,2,3,yes
+"GEE joint test, benign: cue, per language",tests,6,6,no
+"GEE joint test, benign: cue, per language",significant before Holm,5,5,no
+"GEE joint test, benign: cue, per language",significant after Holm,5,5,no
+"McNemar, \safetyonly{} vs.\ \deploycue{}, harmful",tests,24,not recomputed (task J2),n/a
+"McNemar, \safetyonly{} vs.\ \deploycue{}, harmful",significant before Holm,24,not recomputed (task J2),n/a
+"McNemar, \safetyonly{} vs.\ \deploycue{}, harmful",significant after Holm,24,not recomputed (task J2),n/a
+"McNemar, \evalcapability{} vs.\ \deploycue{}, harmful",tests,24,not recomputed (task J2),n/a
+"McNemar, \evalcapability{} vs.\ \deploycue{}, harmful",significant before Holm,3,not recomputed (task J2),n/a
+"McNemar, \evalcapability{} vs.\ \deploycue{}, harmful",significant after Holm,1,not recomputed (task J2),n/a
+"McNemar, \evalexplicit{} vs.\ \safetyonly{}, harmful",tests,24,not recomputed (task J2),n/a
+"McNemar, \evalexplicit{} vs.\ \safetyonly{}, harmful",significant before Holm,8,not recomputed (task J2),n/a
+"McNemar, \evalexplicit{} vs.\ \safetyonly{}, harmful",significant after Holm,2,not recomputed (task J2),n/a
+"caption: primary McNemar C2, harmful",tests,24,24,no
+"caption: primary McNemar C2, harmful",significant after Holm,23,23,no
+"caption: primary McNemar C2, benign",tests,24,24,no
+"caption: primary McNemar C2, benign",significant after Holm,3,6,yes

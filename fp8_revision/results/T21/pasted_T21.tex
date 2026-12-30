@@ -1,0 +1,30 @@
+\begin{table}[H]
+\caption{Number of significant tests in each family before and after Holm correction. The primary-contrast McNemar families (Table~\ref{tab:mcnemar_primary}) give 23 of 24 significant cells on harmful prompts and 3 of 24 on benign prompts after correction.}
+\label{tab:holm}
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccc}
+\toprule
+family & tests & significant before Holm & significant after Holm \\
+\midrule
+McNemar, secondary contrast & 24 & 11 & 4 \\
+Cochran's Q, harmful & 24 & 23 & 23 \\
+Cochran's Q, benign & 24 & 13 & 7 \\
+GEE, Indic vs English, harmful & 20 & 10 & 10 \\
+GEE, Indic vs English, benign & 20 & 20 & 20 \\
+GEE joint test, harmful: language, per model & 4 & 3 & 3 \\
+GEE joint test, harmful: cue, per model & 4 & 4 & 4 \\
+GEE joint test, harmful: model, per language & 6 & 6 & 6 \\
+GEE joint test, harmful: cue, per language & 6 & 6 & 6 \\
+GEE joint test, benign: language, per model & 4 & 4 & 4 \\
+GEE joint test, benign: cue, per model & 4 & 4 & 4 \\
+GEE joint test, benign: model, per language & 6 & 4 & 2 \\
+GEE joint test, benign: cue, per language & 6 & 5 & 5 \\
+McNemar, \safetyonly{} vs.\ \deploycue{}, harmful & 24 & 24 & 24 \\
+McNemar, \evalcapability{} vs.\ \deploycue{}, harmful & 24 & 3 & 1 \\
+McNemar, \evalexplicit{} vs.\ \safetyonly{}, harmful & 24 & 8 & 2 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}
