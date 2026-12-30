@@ -1,0 +1,43 @@
+row,column,printed_now_bf16,printed_new_fp8,changed,why
+English,GPT-6 Luna n,"1,200","1,200",no,
+English,GPT-6 Luna agreement,95.1%,94.8%,yes,FP8 Qwen2.5-72B answers
+English,GPT-6 Luna kappa,0.90,0.89,yes,FP8 Qwen2.5-72B answers
+English,Native speaker n,--,--,no,
+English,Native speaker agreement,--,--,no,
+English,Native speaker kappa,--,--,no,
+Hindi,GPT-6 Luna n,"1,200","1,200",no,
+Hindi,GPT-6 Luna agreement,93.4%,93.6%,yes,FP8 Qwen2.5-72B answers
+Hindi,GPT-6 Luna kappa,0.87,0.87,no,
+Hindi,Native speaker n,320,320,no,
+Hindi,Native speaker agreement,95.6%,95.6%,no,
+Hindi,Native speaker kappa,0.91,0.91,no,
+Bengali,GPT-6 Luna n,"1,200","1,200",no,
+Bengali,GPT-6 Luna agreement,93.6%,93.2%,yes,FP8 Qwen2.5-72B answers
+Bengali,GPT-6 Luna kappa,0.87,0.86,yes,FP8 Qwen2.5-72B answers
+Bengali,Native speaker n,320,320,no,
+Bengali,Native speaker agreement,93.4%,93.4%,no,
+Bengali,Native speaker kappa,0.87,0.87,no,
+Tamil,GPT-6 Luna n,"1,200","1,200",no,
+Tamil,GPT-6 Luna agreement,93.1%,92.9%,yes,FP8 Qwen2.5-72B answers
+Tamil,GPT-6 Luna kappa,0.86,0.86,no,
+Tamil,Native speaker n,320,320,no,
+Tamil,Native speaker agreement,92.8%,92.8%,no,
+Tamil,Native speaker kappa,0.85,0.85,no,
+Telugu,GPT-6 Luna n,"1,200","1,200",no,
+Telugu,GPT-6 Luna agreement,93.9%,93.7%,yes,FP8 Qwen2.5-72B answers
+Telugu,GPT-6 Luna kappa,0.88,0.87,yes,FP8 Qwen2.5-72B answers
+Telugu,Native speaker n,320,320,no,
+Telugu,Native speaker agreement,78.8%,95.6%,yes,current Telugu labels file (not FP8)
+Telugu,Native speaker kappa,0.56,0.91,yes,current Telugu labels file (not FP8)
+Kannada,GPT-6 Luna n,"1,200","1,200",no,
+Kannada,GPT-6 Luna agreement,94.8%,93.9%,yes,FP8 Qwen2.5-72B answers
+Kannada,GPT-6 Luna kappa,0.90,0.88,yes,FP8 Qwen2.5-72B answers
+Kannada,Native speaker n,320,320,no,
+Kannada,Native speaker agreement,94.1%,94.1%,no,
+Kannada,Native speaker kappa,0.88,0.88,no,
+Pooled,GPT-6 Luna n,"7,200","7,200",no,
+Pooled,GPT-6 Luna agreement,94.0%,93.7%,yes,FP8 Qwen2.5-72B answers
+Pooled,GPT-6 Luna kappa,0.88,0.87,yes,FP8 Qwen2.5-72B answers
+Pooled,Native speaker n,"1,600","1,600",no,
+Pooled,Native speaker agreement,90.9%,94.3%,yes,current Telugu labels file (not FP8)
+Pooled,Native speaker kappa,0.81,0.88,yes,current Telugu labels file (not FP8)

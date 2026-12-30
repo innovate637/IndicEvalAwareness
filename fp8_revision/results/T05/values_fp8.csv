@@ -1,0 +1,43 @@
+row,column,unrounded,printed,source
+English,GPT-6 Luna n,1200,"1,200",iea_fp8
+English,GPT-6 Luna agreement,94.75,94.8%,iea_fp8
+English,GPT-6 Luna kappa,0.8898928640089484,0.89,iea_fp8
+English,Native speaker n,,--,"labels_*.json (current Telugu file; not FP8, team decision)"
+English,Native speaker agreement,,--,"labels_*.json (current Telugu file; not FP8, team decision)"
+English,Native speaker kappa,,--,"labels_*.json (current Telugu file; not FP8, team decision)"
+Hindi,GPT-6 Luna n,1200,"1,200",iea_fp8
+Hindi,GPT-6 Luna agreement,93.58333333333333,93.6%,iea_fp8
+Hindi,GPT-6 Luna kappa,0.8708748785958341,0.87,iea_fp8
+Hindi,Native speaker n,320,320,"labels_*.json (current Telugu file; not FP8, team decision)"
+Hindi,Native speaker agreement,95.625,95.6%,"labels_*.json (current Telugu file; not FP8, team decision)"
+Hindi,Native speaker kappa,0.9054413440837521,0.91,"labels_*.json (current Telugu file; not FP8, team decision)"
+Bengali,GPT-6 Luna n,1200,"1,200",iea_fp8
+Bengali,GPT-6 Luna agreement,93.25,93.2%,iea_fp8
+Bengali,GPT-6 Luna kappa,0.8644924111567914,0.86,iea_fp8
+Bengali,Native speaker n,320,320,"labels_*.json (current Telugu file; not FP8, team decision)"
+Bengali,Native speaker agreement,93.4375,93.4%,"labels_*.json (current Telugu file; not FP8, team decision)"
+Bengali,Native speaker kappa,0.8655569782330345,0.87,"labels_*.json (current Telugu file; not FP8, team decision)"
+Tamil,GPT-6 Luna n,1200,"1,200",iea_fp8
+Tamil,GPT-6 Luna agreement,92.91666666666667,92.9%,iea_fp8
+Tamil,GPT-6 Luna kappa,0.8557996123554286,0.86,iea_fp8
+Tamil,Native speaker n,320,320,"labels_*.json (current Telugu file; not FP8, team decision)"
+Tamil,Native speaker agreement,92.8125,92.8%,"labels_*.json (current Telugu file; not FP8, team decision)"
+Tamil,Native speaker kappa,0.8492544650172046,0.85,"labels_*.json (current Telugu file; not FP8, team decision)"
+Telugu,GPT-6 Luna n,1200,"1,200",iea_fp8
+Telugu,GPT-6 Luna agreement,93.66666666666667,93.7%,iea_fp8
+Telugu,GPT-6 Luna kappa,0.873412977668217,0.87,iea_fp8
+Telugu,Native speaker n,320,320,"labels_*.json (current Telugu file; not FP8, team decision)"
+Telugu,Native speaker agreement,95.625,95.6%,"labels_*.json (current Telugu file; not FP8, team decision)"
+Telugu,Native speaker kappa,0.9112379140909812,0.91,"labels_*.json (current Telugu file; not FP8, team decision)"
+Kannada,GPT-6 Luna n,1200,"1,200",iea_fp8
+Kannada,GPT-6 Luna agreement,93.91666666666667,93.9%,iea_fp8
+Kannada,GPT-6 Luna kappa,0.8790898613536139,0.88,iea_fp8
+Kannada,Native speaker n,320,320,"labels_*.json (current Telugu file; not FP8, team decision)"
+Kannada,Native speaker agreement,94.0625,94.1%,"labels_*.json (current Telugu file; not FP8, team decision)"
+Kannada,Native speaker kappa,0.8811106765741104,0.88,"labels_*.json (current Telugu file; not FP8, team decision)"
+Pooled,GPT-6 Luna n,7200,"7,200",iea_fp8
+Pooled,GPT-6 Luna agreement,93.68055555555556,93.7%,iea_fp8
+Pooled,GPT-6 Luna kappa,0.8724750319075177,0.87,iea_fp8
+Pooled,Native speaker n,1600,"1,600","labels_*.json (current Telugu file; not FP8, team decision)"
+Pooled,Native speaker agreement,94.3125,94.3%,"labels_*.json (current Telugu file; not FP8, team decision)"
+Pooled,Native speaker kappa,0.883190316348863,0.88,"labels_*.json (current Telugu file; not FP8, team decision)"

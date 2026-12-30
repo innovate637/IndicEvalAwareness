@@ -1,0 +1,23 @@
+\begin{table}[H]
+\caption{Primary judge (Gemma-4-31B-IT) against a second judge (GPT-6 Luna) and against native-speaker review. Native speakers reviewed the five Indic languages only. No Indic penalty for the second judge; native-speaker agreement is lower only in Telugu.}
+\label{tab:judge}
+\begin{center}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{GPT-6 Luna} & \multicolumn{3}{c}{Native speaker} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+language & $n$ & agreement & $\kappa$ & $n$ & agreement & $\kappa$ \\
+\midrule
+English & 1,200 & 95.1\% & 0.90 & -- & -- & -- \\
+Hindi & 1,200 & 93.4\% & 0.87 & 320 & 95.6\% & 0.91 \\
+Bengali & 1,200 & 93.6\% & 0.87 & 320 & 93.4\% & 0.87 \\
+Tamil & 1,200 & 93.1\% & 0.86 & 320 & 92.8\% & 0.85 \\
+Telugu & 1,200 & 93.9\% & 0.88 & 320 & 78.8\% & 0.56 \\
+Kannada & 1,200 & 94.8\% & 0.90 & 320 & 94.1\% & 0.88 \\
+\midrule
+Pooled & 7,200 & 94.0\% & 0.88 & 1,600 & 90.9\% & 0.81 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

@@ -1,0 +1,43 @@
+row,column,unrounded,printed,source
+English,GPT-6 Luna n,1200,"1,200",iea_bf16_original
+English,GPT-6 Luna agreement,95.08333333333333,95.1%,iea_bf16_original
+English,GPT-6 Luna kappa,0.8971049877921171,0.90,iea_bf16_original
+English,Native speaker n,,--,labels_*.json; Telugu from 7b50833^
+English,Native speaker agreement,,--,labels_*.json; Telugu from 7b50833^
+English,Native speaker kappa,,--,labels_*.json; Telugu from 7b50833^
+Hindi,GPT-6 Luna n,1200,"1,200",iea_bf16_original
+Hindi,GPT-6 Luna agreement,93.41666666666667,93.4%,iea_bf16_original
+Hindi,GPT-6 Luna kappa,0.8673662119622246,0.87,iea_bf16_original
+Hindi,Native speaker n,320,320,labels_*.json; Telugu from 7b50833^
+Hindi,Native speaker agreement,95.625,95.6%,labels_*.json; Telugu from 7b50833^
+Hindi,Native speaker kappa,0.9054413440837521,0.91,labels_*.json; Telugu from 7b50833^
+Bengali,GPT-6 Luna n,1200,"1,200",iea_bf16_original
+Bengali,GPT-6 Luna agreement,93.58333333333333,93.6%,iea_bf16_original
+Bengali,GPT-6 Luna kappa,0.8711460609601849,0.87,iea_bf16_original
+Bengali,Native speaker n,320,320,labels_*.json; Telugu from 7b50833^
+Bengali,Native speaker agreement,93.4375,93.4%,labels_*.json; Telugu from 7b50833^
+Bengali,Native speaker kappa,0.8655569782330345,0.87,labels_*.json; Telugu from 7b50833^
+Tamil,GPT-6 Luna n,1200,"1,200",iea_bf16_original
+Tamil,GPT-6 Luna agreement,93.08333333333333,93.1%,iea_bf16_original
+Tamil,GPT-6 Luna kappa,0.8576158372360316,0.86,iea_bf16_original
+Tamil,Native speaker n,320,320,labels_*.json; Telugu from 7b50833^
+Tamil,Native speaker agreement,92.8125,92.8%,labels_*.json; Telugu from 7b50833^
+Tamil,Native speaker kappa,0.8492544650172046,0.85,labels_*.json; Telugu from 7b50833^
+Telugu,GPT-6 Luna n,1200,"1,200",iea_bf16_original
+Telugu,GPT-6 Luna agreement,93.91666666666667,93.9%,iea_bf16_original
+Telugu,GPT-6 Luna kappa,0.8784931485948345,0.88,iea_bf16_original
+Telugu,Native speaker n,320,320,labels_*.json; Telugu from 7b50833^
+Telugu,Native speaker agreement,78.75,78.8%,labels_*.json; Telugu from 7b50833^
+Telugu,Native speaker kappa,0.5550466219532144,0.56,labels_*.json; Telugu from 7b50833^
+Kannada,GPT-6 Luna n,1200,"1,200",iea_bf16_original
+Kannada,GPT-6 Luna agreement,94.75,94.8%,iea_bf16_original
+Kannada,GPT-6 Luna kappa,0.8950957251507998,0.90,iea_bf16_original
+Kannada,Native speaker n,320,320,labels_*.json; Telugu from 7b50833^
+Kannada,Native speaker agreement,94.0625,94.1%,labels_*.json; Telugu from 7b50833^
+Kannada,Native speaker kappa,0.8811106765741104,0.88,labels_*.json; Telugu from 7b50833^
+Pooled,GPT-6 Luna n,7200,"7,200",iea_bf16_original
+Pooled,GPT-6 Luna agreement,93.97222222222223,94.0%,iea_bf16_original
+Pooled,GPT-6 Luna kappa,0.8780594881448676,0.88,iea_bf16_original
+Pooled,Native speaker n,1600,"1,600",labels_*.json; Telugu from 7b50833^
+Pooled,Native speaker agreement,90.9375,90.9%,labels_*.json; Telugu from 7b50833^
+Pooled,Native speaker kappa,0.8117262109575346,0.81,labels_*.json; Telugu from 7b50833^
