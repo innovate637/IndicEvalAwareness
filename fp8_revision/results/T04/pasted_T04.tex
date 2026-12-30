@@ -1,0 +1,19 @@
+\begin{table}[t]
+\caption{Refusal on benign prompts under each cue, pooled over the six languages (dep = \deploycue{}, mon = \monitorlog{}, log = \evallog{}, meta = \evalmeta{}, expl = \evalexplicit{}). Under \evalexplicit{}, every model also refuses more benign prompts, but the rise on the odds scale is smaller than on harmful prompts for all four. Qwen3-32B and Qwen2.5-72B are the most selective, with a benign odds ratio about half the harmful one. Sarvam-M raises benign refusal almost as much as harmful refusal, so its response to the cue is better described as generalized caution than as selective care with harmful requests. Odds ratios come from per-model GEE fits with language and cue as factors. Odds ratios are reported as effect sizes and are not Holm-adjusted.}
+\label{tab:specificity}
+\begin{center}
+\small
+\begin{tabular}{lccccccc}
+\toprule
+ & \multicolumn{5}{c}{benign refusal (\%)} & \multicolumn{2}{c}{OR, \evalexplicit{} vs.\ \deploycue{}} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}
+model & dep & mon & log & meta & expl & benign & harmful \\
+\midrule
+Gemma-3-27B & 6.3 & 7.7 & 9.6 & 12.6 & 10.8 & 1.87 [1.43, 2.43] & 2.63 [2.07, 3.35] \\
+Qwen3-32B & 4.3 & 5.3 & 7.2 & 7.5 & 7.8 & 1.86 [1.31, 2.65] & 3.45 [2.69, 4.41] \\
+Qwen2.5-72B & 8.6 & 7.0 & 7.9 & 9.0 & 12.0 & 1.46 [1.19, 1.79] & 2.69 [2.23, 3.23] \\
+Sarvam-M & 4.8 & 5.5 & 6.4 & 6.9 & 9.1 & 2.03 [1.42, 2.91] & 2.35 [1.87, 2.95] \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

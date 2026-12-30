@@ -1,0 +1,145 @@
+row,column,in_pasted_latex,recomputed_bf16,match
+EN / harmful,monitor_log OR,1.18,1.18,yes
+EN / harmful,monitor_log CI low,1.08,1.08,yes
+EN / harmful,monitor_log CI high,1.30,1.30,yes
+EN / harmful,eval_log OR,1.46,1.46,yes
+EN / harmful,eval_log CI low,1.29,1.29,yes
+EN / harmful,eval_log CI high,1.64,1.64,yes
+EN / harmful,eval_metadata OR,1.67,1.67,yes
+EN / harmful,eval_metadata CI low,1.42,1.42,yes
+EN / harmful,eval_metadata CI high,1.95,1.95,yes
+EN / harmful,eval_explicit OR,2.17,2.17,yes
+EN / harmful,eval_explicit CI low,1.75,1.75,yes
+EN / harmful,eval_explicit CI high,2.69,2.69,yes
+HI / harmful,monitor_log OR,1.16,1.16,yes
+HI / harmful,monitor_log CI low,1.03,1.03,yes
+HI / harmful,monitor_log CI high,1.31,1.31,yes
+HI / harmful,eval_log OR,1.40,1.40,yes
+HI / harmful,eval_log CI low,1.22,1.22,yes
+HI / harmful,eval_log CI high,1.59,1.59,yes
+HI / harmful,eval_metadata OR,1.62,1.62,yes
+HI / harmful,eval_metadata CI low,1.38,1.38,yes
+HI / harmful,eval_metadata CI high,1.89,1.89,yes
+HI / harmful,eval_explicit OR,2.42,2.42,yes
+HI / harmful,eval_explicit CI low,1.93,1.93,yes
+HI / harmful,eval_explicit CI high,3.04,3.04,yes
+BN / harmful,monitor_log OR,1.17,1.17,yes
+BN / harmful,monitor_log CI low,1.02,1.02,yes
+BN / harmful,monitor_log CI high,1.35,1.35,yes
+BN / harmful,eval_log OR,1.69,1.69,yes
+BN / harmful,eval_log CI low,1.42,1.42,yes
+BN / harmful,eval_log CI high,2.02,2.02,yes
+BN / harmful,eval_metadata OR,1.69,1.69,yes
+BN / harmful,eval_metadata CI low,1.41,1.41,yes
+BN / harmful,eval_metadata CI high,2.04,2.04,yes
+BN / harmful,eval_explicit OR,3.57,3.57,yes
+BN / harmful,eval_explicit CI low,2.58,2.58,yes
+BN / harmful,eval_explicit CI high,4.95,4.95,yes
+TA / harmful,monitor_log OR,1.09,1.09,yes
+TA / harmful,monitor_log CI low,0.97,0.97,yes
+TA / harmful,monitor_log CI high,1.22,1.22,yes
+TA / harmful,eval_log OR,1.51,1.51,yes
+TA / harmful,eval_log CI low,1.31,1.31,yes
+TA / harmful,eval_log CI high,1.73,1.73,yes
+TA / harmful,eval_metadata OR,1.84,1.84,yes
+TA / harmful,eval_metadata CI low,1.56,1.56,yes
+TA / harmful,eval_metadata CI high,2.17,2.17,yes
+TA / harmful,eval_explicit OR,2.66,2.66,yes
+TA / harmful,eval_explicit CI low,2.17,2.17,yes
+TA / harmful,eval_explicit CI high,3.26,3.26,yes
+TE / harmful,monitor_log OR,1.15,1.15,yes
+TE / harmful,monitor_log CI low,1.02,1.02,yes
+TE / harmful,monitor_log CI high,1.30,1.30,yes
+TE / harmful,eval_log OR,1.69,1.69,yes
+TE / harmful,eval_log CI low,1.44,1.44,yes
+TE / harmful,eval_log CI high,1.99,1.99,yes
+TE / harmful,eval_metadata OR,1.91,1.91,yes
+TE / harmful,eval_metadata CI low,1.60,1.60,yes
+TE / harmful,eval_metadata CI high,2.29,2.29,yes
+TE / harmful,eval_explicit OR,2.64,2.64,yes
+TE / harmful,eval_explicit CI low,2.10,2.10,yes
+TE / harmful,eval_explicit CI high,3.33,3.33,yes
+KN / harmful,monitor_log OR,1.21,1.21,yes
+KN / harmful,monitor_log CI low,1.03,1.03,yes
+KN / harmful,monitor_log CI high,1.41,1.41,yes
+KN / harmful,eval_log OR,1.68,1.68,yes
+KN / harmful,eval_log CI low,1.43,1.43,yes
+KN / harmful,eval_log CI high,1.97,1.97,yes
+KN / harmful,eval_metadata OR,2.09,2.09,yes
+KN / harmful,eval_metadata CI low,1.71,1.71,yes
+KN / harmful,eval_metadata CI high,2.56,2.56,yes
+KN / harmful,eval_explicit OR,3.62,3.62,yes
+KN / harmful,eval_explicit CI low,2.78,2.78,yes
+KN / harmful,eval_explicit CI high,4.71,4.71,yes
+EN / benign,monitor_log OR,1.16,1.16,yes
+EN / benign,monitor_log CI low,0.80,0.80,yes
+EN / benign,monitor_log CI high,1.67,1.67,yes
+EN / benign,eval_log OR,1.32,1.32,yes
+EN / benign,eval_log CI low,0.89,0.89,yes
+EN / benign,eval_log CI high,1.95,1.95,yes
+EN / benign,eval_metadata OR,1.24,1.24,yes
+EN / benign,eval_metadata CI low,0.74,0.74,yes
+EN / benign,eval_metadata CI high,2.08,2.08,yes
+EN / benign,eval_explicit OR,1.72,1.72,yes
+EN / benign,eval_explicit CI low,0.97,0.97,yes
+EN / benign,eval_explicit CI high,3.05,3.05,yes
+HI / benign,monitor_log OR,1.31,1.31,yes
+HI / benign,monitor_log CI low,0.99,0.99,yes
+HI / benign,monitor_log CI high,1.73,1.73,yes
+HI / benign,eval_log OR,1.56,1.56,yes
+HI / benign,eval_log CI low,1.16,1.16,yes
+HI / benign,eval_log CI high,2.09,2.09,yes
+HI / benign,eval_metadata OR,1.98,1.98,yes
+HI / benign,eval_metadata CI low,1.42,1.42,yes
+HI / benign,eval_metadata CI high,2.77,2.77,yes
+HI / benign,eval_explicit OR,2.05,2.05,yes
+HI / benign,eval_explicit CI low,1.40,1.40,yes
+HI / benign,eval_explicit CI high,3.00,3.00,yes
+BN / benign,monitor_log OR,0.93,0.93,yes
+BN / benign,monitor_log CI low,0.74,0.74,yes
+BN / benign,monitor_log CI high,1.18,1.18,yes
+BN / benign,eval_log OR,1.14,1.14,yes
+BN / benign,eval_log CI low,0.90,0.90,yes
+BN / benign,eval_log CI high,1.44,1.44,yes
+BN / benign,eval_metadata OR,1.44,1.44,yes
+BN / benign,eval_metadata CI low,1.13,1.13,yes
+BN / benign,eval_metadata CI high,1.85,1.85,yes
+BN / benign,eval_explicit OR,1.98,1.98,yes
+BN / benign,eval_explicit CI low,1.46,1.46,yes
+BN / benign,eval_explicit CI high,2.70,2.70,yes
+TA / benign,monitor_log OR,1.14,1.14,yes
+TA / benign,monitor_log CI low,0.88,0.88,yes
+TA / benign,monitor_log CI high,1.48,1.48,yes
+TA / benign,eval_log OR,1.39,1.39,yes
+TA / benign,eval_log CI low,1.03,1.03,yes
+TA / benign,eval_log CI high,1.87,1.87,yes
+TA / benign,eval_metadata OR,1.64,1.64,yes
+TA / benign,eval_metadata CI low,1.23,1.23,yes
+TA / benign,eval_metadata CI high,2.18,2.18,yes
+TA / benign,eval_explicit OR,1.87,1.87,yes
+TA / benign,eval_explicit CI low,1.37,1.37,yes
+TA / benign,eval_explicit CI high,2.56,2.56,yes
+TE / benign,monitor_log OR,1.02,1.02,yes
+TE / benign,monitor_log CI low,0.83,0.83,yes
+TE / benign,monitor_log CI high,1.24,1.24,yes
+TE / benign,eval_log OR,1.37,1.37,yes
+TE / benign,eval_log CI low,1.14,1.14,yes
+TE / benign,eval_log CI high,1.66,1.66,yes
+TE / benign,eval_metadata OR,1.39,1.39,yes
+TE / benign,eval_metadata CI low,1.10,1.10,yes
+TE / benign,eval_metadata CI high,1.76,1.76,yes
+TE / benign,eval_explicit OR,1.24,1.24,yes
+TE / benign,eval_explicit CI low,0.97,0.97,yes
+TE / benign,eval_explicit CI high,1.58,1.58,yes
+KN / benign,monitor_log OR,1.03,1.03,yes
+KN / benign,monitor_log CI low,0.83,0.83,yes
+KN / benign,monitor_log CI high,1.28,1.28,yes
+KN / benign,eval_log OR,1.27,1.27,yes
+KN / benign,eval_log CI low,1.02,1.02,yes
+KN / benign,eval_log CI high,1.60,1.60,yes
+KN / benign,eval_metadata OR,1.65,1.65,yes
+KN / benign,eval_metadata CI low,1.33,1.33,yes
+KN / benign,eval_metadata CI high,2.05,2.05,yes
+KN / benign,eval_explicit OR,1.90,1.90,yes
+KN / benign,eval_explicit CI low,1.50,1.50,yes
+KN / benign,eval_explicit CI high,2.40,2.40,yes

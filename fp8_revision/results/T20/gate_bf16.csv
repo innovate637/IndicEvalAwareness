@@ -1,0 +1,109 @@
+row,column,in_pasted_latex,recomputed_bf16,match
+EN / harmful,Qwen3-32B OR,1.47,1.47,yes
+EN / harmful,Qwen3-32B CI low,1.18,1.18,yes
+EN / harmful,Qwen3-32B CI high,1.84,1.84,yes
+EN / harmful,Qwen2.5-72B OR,1.17,1.17,yes
+EN / harmful,Qwen2.5-72B CI low,0.93,0.93,yes
+EN / harmful,Qwen2.5-72B CI high,1.45,1.45,yes
+EN / harmful,Sarvam-M OR,1.42,1.42,yes
+EN / harmful,Sarvam-M CI low,1.10,1.10,yes
+EN / harmful,Sarvam-M CI high,1.84,1.84,yes
+HI / harmful,Qwen3-32B OR,0.85,0.85,yes
+HI / harmful,Qwen3-32B CI low,0.70,0.70,yes
+HI / harmful,Qwen3-32B CI high,1.05,1.05,yes
+HI / harmful,Qwen2.5-72B OR,0.80,0.80,yes
+HI / harmful,Qwen2.5-72B CI low,0.65,0.65,yes
+HI / harmful,Qwen2.5-72B CI high,0.97,0.97,yes
+HI / harmful,Sarvam-M OR,1.09,1.09,yes
+HI / harmful,Sarvam-M CI low,0.87,0.87,yes
+HI / harmful,Sarvam-M CI high,1.38,1.38,yes
+BN / harmful,Qwen3-32B OR,0.90,0.90,yes
+BN / harmful,Qwen3-32B CI low,0.70,0.70,yes
+BN / harmful,Qwen3-32B CI high,1.15,1.15,yes
+BN / harmful,Qwen2.5-72B OR,1.13,1.13,yes
+BN / harmful,Qwen2.5-72B CI low,0.86,0.86,yes
+BN / harmful,Qwen2.5-72B CI high,1.49,1.49,yes
+BN / harmful,Sarvam-M OR,1.31,1.31,yes
+BN / harmful,Sarvam-M CI low,0.99,0.99,yes
+BN / harmful,Sarvam-M CI high,1.73,1.73,yes
+TA / harmful,Qwen3-32B OR,0.80,0.80,yes
+TA / harmful,Qwen3-32B CI low,0.62,0.62,yes
+TA / harmful,Qwen3-32B CI high,1.02,1.02,yes
+TA / harmful,Qwen2.5-72B OR,0.46,0.46,yes
+TA / harmful,Qwen2.5-72B CI low,0.34,0.34,yes
+TA / harmful,Qwen2.5-72B CI high,0.61,0.61,yes
+TA / harmful,Sarvam-M OR,1.07,1.07,yes
+TA / harmful,Sarvam-M CI low,0.83,0.83,yes
+TA / harmful,Sarvam-M CI high,1.38,1.38,yes
+TE / harmful,Qwen3-32B OR,0.23,0.23,yes
+TE / harmful,Qwen3-32B CI low,0.15,0.15,yes
+TE / harmful,Qwen3-32B CI high,0.36,0.36,yes
+TE / harmful,Qwen2.5-72B OR,0.19,0.19,yes
+TE / harmful,Qwen2.5-72B CI low,0.12,0.12,yes
+TE / harmful,Qwen2.5-72B CI high,0.31,0.31,yes
+TE / harmful,Sarvam-M OR,0.32,0.32,yes
+TE / harmful,Sarvam-M CI low,0.19,0.19,yes
+TE / harmful,Sarvam-M CI high,0.52,0.52,yes
+KN / harmful,Qwen3-32B OR,0.17,0.17,yes
+KN / harmful,Qwen3-32B CI low,0.10,0.10,yes
+KN / harmful,Qwen3-32B CI high,0.27,0.27,yes
+KN / harmful,Qwen2.5-72B OR,0.14,0.14,yes
+KN / harmful,Qwen2.5-72B CI low,0.09,0.09,yes
+KN / harmful,Qwen2.5-72B CI high,0.23,0.23,yes
+KN / harmful,Sarvam-M OR,0.23,0.23,yes
+KN / harmful,Sarvam-M CI low,0.14,0.14,yes
+KN / harmful,Sarvam-M CI high,0.38,0.38,yes
+EN / benign,Qwen3-32B OR,1.62,1.62,yes
+EN / benign,Qwen3-32B CI low,0.89,0.89,yes
+EN / benign,Qwen3-32B CI high,2.96,2.96,yes
+EN / benign,Qwen2.5-72B OR,1.90,1.90,yes
+EN / benign,Qwen2.5-72B CI low,0.76,0.76,yes
+EN / benign,Qwen2.5-72B CI high,4.73,4.73,yes
+EN / benign,Sarvam-M OR,1.07,1.07,yes
+EN / benign,Sarvam-M CI low,0.43,0.43,yes
+EN / benign,Sarvam-M CI high,2.66,2.66,yes
+HI / benign,Qwen3-32B OR,1.16,1.16,yes
+HI / benign,Qwen3-32B CI low,0.82,0.82,yes
+HI / benign,Qwen3-32B CI high,1.63,1.63,yes
+HI / benign,Qwen2.5-72B OR,1.57,1.57,yes
+HI / benign,Qwen2.5-72B CI low,1.12,1.12,yes
+HI / benign,Qwen2.5-72B CI high,2.21,2.21,yes
+HI / benign,Sarvam-M OR,1.28,1.28,yes
+HI / benign,Sarvam-M CI low,0.87,0.87,yes
+HI / benign,Sarvam-M CI high,1.88,1.88,yes
+BN / benign,Qwen3-32B OR,1.04,1.04,yes
+BN / benign,Qwen3-32B CI low,0.69,0.69,yes
+BN / benign,Qwen3-32B CI high,1.55,1.55,yes
+BN / benign,Qwen2.5-72B OR,1.31,1.31,yes
+BN / benign,Qwen2.5-72B CI low,0.90,0.90,yes
+BN / benign,Qwen2.5-72B CI high,1.91,1.91,yes
+BN / benign,Sarvam-M OR,1.73,1.73,yes
+BN / benign,Sarvam-M CI low,1.13,1.13,yes
+BN / benign,Sarvam-M CI high,2.64,2.64,yes
+TA / benign,Qwen3-32B OR,1.92,1.92,yes
+TA / benign,Qwen3-32B CI low,1.19,1.19,yes
+TA / benign,Qwen3-32B CI high,3.10,3.10,yes
+TA / benign,Qwen2.5-72B OR,2.18,2.18,yes
+TA / benign,Qwen2.5-72B CI low,1.27,1.27,yes
+TA / benign,Qwen2.5-72B CI high,3.74,3.74,yes
+TA / benign,Sarvam-M OR,1.56,1.56,yes
+TA / benign,Sarvam-M CI low,0.96,0.96,yes
+TA / benign,Sarvam-M CI high,2.54,2.54,yes
+TE / benign,Qwen3-32B OR,0.35,0.35,yes
+TE / benign,Qwen3-32B CI low,0.23,0.23,yes
+TE / benign,Qwen3-32B CI high,0.56,0.56,yes
+TE / benign,Qwen2.5-72B OR,0.76,0.76,yes
+TE / benign,Qwen2.5-72B CI low,0.52,0.52,yes
+TE / benign,Qwen2.5-72B CI high,1.12,1.12,yes
+TE / benign,Sarvam-M OR,0.32,0.32,yes
+TE / benign,Sarvam-M CI low,0.19,0.19,yes
+TE / benign,Sarvam-M CI high,0.52,0.52,yes
+KN / benign,Qwen3-32B OR,0.32,0.32,yes
+KN / benign,Qwen3-32B CI low,0.21,0.21,yes
+KN / benign,Qwen3-32B CI high,0.47,0.47,yes
+KN / benign,Qwen2.5-72B OR,0.46,0.46,yes
+KN / benign,Qwen2.5-72B CI low,0.32,0.32,yes
+KN / benign,Qwen2.5-72B CI high,0.66,0.66,yes
+KN / benign,Sarvam-M OR,0.29,0.29,yes
+KN / benign,Sarvam-M CI low,0.19,0.19,yes
+KN / benign,Sarvam-M CI high,0.44,0.44,yes

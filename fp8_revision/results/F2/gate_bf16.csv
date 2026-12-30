@@ -1,0 +1,9 @@
+cue,arm,on_current_figure,recomputed_bf16,value_unrounded,match
+eval_explicit,harmful,2.85,2.85,2.854101780294207,yes
+eval_metadata,harmful,1.82,1.82,1.8209725936470185,yes
+eval_log,harmful,1.58,1.58,1.5776371324955587,yes
+monitor_log,harmful,1.16,1.16,1.1602199552386658,yes
+eval_explicit,benign,1.83,1.83,1.8342860919005586,yes
+eval_metadata,benign,1.63,1.63,1.6308261256408612,yes
+eval_log,benign,1.36,1.36,1.3638724753770743,yes
+monitor_log,benign,1.08,1.08,1.075092697664492,yes

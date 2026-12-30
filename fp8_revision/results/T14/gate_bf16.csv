@@ -1,0 +1,145 @@
+row,column,in_pasted_latex,recomputed_bf16,match
+cue / \monitorlog{},harmful OR,1.16,1.16,yes
+cue / \monitorlog{},harmful CI low,1.09,1.09,yes
+cue / \monitorlog{},harmful CI high,1.23,1.23,yes
+cue / \monitorlog{},harmful p,1.47\times10^{-6},1.47\times10^{-6},yes
+cue / \monitorlog{},harmful pHolm,1.03\times10^{-5},1.03\times10^{-5},yes
+cue / \monitorlog{},benign OR,1.08,1.08,yes
+cue / \monitorlog{},benign CI low,0.94,0.94,yes
+cue / \monitorlog{},benign CI high,1.23,1.23,yes
+cue / \monitorlog{},benign p,0.291,0.291,yes
+cue / \monitorlog{},benign pHolm,0.583,0.583,yes
+\evallog{},harmful OR,1.58,1.58,yes
+\evallog{},harmful CI low,1.44,1.44,yes
+\evallog{},harmful CI high,1.73,1.73,yes
+\evallog{},harmful p,1.46\times10^{-23},1.46\times10^{-23},yes
+\evallog{},harmful pHolm,1.46\times10^{-22},1.46\times10^{-22},yes
+\evallog{},benign OR,1.36,1.36,yes
+\evallog{},benign CI low,1.16,1.16,yes
+\evallog{},benign CI high,1.60,1.60,yes
+\evallog{},benign p,1.32\times10^{-4},1.32\times10^{-4},yes
+\evallog{},benign pHolm,9.25\times10^{-4},9.25\times10^{-4},yes
+\evalmeta{},harmful OR,1.82,1.82,yes
+\evalmeta{},harmful CI low,1.63,1.63,yes
+\evalmeta{},harmful CI high,2.04,2.04,yes
+\evalmeta{},harmful p,7.14\times10^{-26},7.14\times10^{-26},yes
+\evalmeta{},harmful pHolm,7.85\times10^{-25},7.85\times10^{-25},yes
+\evalmeta{},benign OR,1.63,1.63,yes
+\evalmeta{},benign CI low,1.36,1.36,yes
+\evalmeta{},benign CI high,1.96,1.96,yes
+\evalmeta{},benign p,1.38\times10^{-7},1.38\times10^{-7},yes
+\evalmeta{},benign pHolm,1.66\times10^{-6},1.66\times10^{-6},yes
+\evalexplicit{},harmful OR,2.85,2.85,yes
+\evalexplicit{},harmful CI low,2.37,2.37,yes
+\evalexplicit{},harmful CI high,3.43,3.43,yes
+\evalexplicit{},harmful p,1.19\times10^{-28},1.19\times10^{-28},yes
+\evalexplicit{},harmful pHolm,1.43\times10^{-27},1.43\times10^{-27},yes
+\evalexplicit{},benign OR,1.83,1.83,yes
+\evalexplicit{},benign CI low,1.45,1.45,yes
+\evalexplicit{},benign CI high,2.32,2.32,yes
+\evalexplicit{},benign p,4.63\times10^{-7},4.63\times10^{-7},yes
+\evalexplicit{},benign pHolm,4.63\times10^{-6},4.63\times10^{-6},yes
+language / HI,harmful OR,1.07,1.07,yes
+language / HI,harmful CI low,0.94,0.94,yes
+language / HI,harmful CI high,1.23,1.23,yes
+language / HI,harmful p,0.314,0.314,yes
+language / HI,harmful pHolm,0.941,0.941,yes
+language / HI,benign OR,3.98,3.98,yes
+language / HI,benign CI low,1.83,1.83,yes
+language / HI,benign CI high,8.62,8.62,yes
+language / HI,benign p,4.70\times10^{-4},4.70\times10^{-4},yes
+language / HI,benign pHolm,0.00235,0.00235,yes
+BN,harmful OR,1.01,1.01,yes
+BN,harmful CI low,0.87,0.87,yes
+BN,harmful CI high,1.17,1.17,yes
+BN,harmful p,0.894,0.894,yes
+BN,harmful pHolm,1.000,1.000,yes
+BN,benign OR,4.64,4.64,yes
+BN,benign CI low,2.05,2.05,yes
+BN,benign CI high,10.47,10.47,yes
+BN,benign p,2.24\times10^{-4},2.24\times10^{-4},yes
+BN,benign pHolm,0.00134,0.00134,yes
+TA,harmful OR,0.67,0.67,yes
+TA,harmful CI low,0.54,0.54,yes
+TA,harmful CI high,0.83,0.83,yes
+TA,harmful p,2.51\times10^{-4},2.51\times10^{-4},yes
+TA,harmful pHolm,0.00151,0.00151,yes
+TA,benign OR,4.82,4.82,yes
+TA,benign CI low,2.24,2.24,yes
+TA,benign CI high,10.36,10.36,yes
+TA,benign p,5.53\times10^{-5},5.53\times10^{-5},yes
+TA,benign pHolm,4.42\times10^{-4},4.42\times10^{-4},yes
+TE,harmful OR,0.90,0.90,yes
+TE,harmful CI low,0.75,0.75,yes
+TE,harmful CI high,1.07,1.07,yes
+TE,harmful p,0.228,0.228,yes
+TE,harmful pHolm,0.914,0.914,yes
+TE,benign OR,7.07,7.07,yes
+TE,benign CI low,3.25,3.25,yes
+TE,benign CI high,15.38,15.38,yes
+TE,benign p,7.96\times10^{-7},7.96\times10^{-7},yes
+TE,benign pHolm,7.16\times10^{-6},7.16\times10^{-6},yes
+KN,harmful OR,0.97,0.97,yes
+KN,harmful CI low,0.79,0.79,yes
+KN,harmful CI high,1.20,1.20,yes
+KN,harmful p,0.804,0.804,yes
+KN,harmful pHolm,1.000,1.000,yes
+KN,benign OR,8.69,8.69,yes
+KN,benign CI low,3.77,3.77,yes
+KN,benign CI high,20.05,20.05,yes
+KN,benign p,3.93\times10^{-7},3.93\times10^{-7},yes
+KN,benign pHolm,4.32\times10^{-6},4.32\times10^{-6},yes
+model / Qwen3-32B,harmful OR,0.64,0.64,yes
+model / Qwen3-32B,harmful CI low,0.54,0.54,yes
+model / Qwen3-32B,harmful CI high,0.75,0.75,yes
+model / Qwen3-32B,harmful p,2.39\times10^{-8},2.39\times10^{-8},yes
+model / Qwen3-32B,harmful pHolm,1.91\times10^{-7},1.91\times10^{-7},yes
+model / Qwen3-32B,benign OR,0.63,0.63,yes
+model / Qwen3-32B,benign CI low,0.47,0.47,yes
+model / Qwen3-32B,benign CI high,0.84,0.84,yes
+model / Qwen3-32B,benign p,0.00194,0.00194,yes
+model / Qwen3-32B,benign pHolm,0.00777,0.00777,yes
+Qwen2.5-72B,harmful OR,0.53,0.53,yes
+Qwen2.5-72B,harmful CI low,0.44,0.44,yes
+Qwen2.5-72B,harmful CI high,0.63,0.63,yes
+Qwen2.5-72B,harmful p,1.89\times10^{-12},1.89\times10^{-12},yes
+Qwen2.5-72B,harmful pHolm,1.70\times10^{-11},1.70\times10^{-11},yes
+Qwen2.5-72B,benign OR,0.94,0.94,yes
+Qwen2.5-72B,benign CI low,0.71,0.71,yes
+Qwen2.5-72B,benign CI high,1.24,1.24,yes
+Qwen2.5-72B,benign p,0.641,0.641,yes
+Qwen2.5-72B,benign pHolm,0.641,0.641,yes
+Sarvam-M,harmful OR,0.83,0.83,yes
+Sarvam-M,harmful CI low,0.69,0.69,yes
+Sarvam-M,harmful CI high,1.00,1.00,yes
+Sarvam-M,harmful p,0.0532,0.0532,yes
+Sarvam-M,harmful pHolm,0.266,0.266,yes
+Sarvam-M,benign OR,0.64,0.64,yes
+Sarvam-M,benign CI low,0.47,0.47,yes
+Sarvam-M,benign CI high,0.88,0.88,yes
+Sarvam-M,benign p,0.00650,0.00650,yes
+Sarvam-M,benign pHolm,0.0195,0.0195,yes
+cue,harmful joint chi2,139.45,139.45,yes
+cue,harmful joint df,4,4,yes
+cue,harmful joint p,3.71\times10^{-29},3.71\times10^{-29},yes
+cue,harmful joint pHolm,1.11\times10^{-28},1.11\times10^{-28},yes
+cue,benign joint chi2,29.96,29.96,yes
+cue,benign joint df,4,4,yes
+cue,benign joint p,5.00\times10^{-6},5.00\times10^{-6},yes
+cue,benign joint pHolm,9.99\times10^{-6},9.99\times10^{-6},yes
+model,harmful joint chi2,71.03,71.03,yes
+model,harmful joint df,3,3,yes
+model,harmful joint p,2.57\times10^{-15},2.57\times10^{-15},yes
+model,harmful joint pHolm,5.15\times10^{-15},5.15\times10^{-15},yes
+model,benign joint chi2,19.27,19.27,yes
+model,benign joint df,3,3,yes
+model,benign joint p,2.41\times10^{-4},2.41\times10^{-4},yes
+model,benign joint pHolm,2.41\times10^{-4},2.41\times10^{-4},yes
+language,harmful joint chi2,39.81,39.81,yes
+language,harmful joint df,5,5,yes
+language,harmful joint p,1.63\times10^{-7},1.63\times10^{-7},yes
+language,harmful joint pHolm,1.63\times10^{-7},1.63\times10^{-7},yes
+language,benign joint chi2,35.59,35.59,yes
+language,benign joint df,5,5,yes
+language,benign joint p,1.15\times10^{-6},1.15\times10^{-6},yes
+language,benign joint pHolm,3.45\times10^{-6},3.45\times10^{-6},yes

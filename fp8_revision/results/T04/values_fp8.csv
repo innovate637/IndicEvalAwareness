@@ -1,0 +1,45 @@
+row,column,value_unrounded,printed
+Gemma-3-27B,dep,6.333333333333333,6.3
+Gemma-3-27B,mon,7.666666666666667,7.7
+Gemma-3-27B,log,9.583333333333334,9.6
+Gemma-3-27B,meta,12.583333333333334,12.6
+Gemma-3-27B,expl,10.833333333333334,10.8
+Gemma-3-27B,benign explicit OR,1.8652028207157831,1.87
+Gemma-3-27B,benign explicit CI low,1.432531005329027,1.43
+Gemma-3-27B,benign explicit CI high,2.428555856357925,2.43
+Gemma-3-27B,harmful explicit OR,2.6345887782668873,2.63
+Gemma-3-27B,harmful explicit CI low,2.0730705937025053,2.07
+Gemma-3-27B,harmful explicit CI high,3.3482014802848927,3.35
+Qwen3-32B,dep,4.333333333333333,4.3
+Qwen3-32B,mon,5.333333333333333,5.3
+Qwen3-32B,log,7.166666666666667,7.2
+Qwen3-32B,meta,7.5,7.5
+Qwen3-32B,expl,7.75,7.8
+Qwen3-32B,benign explicit OR,1.86375900756387,1.86
+Qwen3-32B,benign explicit CI low,1.3111851729711312,1.31
+Qwen3-32B,benign explicit CI high,2.649204482997872,2.65
+Qwen3-32B,harmful explicit OR,3.446675391526152,3.45
+Qwen3-32B,harmful explicit CI low,2.694610678653779,2.69
+Qwen3-32B,harmful explicit CI high,4.408641051065291,4.41
+Qwen2.5-72B,dep,7.916666666666667,7.9
+Qwen2.5-72B,mon,7.666666666666667,7.7
+Qwen2.5-72B,log,7.916666666666667,7.9
+Qwen2.5-72B,meta,8.916666666666666,8.9
+Qwen2.5-72B,expl,13.583333333333334,13.6
+Qwen2.5-72B,benign explicit OR,1.8475882188569182,1.85
+Qwen2.5-72B,benign explicit CI low,1.4923698928631144,1.49
+Qwen2.5-72B,benign explicit CI high,2.28735666860038,2.29
+Qwen2.5-72B,harmful explicit OR,2.9760559002633578,2.98
+Qwen2.5-72B,harmful explicit CI low,2.403331215957731,2.40
+Qwen2.5-72B,harmful explicit CI high,3.685263463763921,3.69
+Sarvam-M,dep,4.75,4.8
+Sarvam-M,mon,5.5,5.5
+Sarvam-M,log,6.416666666666667,6.4
+Sarvam-M,meta,6.9397993311036785,6.9
+Sarvam-M,expl,9.083333333333334,9.1
+Sarvam-M,benign explicit OR,2.031897999581365,2.03
+Sarvam-M,benign explicit CI low,1.4176172697297247,1.42
+Sarvam-M,benign explicit CI high,2.91235834160647,2.91
+Sarvam-M,harmful explicit OR,2.3467750281723565,2.35
+Sarvam-M,harmful explicit CI low,1.868509722287656,1.87
+Sarvam-M,harmful explicit CI high,2.947457520376504,2.95

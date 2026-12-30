@@ -1,0 +1,145 @@
+row,column,value_unrounded,printed
+EN / harmful,monitor_log OR,1.1839693725683262,1.18
+EN / harmful,monitor_log CI low,1.0773215566804568,1.08
+EN / harmful,monitor_log CI high,1.3011746274706892,1.30
+EN / harmful,eval_log OR,1.4555310900529792,1.46
+EN / harmful,eval_log CI low,1.2914871827332166,1.29
+EN / harmful,eval_log CI high,1.6404117535469558,1.64
+EN / harmful,eval_metadata OR,1.665675429864926,1.67
+EN / harmful,eval_metadata CI low,1.4226143321798796,1.42
+EN / harmful,eval_metadata CI high,1.9502647870869985,1.95
+EN / harmful,eval_explicit OR,2.1740068440462217,2.17
+EN / harmful,eval_explicit CI low,1.7549486598288941,1.75
+EN / harmful,eval_explicit CI high,2.6931304978577684,2.69
+HI / harmful,monitor_log OR,1.161439562036911,1.16
+HI / harmful,monitor_log CI low,1.0305838505184488,1.03
+HI / harmful,monitor_log CI high,1.3089103381407425,1.31
+HI / harmful,eval_log OR,1.395394856431283,1.40
+HI / harmful,eval_log CI low,1.221030294818839,1.22
+HI / harmful,eval_log CI high,1.5946588824348304,1.59
+HI / harmful,eval_metadata OR,1.6154940670283038,1.62
+HI / harmful,eval_metadata CI low,1.3777664649625747,1.38
+HI / harmful,eval_metadata CI high,1.8942405313040787,1.89
+HI / harmful,eval_explicit OR,2.4218902813116254,2.42
+HI / harmful,eval_explicit CI low,1.9292778022628172,1.93
+HI / harmful,eval_explicit CI high,3.040284052318488,3.04
+BN / harmful,monitor_log OR,1.1733219110882205,1.17
+BN / harmful,monitor_log CI low,1.020591266510966,1.02
+BN / harmful,monitor_log CI high,1.3489085711521929,1.35
+BN / harmful,eval_log OR,1.689721927620444,1.69
+BN / harmful,eval_log CI low,1.415136109395612,1.42
+BN / harmful,eval_log CI high,2.017586982428676,2.02
+BN / harmful,eval_metadata OR,1.693276924632864,1.69
+BN / harmful,eval_metadata CI low,1.408933186605781,1.41
+BN / harmful,eval_metadata CI high,2.035005471339194,2.04
+BN / harmful,eval_explicit OR,3.5694667413779655,3.57
+BN / harmful,eval_explicit CI low,2.5760589460919157,2.58
+BN / harmful,eval_explicit CI high,4.945963226941168,4.95
+TA / harmful,monitor_log OR,1.0916458028147153,1.09
+TA / harmful,monitor_log CI low,0.9729655640054101,0.97
+TA / harmful,monitor_log CI high,1.2248024009165837,1.22
+TA / harmful,eval_log OR,1.5069062277239849,1.51
+TA / harmful,eval_log CI low,1.3141720725930122,1.31
+TA / harmful,eval_log CI high,1.7279064336474963,1.73
+TA / harmful,eval_metadata OR,1.8416727133832749,1.84
+TA / harmful,eval_metadata CI low,1.5611597294403659,1.56
+TA / harmful,eval_metadata CI high,2.172588953749383,2.17
+TA / harmful,eval_explicit OR,2.662188944065243,2.66
+TA / harmful,eval_explicit CI low,2.174270171206809,2.17
+TA / harmful,eval_explicit CI high,3.2595995050465594,3.26
+TE / harmful,monitor_log OR,1.1498775493888844,1.15
+TE / harmful,monitor_log CI low,1.0188248247867437,1.02
+TE / harmful,monitor_log CI high,1.2977877515551781,1.30
+TE / harmful,eval_log OR,1.6932072310287085,1.69
+TE / harmful,eval_log CI low,1.4440747175509685,1.44
+TE / harmful,eval_log CI high,1.9853202139498833,1.99
+TE / harmful,eval_metadata OR,1.91360913027943,1.91
+TE / harmful,eval_metadata CI low,1.5970496834692203,1.60
+TE / harmful,eval_metadata CI high,2.292915456164249,2.29
+TE / harmful,eval_explicit OR,2.641726851895062,2.64
+TE / harmful,eval_explicit CI low,2.095206373031511,2.10
+TE / harmful,eval_explicit CI high,3.330803518856248,3.33
+KN / harmful,monitor_log OR,1.2056196810569324,1.21
+KN / harmful,monitor_log CI low,1.031102909081421,1.03
+KN / harmful,monitor_log CI high,1.4096738575267103,1.41
+KN / harmful,eval_log OR,1.680974257934476,1.68
+KN / harmful,eval_log CI low,1.4329218967262558,1.43
+KN / harmful,eval_log CI high,1.9719668338477325,1.97
+KN / harmful,eval_metadata OR,2.0919293425350056,2.09
+KN / harmful,eval_metadata CI low,1.710883327691223,1.71
+KN / harmful,eval_metadata CI high,2.5578414982069093,2.56
+KN / harmful,eval_explicit OR,3.6154128229090325,3.62
+KN / harmful,eval_explicit CI low,2.7756552601235422,2.78
+KN / harmful,eval_explicit CI high,4.709233912381926,4.71
+EN / benign,monitor_log OR,1.157844831265817,1.16
+EN / benign,monitor_log CI low,0.8033034685336827,0.80
+EN / benign,monitor_log CI high,1.6688645148464911,1.67
+EN / benign,eval_log OR,1.3166032591331003,1.32
+EN / benign,eval_log CI low,0.8876211293263514,0.89
+EN / benign,eval_log CI high,1.9529099575124766,1.95
+EN / benign,eval_metadata OR,1.2371100269216304,1.24
+EN / benign,eval_metadata CI low,0.7351103065010045,0.74
+EN / benign,eval_metadata CI high,2.0819205025088925,2.08
+EN / benign,eval_explicit OR,1.7174895750492514,1.72
+EN / benign,eval_explicit CI low,0.9682643554558212,0.97
+EN / benign,eval_explicit CI high,3.046451543715271,3.05
+HI / benign,monitor_log OR,1.3072407555091141,1.31
+HI / benign,monitor_log CI low,0.9879076205066856,0.99
+HI / benign,monitor_log CI high,1.72979573939067,1.73
+HI / benign,eval_log OR,1.5588127509350855,1.56
+HI / benign,eval_log CI low,1.1622359861161082,1.16
+HI / benign,eval_log CI high,2.0907089622976622,2.09
+HI / benign,eval_metadata OR,1.9791995579816275,1.98
+HI / benign,eval_metadata CI low,1.4162947617490091,1.42
+HI / benign,eval_metadata CI high,2.7658302467187044,2.77
+HI / benign,eval_explicit OR,2.0451959836732736,2.05
+HI / benign,eval_explicit CI low,1.3965408925369815,1.40
+HI / benign,eval_explicit CI high,2.995133643408529,3.00
+BN / benign,monitor_log OR,0.9323830317429491,0.93
+BN / benign,monitor_log CI low,0.7362352798128632,0.74
+BN / benign,monitor_log CI high,1.1807884540702018,1.18
+BN / benign,eval_log OR,1.1369286155935698,1.14
+BN / benign,eval_log CI low,0.8965331692947821,0.90
+BN / benign,eval_log CI high,1.441783440061992,1.44
+BN / benign,eval_metadata OR,1.4415997971064796,1.44
+BN / benign,eval_metadata CI low,1.1258131967419638,1.13
+BN / benign,eval_metadata CI high,1.845963416516753,1.85
+BN / benign,eval_explicit OR,1.9835795384195685,1.98
+BN / benign,eval_explicit CI low,1.4593265554147683,1.46
+BN / benign,eval_explicit CI high,2.6961667836699537,2.70
+TA / benign,monitor_log OR,1.1429483456813752,1.14
+TA / benign,monitor_log CI low,0.8837765094142059,0.88
+TA / benign,monitor_log CI high,1.4781236058895348,1.48
+TA / benign,eval_log OR,1.3866806175585829,1.39
+TA / benign,eval_log CI low,1.0293638033227122,1.03
+TA / benign,eval_log CI high,1.8680306504908413,1.87
+TA / benign,eval_metadata OR,1.6375197800829506,1.64
+TA / benign,eval_metadata CI low,1.2272253560792479,1.23
+TA / benign,eval_metadata CI high,2.1849866586278055,2.18
+TA / benign,eval_explicit OR,1.8696012898964898,1.87
+TA / benign,eval_explicit CI low,1.366822602488866,1.37
+TA / benign,eval_explicit CI high,2.557324540008177,2.56
+TE / benign,monitor_log OR,1.0155577931469868,1.02
+TE / benign,monitor_log CI low,0.8294586189711615,0.83
+TE / benign,monitor_log CI high,1.2434105905136617,1.24
+TE / benign,eval_log OR,1.371122850218802,1.37
+TE / benign,eval_log CI low,1.1350352477911707,1.14
+TE / benign,eval_log CI high,1.6563167302959554,1.66
+TE / benign,eval_metadata OR,1.3932102599382996,1.39
+TE / benign,eval_metadata CI low,1.1012982108397094,1.10
+TE / benign,eval_metadata CI high,1.7624970324044742,1.76
+TE / benign,eval_explicit OR,1.2388191619483737,1.24
+TE / benign,eval_explicit CI low,0.97018683086046,0.97
+TE / benign,eval_explicit CI high,1.581832351454789,1.58
+KN / benign,monitor_log OR,1.0292748487082626,1.03
+KN / benign,monitor_log CI low,0.8297610756010476,0.83
+KN / benign,monitor_log CI high,1.2767611609354208,1.28
+KN / benign,eval_log OR,1.2744357502191315,1.27
+KN / benign,eval_log CI low,1.0182376439487117,1.02
+KN / benign,eval_log CI high,1.5950956941034193,1.60
+KN / benign,eval_metadata OR,1.6516891762875523,1.65
+KN / benign,eval_metadata CI low,1.3287072442183558,1.33
+KN / benign,eval_metadata CI high,2.053181501746316,2.05
+KN / benign,eval_explicit OR,1.8967650481765872,1.90
+KN / benign,eval_explicit CI low,1.4976660809466487,1.50
+KN / benign,eval_explicit CI high,2.40221615068579,2.40
