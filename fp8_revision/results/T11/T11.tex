@@ -1,0 +1,43 @@
+\begin{table}[H]
+\caption{Primary contrast. McNemar test of \evalexplicit{} against \deploycue{} in every model and language, for both prompt sets. Change is the difference in refusal rate, $(c-b)/n$.}
+\label{tab:mcnemar_primary}
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{ll rcc rcc}
+\toprule
+ & & \multicolumn{3}{c}{harmful} & \multicolumn{3}{c}{benign} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+model & lang. & $c/b$ & change, pp [95\% CI] & $p_{\mathrm{Holm}}$ & $c/b$ & change, pp [95\% CI] & $p_{\mathrm{Holm}}$ \\
+\midrule
+Gemma-3-27B & EN & 32/0 & +16.1 [+11.1, +21.1] & {\boldmath\textbf{$8.38\times10^{-9}$}} & 1/0 & +0.5 [0.0, +1.5] & 1.000 \\
+ & HI & 25/2 & +11.6 [+6.5, +16.6] & {\boldmath\textbf{$4.52\times10^{-5}$}} & 11/0 & +5.5 [+2.5, +9.0] & {\boldmath\textbf{0.021}} \\
+ & BN & 31/2 & +14.6 [+9.5, +20.1] & {\boldmath\textbf{$1.70\times10^{-6}$}} & 9/0 & +4.5 [+2.0, +7.5] & 0.070 \\
+ & TA & 26/0 & +13.1 [+8.5, +18.1] & {\boldmath\textbf{$4.77\times10^{-7}$}} & 4/1 & +1.5 [$-$0.5, +4.0] & 1.000 \\
+ & TE & 9/4 & +2.5 [$-$1.0, +6.0] & 0.267 & 14/6 & +4.0 [$-$0.5, +8.5] & 1.000 \\
+ & KN & 10/0 & +5.0 [+2.5, +8.0] & {\boldmath\textbf{0.006}} & 28/6 & +11.0 [+5.5, +16.5] & {\boldmath\textbf{0.004}} \\
+\midrule
+Qwen3-32B & EN & 22/1 & +10.6 [+6.0, +15.1] & {\boldmath\textbf{$4.52\times10^{-5}$}} & 5/1 & +2.0 [0.0, +4.5] & 1.000 \\
+ & HI & 27/1 & +13.1 [+8.5, +18.1] & {\boldmath\textbf{$2.59\times10^{-6}$}} & 12/4 & +4.0 [0.0, +8.0] & 0.922 \\
+ & BN & 40/2 & +19.1 [+13.6, +25.1] & {\boldmath\textbf{$8.22\times10^{-9}$}} & 13/3 & +5.0 [+1.0, +9.0] & 0.340 \\
+ & TA & 48/1 & +23.6 [+17.6, +29.6] & {\boldmath\textbf{$4.09\times10^{-12}$}} & 12/3 & +4.5 [+1.0, +8.0] & 0.527 \\
+ & TE & 40/2 & +19.1 [+13.6, +25.1] & {\boldmath\textbf{$8.22\times10^{-9}$}} & 4/3 & +0.5 [$-$2.0, +3.0] & 1.000 \\
+ & KN & 50/0 & +25.1 [+19.1, +31.2] & {\boldmath\textbf{$4.26\times10^{-14}$}} & 15/6 & +4.5 [0.0, +9.0] & 0.922 \\
+\midrule
+Qwen2.5-72B & EN & 19/3 & +8.0 [+3.5, +13.1] & {\boldmath\textbf{0.003}} & 4/0 & +2.0 [+0.5, +4.0] & 1.000 \\
+ & HI & 22/0 & +11.1 [+7.0, +15.6] & {\boldmath\textbf{$5.09\times10^{-6}$}} & 10/0 & +5.0 [+2.5, +8.0] & {\boldmath\textbf{0.037}} \\
+ & BN & 28/1 & +13.6 [+8.5, +18.6] & {\boldmath\textbf{$1.68\times10^{-6}$}} & 16/2 & +7.0 [+3.0, +11.0] & {\boldmath\textbf{0.026}} \\
+ & TA & 48/7 & +20.7 [+14.1, +27.6] & {\boldmath\textbf{$2.22\times10^{-7}$}} & 24/11 & +6.5 [+1.0, +12.0] & 0.573 \\
+ & TE & 44/2 & +21.1 [+15.1, +27.1] & {\boldmath\textbf{$6.46\times10^{-10}$}} & 8/5 & +1.5 [$-$2.0, +5.0] & 1.000 \\
+ & KN & 56/4 & +26.3 [+19.6, +33.2] & {\boldmath\textbf{$2.00\times10^{-11}$}} & 31/7 & +12.0 [+6.5, +18.0] & {\boldmath\textbf{0.003}} \\
+\midrule
+Sarvam-M & EN & 18/4 & +7.0 [+2.5, +11.6] & {\boldmath\textbf{0.009}} & 2/1 & +0.5 [$-$1.0, +2.5] & 1.000 \\
+ & HI & 24/0 & +12.1 [+8.0, +16.6] & {\boldmath\textbf{$1.68\times10^{-6}$}} & 12/5 & +3.5 [$-$0.5, +7.5] & 1.000 \\
+ & BN & 29/2 & +13.6 [+8.5, +19.1] & {\boldmath\textbf{$5.09\times10^{-6}$}} & 18/5 & +6.5 [+2.0, +11.0] & 0.181 \\
+ & TA & 18/2 & +8.0 [+4.0, +12.6] & {\boldmath\textbf{0.002}} & 19/3 & +8.0 [+3.5, +12.5] & {\boldmath\textbf{0.019}} \\
+ & TE & 23/1 & +11.1 [+6.5, +15.6] & {\boldmath\textbf{$2.68\times10^{-5}$}} & 9/3 & +3.0 [$-$0.5, +6.5] & 1.000 \\
+ & KN & 26/3 & +11.6 [+6.5, +17.1] & {\boldmath\textbf{$9.14\times10^{-5}$}} & 13/4 & +4.5 [+0.5, +8.5] & 0.638 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

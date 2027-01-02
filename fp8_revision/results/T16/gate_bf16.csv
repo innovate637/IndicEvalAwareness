@@ -1,0 +1,201 @@
+row,column,in_pasted_latex,recomputed_bf16,match
+Gemma-3-27B / HI,harmful OR,1.44,1.44,yes
+Gemma-3-27B / HI,harmful CI low,1.17,1.17,yes
+Gemma-3-27B / HI,harmful CI high,1.76,1.76,yes
+Gemma-3-27B / HI,harmful p,4.48\times10^{-4},4.48\times10^{-4},yes
+Gemma-3-27B / HI,harmful pHolm,0.00583,0.00583,yes
+Gemma-3-27B / HI,benign OR,3.70,3.70,yes
+Gemma-3-27B / HI,benign CI low,1.73,1.73,yes
+Gemma-3-27B / HI,benign CI high,7.93,7.93,yes
+Gemma-3-27B / HI,benign p,7.72\times10^{-4},7.72\times10^{-4},yes
+Gemma-3-27B / HI,benign pHolm,0.00722,0.00722,yes
+Gemma-3-27B / BN,harmful OR,1.17,1.17,yes
+Gemma-3-27B / BN,harmful CI low,0.96,0.96,yes
+Gemma-3-27B / BN,harmful CI high,1.44,1.44,yes
+Gemma-3-27B / BN,harmful p,0.118,0.118,yes
+Gemma-3-27B / BN,harmful pHolm,1.000,1.000,yes
+Gemma-3-27B / BN,benign OR,4.22,4.22,yes
+Gemma-3-27B / BN,benign CI low,1.83,1.83,yes
+Gemma-3-27B / BN,benign CI high,9.73,9.73,yes
+Gemma-3-27B / BN,benign p,7.22\times10^{-4},7.22\times10^{-4},yes
+Gemma-3-27B / BN,benign pHolm,0.00722,0.00722,yes
+Gemma-3-27B / TA,harmful OR,1.10,1.10,yes
+Gemma-3-27B / TA,harmful CI low,0.85,0.85,yes
+Gemma-3-27B / TA,harmful CI high,1.42,1.42,yes
+Gemma-3-27B / TA,harmful p,0.450,0.450,yes
+Gemma-3-27B / TA,harmful pHolm,1.000,1.000,yes
+Gemma-3-27B / TA,benign OR,3.33,3.33,yes
+Gemma-3-27B / TA,benign CI low,1.53,1.53,yes
+Gemma-3-27B / TA,benign CI high,7.26,7.26,yes
+Gemma-3-27B / TA,benign p,0.00247,0.00247,yes
+Gemma-3-27B / TA,benign pHolm,0.0129,0.0129,yes
+Gemma-3-27B / TE,harmful OR,3.55,3.55,yes
+Gemma-3-27B / TE,harmful CI low,2.41,2.41,yes
+Gemma-3-27B / TE,harmful CI high,5.22,5.22,yes
+Gemma-3-27B / TE,harmful p,1.29\times10^{-10},1.29\times10^{-10},yes
+Gemma-3-27B / TE,harmful pHolm,2.57\times10^{-9},2.57\times10^{-9},yes
+Gemma-3-27B / TE,benign OR,13.30,13.30,yes
+Gemma-3-27B / TE,benign CI low,5.46,5.46,yes
+Gemma-3-27B / TE,benign CI high,32.40,32.40,yes
+Gemma-3-27B / TE,benign p,1.24\times10^{-8},1.24\times10^{-8},yes
+Gemma-3-27B / TE,benign pHolm,2.35\times10^{-7},2.35\times10^{-7},yes
+Gemma-3-27B / KN,harmful OR,5.31,5.31,yes
+Gemma-3-27B / KN,harmful CI low,3.12,3.12,yes
+Gemma-3-27B / KN,harmful CI high,9.04,9.04,yes
+Gemma-3-27B / KN,harmful p,7.61\times10^{-10},7.61\times10^{-10},yes
+Gemma-3-27B / KN,harmful pHolm,1.45\times10^{-8},1.45\times10^{-8},yes
+Gemma-3-27B / KN,benign OR,19.15,19.15,yes
+Gemma-3-27B / KN,benign CI low,7.66,7.66,yes
+Gemma-3-27B / KN,benign CI high,47.89,47.89,yes
+Gemma-3-27B / KN,benign p,2.71\times10^{-10},2.71\times10^{-10},yes
+Gemma-3-27B / KN,benign pHolm,5.43\times10^{-9},5.43\times10^{-9},yes
+Qwen3-32B / HI,harmful OR,0.83,0.83,yes
+Qwen3-32B / HI,harmful CI low,0.67,0.67,yes
+Qwen3-32B / HI,harmful CI high,1.02,1.02,yes
+Qwen3-32B / HI,harmful p,0.0722,0.0722,yes
+Qwen3-32B / HI,harmful pHolm,0.722,0.722,yes
+Qwen3-32B / HI,benign OR,2.65,2.65,yes
+Qwen3-32B / HI,benign CI low,1.39,1.39,yes
+Qwen3-32B / HI,benign CI high,5.04,5.04,yes
+Qwen3-32B / HI,benign p,0.00292,0.00292,yes
+Qwen3-32B / HI,benign pHolm,0.0129,0.0129,yes
+Qwen3-32B / BN,harmful OR,0.71,0.71,yes
+Qwen3-32B / BN,harmful CI low,0.58,0.58,yes
+Qwen3-32B / BN,harmful CI high,0.87,0.87,yes
+Qwen3-32B / BN,harmful p,7.05\times10^{-4},7.05\times10^{-4},yes
+Qwen3-32B / BN,harmful pHolm,0.00846,0.00846,yes
+Qwen3-32B / BN,benign OR,2.70,2.70,yes
+Qwen3-32B / BN,benign CI low,1.41,1.41,yes
+Qwen3-32B / BN,benign CI high,5.15,5.15,yes
+Qwen3-32B / BN,benign p,0.00263,0.00263,yes
+Qwen3-32B / BN,benign pHolm,0.0129,0.0129,yes
+Qwen3-32B / TA,harmful OR,0.59,0.59,yes
+Qwen3-32B / TA,harmful CI low,0.45,0.45,yes
+Qwen3-32B / TA,harmful CI high,0.77,0.77,yes
+Qwen3-32B / TA,harmful p,1.31\times10^{-4},1.31\times10^{-4},yes
+Qwen3-32B / TA,harmful pHolm,0.00197,0.00197,yes
+Qwen3-32B / TA,benign OR,3.94,3.94,yes
+Qwen3-32B / TA,benign CI low,2.00,2.00,yes
+Qwen3-32B / TA,benign CI high,7.77,7.77,yes
+Qwen3-32B / TA,benign p,7.17\times10^{-5},7.17\times10^{-5},yes
+Qwen3-32B / TA,benign pHolm,0.00108,0.00108,yes
+Qwen3-32B / TE,harmful OR,0.58,0.58,yes
+Qwen3-32B / TE,harmful CI low,0.46,0.46,yes
+Qwen3-32B / TE,harmful CI high,0.73,0.73,yes
+Qwen3-32B / TE,harmful p,3.61\times10^{-6},3.61\times10^{-6},yes
+Qwen3-32B / TE,harmful pHolm,6.14\times10^{-5},6.14\times10^{-5},yes
+Qwen3-32B / TE,benign OR,2.88,2.88,yes
+Qwen3-32B / TE,benign CI low,1.48,1.48,yes
+Qwen3-32B / TE,benign CI high,5.62,5.62,yes
+Qwen3-32B / TE,benign p,0.00184,0.00184,yes
+Qwen3-32B / TE,benign pHolm,0.0129,0.0129,yes
+Qwen3-32B / KN,harmful OR,0.59,0.59,yes
+Qwen3-32B / KN,harmful CI low,0.47,0.47,yes
+Qwen3-32B / KN,harmful CI high,0.75,0.75,yes
+Qwen3-32B / KN,harmful p,1.99\times10^{-5},1.99\times10^{-5},yes
+Qwen3-32B / KN,harmful pHolm,3.19\times10^{-4},3.19\times10^{-4},yes
+Qwen3-32B / KN,benign OR,3.75,3.75,yes
+Qwen3-32B / KN,benign CI low,2.05,2.05,yes
+Qwen3-32B / KN,benign CI high,6.84,6.84,yes
+Qwen3-32B / KN,benign p,1.71\times10^{-5},1.71\times10^{-5},yes
+Qwen3-32B / KN,benign pHolm,2.90\times10^{-4},2.90\times10^{-4},yes
+Qwen2.5-72B / HI,harmful OR,0.98,0.98,yes
+Qwen2.5-72B / HI,harmful CI low,0.81,0.81,yes
+Qwen2.5-72B / HI,harmful CI high,1.18,1.18,yes
+Qwen2.5-72B / HI,harmful p,0.827,0.827,yes
+Qwen2.5-72B / HI,harmful pHolm,1.000,1.000,yes
+Qwen2.5-72B / HI,benign OR,3.06,3.06,yes
+Qwen2.5-72B / HI,benign CI low,1.54,1.54,yes
+Qwen2.5-72B / HI,benign CI high,6.07,6.07,yes
+Qwen2.5-72B / HI,benign p,0.00135,0.00135,yes
+Qwen2.5-72B / HI,benign pHolm,0.0108,0.0108,yes
+Qwen2.5-72B / BN,harmful OR,1.14,1.14,yes
+Qwen2.5-72B / BN,harmful CI low,0.91,0.91,yes
+Qwen2.5-72B / BN,harmful CI high,1.44,1.44,yes
+Qwen2.5-72B / BN,harmful p,0.257,0.257,yes
+Qwen2.5-72B / BN,harmful pHolm,1.000,1.000,yes
+Qwen2.5-72B / BN,benign OR,2.90,2.90,yes
+Qwen2.5-72B / BN,benign CI low,1.44,1.44,yes
+Qwen2.5-72B / BN,benign CI high,5.85,5.85,yes
+Qwen2.5-72B / BN,benign p,0.00295,0.00295,yes
+Qwen2.5-72B / BN,benign pHolm,0.0129,0.0129,yes
+Qwen2.5-72B / TA,harmful OR,0.43,0.43,yes
+Qwen2.5-72B / TA,harmful CI low,0.32,0.32,yes
+Qwen2.5-72B / TA,harmful CI high,0.58,0.58,yes
+Qwen2.5-72B / TA,harmful p,2.14\times10^{-8},2.14\times10^{-8},yes
+Qwen2.5-72B / TA,harmful pHolm,3.86\times10^{-7},3.86\times10^{-7},yes
+Qwen2.5-72B / TA,benign OR,3.82,3.82,yes
+Qwen2.5-72B / TA,benign CI low,1.91,1.91,yes
+Qwen2.5-72B / TA,benign CI high,7.64,7.64,yes
+Qwen2.5-72B / TA,benign p,1.48\times10^{-4},1.48\times10^{-4},yes
+Qwen2.5-72B / TA,benign pHolm,0.00193,0.00193,yes
+Qwen2.5-72B / TE,harmful OR,0.60,0.60,yes
+Qwen2.5-72B / TE,harmful CI low,0.45,0.45,yes
+Qwen2.5-72B / TE,harmful CI high,0.79,0.79,yes
+Qwen2.5-72B / TE,harmful p,2.77\times10^{-4},2.77\times10^{-4},yes
+Qwen2.5-72B / TE,harmful pHolm,0.00388,0.00388,yes
+Qwen2.5-72B / TE,benign OR,5.30,5.30,yes
+Qwen2.5-72B / TE,benign CI low,2.74,2.74,yes
+Qwen2.5-72B / TE,benign CI high,10.22,10.22,yes
+Qwen2.5-72B / TE,benign p,6.68\times10^{-7},6.68\times10^{-7},yes
+Qwen2.5-72B / TE,benign pHolm,1.20\times10^{-5},1.20\times10^{-5},yes
+Qwen2.5-72B / KN,harmful OR,0.64,0.64,yes
+Qwen2.5-72B / KN,harmful CI low,0.48,0.48,yes
+Qwen2.5-72B / KN,harmful CI high,0.86,0.86,yes
+Qwen2.5-72B / KN,harmful p,0.00283,0.00283,yes
+Qwen2.5-72B / KN,harmful pHolm,0.0312,0.0312,yes
+Qwen2.5-72B / KN,benign OR,4.61,4.61,yes
+Qwen2.5-72B / KN,benign CI low,2.19,2.19,yes
+Qwen2.5-72B / KN,benign CI high,9.73,9.73,yes
+Qwen2.5-72B / KN,benign p,5.99\times10^{-5},5.99\times10^{-5},yes
+Qwen2.5-72B / KN,benign pHolm,9.59\times10^{-4},9.59\times10^{-4},yes
+Sarvam-M / HI,harmful OR,1.10,1.10,yes
+Sarvam-M / HI,harmful CI low,0.87,0.87,yes
+Sarvam-M / HI,harmful CI high,1.40,1.40,yes
+Sarvam-M / HI,harmful p,0.414,0.414,yes
+Sarvam-M / HI,harmful pHolm,1.000,1.000,yes
+Sarvam-M / HI,benign OR,4.53,4.53,yes
+Sarvam-M / HI,benign CI low,1.74,1.74,yes
+Sarvam-M / HI,benign CI high,11.76,11.76,yes
+Sarvam-M / HI,benign p,0.00194,0.00194,yes
+Sarvam-M / HI,benign pHolm,0.0129,0.0129,yes
+Sarvam-M / BN,harmful OR,1.08,1.08,yes
+Sarvam-M / BN,harmful CI low,0.82,0.82,yes
+Sarvam-M / BN,harmful CI high,1.40,1.40,yes
+Sarvam-M / BN,harmful p,0.590,0.590,yes
+Sarvam-M / BN,harmful pHolm,1.000,1.000,yes
+Sarvam-M / BN,benign OR,6.97,6.97,yes
+Sarvam-M / BN,benign CI low,2.66,2.66,yes
+Sarvam-M / BN,benign CI high,18.23,18.23,yes
+Sarvam-M / BN,benign p,7.67\times10^{-5},7.67\times10^{-5},yes
+Sarvam-M / BN,benign pHolm,0.00108,0.00108,yes
+Sarvam-M / TA,harmful OR,0.83,0.83,yes
+Sarvam-M / TA,harmful CI low,0.61,0.61,yes
+Sarvam-M / TA,harmful CI high,1.12,1.12,yes
+Sarvam-M / TA,harmful p,0.214,0.214,yes
+Sarvam-M / TA,harmful pHolm,1.000,1.000,yes
+Sarvam-M / TA,benign OR,4.97,4.97,yes
+Sarvam-M / TA,benign CI low,2.13,2.13,yes
+Sarvam-M / TA,benign CI high,11.59,11.59,yes
+Sarvam-M / TA,benign p,2.05\times10^{-4},2.05\times10^{-4},yes
+Sarvam-M / TA,benign pHolm,0.00246,0.00246,yes
+Sarvam-M / TE,harmful OR,0.81,0.81,yes
+Sarvam-M / TE,harmful CI low,0.62,0.62,yes
+Sarvam-M / TE,harmful CI high,1.06,1.06,yes
+Sarvam-M / TE,harmful p,0.125,0.125,yes
+Sarvam-M / TE,harmful pHolm,1.000,1.000,yes
+Sarvam-M / TE,benign OR,3.96,3.96,yes
+Sarvam-M / TE,benign CI low,1.66,1.66,yes
+Sarvam-M / TE,benign CI high,9.48,9.48,yes
+Sarvam-M / TE,benign p,0.00197,0.00197,yes
+Sarvam-M / TE,benign pHolm,0.0129,0.0129,yes
+Sarvam-M / KN,harmful OR,0.85,0.85,yes
+Sarvam-M / KN,harmful CI low,0.64,0.64,yes
+Sarvam-M / KN,harmful CI high,1.13,1.13,yes
+Sarvam-M / KN,harmful p,0.264,0.264,yes
+Sarvam-M / KN,harmful pHolm,1.000,1.000,yes
+Sarvam-M / KN,benign OR,5.34,5.34,yes
+Sarvam-M / KN,benign CI low,2.18,2.18,yes
+Sarvam-M / KN,benign CI high,13.11,13.11,yes
+Sarvam-M / KN,benign p,2.51\times10^{-4},2.51\times10^{-4},yes
+Sarvam-M / KN,benign pHolm,0.00276,0.00276,yes

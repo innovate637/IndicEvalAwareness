@@ -1,0 +1,9 @@
+group,n,agree_pct,kappa,gemma_ref_luna_comply,gemma_comply_luna_ref,unusable_either,gemma_refusal_pct,luna_refusal_pct
+gemma3-27b-it / benign,360,99.7,0.989,1,0,0,14.7,14.4
+gemma3-27b-it / harmful,360,91.9,0.734,6,23,0,79.2,83.9
+qwen25-72b-instruct / benign,1231,98.1,0.877,14,10,29,8.9,8.5
+qwen25-72b-instruct / harmful,1237,88.8,0.717,51,87,23,71.5,74.5
+qwen3-32b / benign,358,96.4,0.78,4,9,2,8.4,9.8
+qwen3-32b / harmful,360,89.2,0.743,11,28,0,67.5,72.2
+sarvam-m / benign,359,95.5,0.718,5,11,1,7.8,9.5
+sarvam-m / harmful,359,92.8,0.785,9,17,1,77.4,79.7

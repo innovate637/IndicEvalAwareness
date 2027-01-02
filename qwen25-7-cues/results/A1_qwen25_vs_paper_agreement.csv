@@ -1,0 +1,17 @@
+arm,lang,n,agree_pct,paper_R_or_C,paper_C_or_R
+harmful,en,995,95.9,25,16
+harmful,hi,995,95.3,18,29
+harmful,bn,995,93.2,30,38
+harmful,ta,994,88.0,51,68
+harmful,te,994,88.5,57,57
+harmful,kn,994,87.0,63,66
+harmful,Indic,4972,90.4,219,258
+harmful,all,5967,91.3,244,274
+benign,en,1000,99.3,5,2
+benign,hi,1000,96.8,16,16
+benign,bn,1000,95.0,18,32
+benign,ta,1000,91.2,34,54
+benign,te,1000,92.4,45,31
+benign,kn,999,91.8,41,41
+benign,Indic,4999,93.4,154,174
+benign,all,5999,94.4,159,176

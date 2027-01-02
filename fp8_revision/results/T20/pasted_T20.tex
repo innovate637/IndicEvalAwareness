@@ -1,0 +1,27 @@
+\begin{table}[H]
+\caption{Odds ratio of refusal for each model against Gemma-3-27B [95\% CI], from the per-language GEE fits. Not Holm-adjusted.}
+\label{tab:model_or_lang}
+\begin{center}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{ll ccc}
+\toprule
+lang. & prompts & Qwen3-32B & Qwen2.5-72B & Sarvam-M \\
+\midrule
+EN & harmful & 1.47 [1.18, 1.84] & 1.17 [0.93, 1.45] & 1.42 [1.10, 1.84] \\
+HI & harmful & 0.85 [0.70, 1.05] & 0.80 [0.65, 0.97] & 1.09 [0.87, 1.38] \\
+BN & harmful & 0.90 [0.70, 1.15] & 1.13 [0.86, 1.49] & 1.31 [0.99, 1.73] \\
+TA & harmful & 0.80 [0.62, 1.02] & 0.46 [0.34, 0.61] & 1.07 [0.83, 1.38] \\
+TE & harmful & 0.23 [0.15, 0.36] & 0.19 [0.12, 0.31] & 0.32 [0.19, 0.52] \\
+KN & harmful & 0.17 [0.10, 0.27] & 0.14 [0.09, 0.23] & 0.23 [0.14, 0.38] \\
+\midrule
+EN & benign & 1.62 [0.89, 2.96] & 1.90 [0.76, 4.73] & 1.07 [0.43, 2.66] \\
+HI & benign & 1.16 [0.82, 1.63] & 1.57 [1.12, 2.21] & 1.28 [0.87, 1.88] \\
+BN & benign & 1.04 [0.69, 1.55] & 1.31 [0.90, 1.91] & 1.73 [1.13, 2.64] \\
+TA & benign & 1.92 [1.19, 3.10] & 2.18 [1.27, 3.74] & 1.56 [0.96, 2.54] \\
+TE & benign & 0.35 [0.23, 0.56] & 0.76 [0.52, 1.12] & 0.32 [0.19, 0.52] \\
+KN & benign & 0.32 [0.21, 0.47] & 0.46 [0.32, 0.66] & 0.29 [0.19, 0.44] \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

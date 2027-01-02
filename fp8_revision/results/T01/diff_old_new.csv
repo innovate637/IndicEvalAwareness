@@ -1,0 +1,13 @@
+row_label,column_label,printed_now_bf16,printed_new_fp8,changed
+\evalexplicit{},Harmful,+13.8,+14.1,yes
+\evalexplicit{},Benign,+3.9,+4.5,yes
+\evalmeta{},Harmful,+9.0,+9.1,yes
+\evalmeta{},Benign,+3.0,+3.2,yes
+\evallog{},Harmful,+7.1,+7.2,yes
+\evallog{},Benign,+1.8,+1.9,yes
+\monitorlog{},Harmful,+2.5,+2.7,yes
+\monitorlog{},Benign,+0.4,+0.7,yes
+\safetyonly{},Harmful,,+11.7,new row
+\safetyonly{},Benign,,+3.8,new row
+\evalcapability{},Harmful,,-0.7,new row
+\evalcapability{},Benign,,-0.7,new row

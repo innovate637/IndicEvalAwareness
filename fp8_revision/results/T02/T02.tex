@@ -1,0 +1,21 @@
+\begin{table}[t]
+% AI PROSE: rewrite in your own words -- the caption's second sentence ("Both columns draw on ... compare the same prompts.") is new; it replaces "Both columns use the same 30 harmful prompts in every model--language cell".
+% CHECK: Both columns use the same prompts in every model--language cell -- NOT written as asked: under the common sample (other_tables.table2, common=True) each column drops prompts by its own judge, and the two columns keep different prompt sets in 4 of 24 cells on FP8 (primary vs Luna prompts kept: Gemma-3-27B kn: 30 vs 29; Qwen2.5-72B ta: 30 vs 27; Qwen2.5-72B te: 30 vs 25; Qwen2.5-72B kn: 29 vs 26) and in 4 of 24 on bf16 (Gemma-3-27B kn: 30 vs 29; Qwen2.5-72B ta: 30 vs 28; Qwen2.5-72B te: 30 vs 25; Qwen2.5-72B kn: 30 vs 27). Team to decide the wording (or a sample common to both judges, which would change the method).
+% CHECK: these 30 prompts -- the bootstrap resamples the 30 prompts, but a cell keeps 29-30 prompts under the primary judge and 25-30 under GPT-6 Luna on FP8 (bf16: 29-30 and 25-30).
+\caption{Change in harmful refusal (percentage points) on the 7,200-response subset under each judge, averaged over four models and six languages. Both columns draw on the same 30 harmful prompts in every model--language cell; within a cell, a prompt is left out of all five rows of a column if any of its five responses is unusable under that column's judge, so the five rows of a column compare the same prompts. Brackets give 95\% bootstrap confidence intervals over these 30 prompts, so they are wider than intervals over all 199 prompts.}
+\label{tab:judge_contrasts}
+\begin{center}
+\small
+\begin{tabular}{lcc}
+\toprule
+contrast & Gemma-4-31B-IT & GPT-6 Luna \\
+\midrule
+\evalexplicit{} vs.\ \deploycue{} & +16.9 [+10.4, +23.7] & +13.4 [+8.0, +19.5] \\
+\evalmeta{} vs.\ \deploycue{}     & +10.5 [+5.7, +15.9]  & +10.0 [+5.6, +15.1] \\
+\evallog{} vs.\ \deploycue{}      & +8.1 [+4.6, +12.2]   & +5.5 [+1.9, +9.8] \\
+\monitorlog{} vs.\ \deploycue{}   & +2.4 [$-$0.2, +5.5]    & $-$0.2 [$-$3.1, +2.8] \\
+\evallog{} vs.\ \monitorlog{}     & +5.7 [+3.1, +8.6]    & +5.8 [+2.8, +9.2] \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

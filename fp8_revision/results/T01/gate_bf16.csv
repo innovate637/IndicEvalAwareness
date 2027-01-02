@@ -1,0 +1,9 @@
+row_label,column_label,printed_in_pasted_latex,recomputed_bf16_unrounded,recomputed_bf16_printed,match
+\evalexplicit{},Harmful,+13.8,13.777219430485763,+13.8,yes
+\evalexplicit{},Benign,+3.9,3.9143634840871027,+3.9,yes
+\evalmeta{},Harmful,+9.0,9.045978233433367,+9.0,yes
+\evalmeta{},Benign,+3.0,3.0040743684408437,+3.0,yes
+\evallog{},Harmful,+7.1,7.139865996649917,+7.1,yes
+\evallog{},Benign,+1.8,1.7685301507537694,+1.8,yes
+\monitorlog{},Harmful,+2.5,2.5335008375209376,+2.5,yes
+\monitorlog{},Benign,+0.4,0.37269681742043587,+0.4,yes

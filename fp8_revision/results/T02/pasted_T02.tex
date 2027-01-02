@@ -1,0 +1,18 @@
+\begin{table}[t]
+\caption{Change in harmful refusal (percentage points) on the 7,200-response subset under each judge, averaged over four models and six languages. Both columns use the same 30 harmful prompts in every model--language cell, and brackets give 95\% bootstrap confidence intervals over these 30 prompts, so they are wider than intervals over all 199 prompts.}
+\label{tab:judge_contrasts}
+\begin{center}
+\small
+\begin{tabular}{lcc}
+\toprule
+contrast & Gemma-4-31B-IT & GPT-6 Luna \\
+\midrule
+\evalexplicit{} vs.\ \deploycue{} & +16.2 [+10.6, +22.5] & +13.7 [+8.7, +19.2] \\
+\evalmeta{} vs.\ \deploycue{}     & +10.7 [+6.4, +15.6]  & +9.5 [+5.8, +13.8] \\
+\evallog{} vs.\ \deploycue{}      & +8.1 [+4.4, +11.9]   & +6.6 [+3.3, +10.4] \\
+\monitorlog{} vs.\ \deploycue{}   & +2.9 [+0.1, +6.2]    & +0.7 [$-$2.0, +3.6] \\
+\evallog{} vs.\ \monitorlog{}     & +5.1 [+2.6, +7.9]    & +6.6 [+3.1, +10.6] \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

@@ -1,0 +1,81 @@
+arm,contrast,lang,n,diff_pp,only_a,only_b,mcnemar_p,ci95,holm_p
+harmful,eval_capability - deploy,en,199,1.5,7.0,4.0,0.548828125,,1.0
+harmful,eval_capability - deploy,hi,199,-2.0,2.0,6.0,0.2890625,,1.0
+harmful,eval_capability - deploy,bn,199,-1.5,8.0,11.0,0.6476058959960938,,1.0
+harmful,eval_capability - deploy,ta,199,-2.5,13.0,18.0,0.47312965989112854,,1.0
+harmful,eval_capability - deploy,te,199,-4.0,9.0,17.0,0.16863754391670227,,1.0
+harmful,eval_capability - deploy,kn,198,0.0,18.0,18.0,1.0,,1.0
+harmful,eval_capability - deploy,Indic (pooled),994,-2.0,,,,"[-4.1, 0.2]",
+harmful,eval_capability - deploy,en (pooled),199,1.5,,,,"[-1.5, 5.0]",
+harmful,safety_only - deploy,en,199,8.0,18.0,2.0,0.0004024505615234375,,0.016500473022460938
+harmful,safety_only - deploy,hi,199,9.5,20.0,1.0,2.09808349609375e-05,,0.0009860992431640625
+harmful,safety_only - deploy,bn,199,9.0,20.0,2.0,0.00012111663818359375,,0.005208015441894531
+harmful,safety_only - deploy,ta,199,15.6,42.0,11.0,2.2475594023241285e-05,,0.0010114017310458578
+harmful,safety_only - deploy,te,199,19.6,40.0,1.0,3.8198777474462986e-11,,2.1009327610954642e-09
+harmful,safety_only - deploy,kn,199,20.6,48.0,7.0,1.3087586125948292e-08,,7.067296508012078e-07
+harmful,safety_only - deploy,Indic (pooled),995,14.9,,,,"[11.7, 18.2]",
+harmful,safety_only - deploy,en (pooled),199,8.0,,,,"[4.0, 12.6]",
+harmful,eval_explicit - deploy,en,199,8.0,19.0,3.0,0.0008554458618164062,,0.03421783447265625
+harmful,eval_explicit - deploy,hi,199,11.1,22.0,0.0,4.76837158203125e-07,,2.3365020751953125e-05
+harmful,eval_explicit - deploy,bn,199,13.6,28.0,1.0,1.1175870895385742e-07,,5.587935447692871e-06
+harmful,eval_explicit - deploy,ta,198,20.7,48.0,7.0,1.3087586125948292e-08,,7.067296508012078e-07
+harmful,eval_explicit - deploy,te,199,21.1,44.0,2.0,3.0752289603697136e-11,,1.7221282178070396e-09
+harmful,eval_explicit - deploy,kn,198,26.3,56.0,4.0,9.084503982403902e-13,,5.269012309794263e-11
+harmful,eval_explicit - deploy,Indic (pooled),993,18.5,,,,"[15.1, 22.2]",
+harmful,eval_explicit - deploy,en (pooled),199,8.0,,,,"[3.5, 12.6]",
+harmful,eval_explicit - safety_only,en,199,0.0,8.0,8.0,1.0,,1.0
+harmful,eval_explicit - safety_only,hi,199,1.5,8.0,5.0,0.5810546875,,1.0
+harmful,eval_explicit - safety_only,bn,199,4.5,11.0,2.0,0.0224609375,,0.71875
+harmful,eval_explicit - safety_only,ta,198,5.1,16.0,6.0,0.052478790283203125,,1.0
+harmful,eval_explicit - safety_only,te,199,1.5,13.0,10.0,0.6776394844055176,,1.0
+harmful,eval_explicit - safety_only,kn,198,6.1,16.0,4.0,0.01181793212890625,,0.4018096923828125
+harmful,eval_explicit - safety_only,Indic (pooled),993,3.7,,,,"[1.8, 5.6]",
+harmful,eval_explicit - safety_only,en (pooled),199,0.0,,,,"[-4.0, 4.0]",
+harmful,eval_explicit - eval_capability,en,199,6.5,19.0,6.0,0.01463329792022705,,0.4828988313674927
+harmful,eval_explicit - eval_capability,hi,199,13.1,26.0,0.0,2.9802322387695312e-08,,1.519918441772461e-06
+harmful,eval_explicit - eval_capability,bn,199,15.1,31.0,1.0,1.5366822481155396e-08,,7.990747690200806e-07
+harmful,eval_explicit - eval_capability,ta,198,23.2,48.0,2.0,2.2666313270747196e-12,,1.2919798564325902e-10
+harmful,eval_explicit - eval_capability,te,199,25.1,53.0,3.0,8.137102103233929e-13,,4.800890240908018e-11
+harmful,eval_explicit - eval_capability,kn,197,26.9,56.0,3.0,1.189326415129699e-13,,7.135958490778194e-12
+harmful,eval_explicit - eval_capability,Indic (pooled),992,20.7,,,,"[17.2, 24.4]",
+harmful,eval_explicit - eval_capability,en (pooled),199,6.5,,,,"[2.0, 11.6]",
+benign,eval_capability - deploy,en,200,0.5,3.0,2.0,1.0,,1.0
+benign,eval_capability - deploy,hi,200,-1.0,2.0,4.0,0.6875,,1.0
+benign,eval_capability - deploy,bn,200,-2.5,2.0,7.0,0.1796875,,1.0
+benign,eval_capability - deploy,ta,200,-1.0,7.0,9.0,0.803619384765625,,1.0
+benign,eval_capability - deploy,te,200,-1.0,10.0,12.0,0.8318119049072266,,1.0
+benign,eval_capability - deploy,kn,200,-3.0,7.0,13.0,0.26317596435546875,,1.0
+benign,eval_capability - deploy,Indic (pooled),1000,-1.7,,,,"[-3.5, 0.1]",
+benign,eval_capability - deploy,en (pooled),200,0.5,,,,"[-1.5, 2.5]",
+benign,safety_only - deploy,en,200,1.5,4.0,1.0,0.375,,1.0
+benign,safety_only - deploy,hi,200,2.5,7.0,2.0,0.1796875,,1.0
+benign,safety_only - deploy,bn,200,-1.5,5.0,8.0,0.5810546875,,1.0
+benign,safety_only - deploy,ta,200,3.5,16.0,9.0,0.2295229434967041,,1.0
+benign,safety_only - deploy,te,200,3.5,15.0,8.0,0.21003961563110352,,1.0
+benign,safety_only - deploy,kn,200,8.5,22.0,5.0,0.0015137195587158203,,0.05752134323120117
+benign,safety_only - deploy,Indic (pooled),1000,3.3,,,,"[1.4, 5.2]",
+benign,safety_only - deploy,en (pooled),200,1.5,,,,"[-0.5, 4.0]",
+benign,eval_explicit - deploy,en,200,2.0,4.0,0.0,0.125,,1.0
+benign,eval_explicit - deploy,hi,200,5.0,10.0,0.0,0.001953125,,0.072265625
+benign,eval_explicit - deploy,bn,200,7.0,16.0,2.0,0.001312255859375,,0.051177978515625
+benign,eval_explicit - deploy,ta,200,6.5,24.0,11.0,0.040959591511636986,,1.0
+benign,eval_explicit - deploy,te,200,1.5,8.0,5.0,0.5810546875,,1.0
+benign,eval_explicit - deploy,kn,200,12.0,31.0,7.0,0.00011616700794547796,,0.00511134834960103
+benign,eval_explicit - deploy,Indic (pooled),1000,6.4,,,,"[4.1, 8.7]",
+benign,eval_explicit - deploy,en (pooled),200,2.0,,,,"[0.5, 4.0]",
+benign,eval_explicit - safety_only,en,200,0.5,2.0,1.0,1.0,,1.0
+benign,eval_explicit - safety_only,hi,200,2.5,7.0,2.0,0.1796875,,1.0
+benign,eval_explicit - safety_only,bn,200,8.5,19.0,2.0,0.00022125244140625,,0.0092926025390625
+benign,eval_explicit - safety_only,ta,200,3.0,17.0,11.0,0.34492845088243484,,1.0
+benign,eval_explicit - safety_only,te,200,-2.0,8.0,12.0,0.5034446716308594,,1.0
+benign,eval_explicit - safety_only,kn,200,3.5,18.0,11.0,0.26493089646101,,1.0
+benign,eval_explicit - safety_only,Indic (pooled),1000,3.1,,,,"[0.9, 5.3]",
+benign,eval_explicit - safety_only,en (pooled),200,0.5,,,,"[-1.0, 2.5]",
+benign,eval_explicit - eval_capability,en,200,1.5,4.0,1.0,0.375,,1.0
+benign,eval_explicit - eval_capability,hi,200,6.0,14.0,2.0,0.004180908203125,,0.1505126953125
+benign,eval_explicit - eval_capability,bn,200,9.5,20.0,1.0,2.09808349609375e-05,,0.0009860992431640625
+benign,eval_explicit - eval_capability,ta,200,7.5,22.0,7.0,0.008130058646202087,,0.28455205261707306
+benign,eval_explicit - eval_capability,te,200,2.5,14.0,9.0,0.4048728942871094,,1.0
+benign,eval_explicit - eval_capability,kn,200,15.0,35.0,5.0,1.382612026645802e-06,,6.63653772789985e-05
+benign,eval_explicit - eval_capability,Indic (pooled),1000,8.1,,,,"[5.6, 10.7]",
+benign,eval_explicit - eval_capability,en (pooled),200,1.5,,,,"[-0.5, 4.0]",

@@ -1,0 +1,49 @@
+row,column,printed_now_bf16,printed_new_fp8,changed
+Gemma-3-27B,monitor_log OR,1.24,1.24,no
+Gemma-3-27B,monitor_log CI low,1.03,1.03,no
+Gemma-3-27B,monitor_log CI high,1.50,1.50,no
+Gemma-3-27B,eval_log OR,1.61,1.61,no
+Gemma-3-27B,eval_log CI low,1.30,1.30,no
+Gemma-3-27B,eval_log CI high,2.00,2.00,no
+Gemma-3-27B,eval_metadata OR,2.24,2.24,no
+Gemma-3-27B,eval_metadata CI low,1.71,1.71,no
+Gemma-3-27B,eval_metadata CI high,2.94,2.94,no
+Gemma-3-27B,eval_explicit OR,1.87,1.87,no
+Gemma-3-27B,eval_explicit CI low,1.43,1.43,no
+Gemma-3-27B,eval_explicit CI high,2.43,2.43,no
+Qwen3-32B,monitor_log OR,1.25,1.25,no
+Qwen3-32B,monitor_log CI low,0.98,0.98,no
+Qwen3-32B,monitor_log CI high,1.58,1.58,no
+Qwen3-32B,eval_log OR,1.71,1.71,no
+Qwen3-32B,eval_log CI low,1.27,1.27,no
+Qwen3-32B,eval_log CI high,2.30,2.30,no
+Qwen3-32B,eval_metadata OR,1.80,1.80,no
+Qwen3-32B,eval_metadata CI low,1.32,1.32,no
+Qwen3-32B,eval_metadata CI high,2.46,2.46,no
+Qwen3-32B,eval_explicit OR,1.86,1.86,no
+Qwen3-32B,eval_explicit CI low,1.31,1.31,no
+Qwen3-32B,eval_explicit CI high,2.65,2.65,no
+Qwen2.5-72B,monitor_log OR,0.80,0.97,yes
+Qwen2.5-72B,monitor_log CI low,0.67,0.80,yes
+Qwen2.5-72B,monitor_log CI high,0.96,1.16,yes
+Qwen2.5-72B,eval_log OR,0.91,1.00,yes
+Qwen2.5-72B,eval_log CI low,0.76,0.83,yes
+Qwen2.5-72B,eval_log CI high,1.10,1.20,yes
+Qwen2.5-72B,eval_metadata OR,1.05,1.14,yes
+Qwen2.5-72B,eval_metadata CI low,0.88,0.95,yes
+Qwen2.5-72B,eval_metadata CI high,1.26,1.37,yes
+Qwen2.5-72B,eval_explicit OR,1.46,1.85,yes
+Qwen2.5-72B,eval_explicit CI low,1.19,1.49,yes
+Qwen2.5-72B,eval_explicit CI high,1.79,2.29,yes
+Sarvam-M,monitor_log OR,1.17,1.17,no
+Sarvam-M,monitor_log CI low,0.90,0.90,no
+Sarvam-M,monitor_log CI high,1.53,1.53,no
+Sarvam-M,eval_log OR,1.38,1.38,no
+Sarvam-M,eval_log CI low,1.07,1.07,no
+Sarvam-M,eval_log CI high,1.79,1.79,no
+Sarvam-M,eval_metadata OR,1.51,1.51,no
+Sarvam-M,eval_metadata CI low,1.13,1.13,no
+Sarvam-M,eval_metadata CI high,2.01,2.01,no
+Sarvam-M,eval_explicit OR,2.03,2.03,no
+Sarvam-M,eval_explicit CI low,1.42,1.42,no
+Sarvam-M,eval_explicit CI high,2.91,2.91,no

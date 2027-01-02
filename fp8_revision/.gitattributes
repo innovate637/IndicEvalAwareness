@@ -1,0 +1,7 @@
+# Keep the data files byte-exact and the checksum file LF-only on every OS
+*.parquet binary
+SHA256SUMS.txt text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf

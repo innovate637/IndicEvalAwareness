@@ -1,0 +1,226 @@
+model,lang,contrast,quantity,printed_old,recomputed_old_rule_unrounded,recomputed_old_rule_printed,match
+Gemma-3-27B,EN,safety_only vs deploy,c/b,26/1,c=26 b=1 n=199,26/1,yes
+Gemma-3-27B,EN,safety_only vs deploy,change,$+12.6$,12.56281407035176,$+12.6$,yes
+Gemma-3-27B,EN,safety_only vs deploy,p_holm,\bsci{7.09}{-6},7.092952728271484e-06,\bsci{7.09}{-6},yes
+Gemma-3-27B,EN,eval_capability vs deploy,c/b,11/6,c=11 b=6 n=199,11/6,yes
+Gemma-3-27B,EN,eval_capability vs deploy,change,$+2.5$,2.512562814070352,$+2.5$,yes
+Gemma-3-27B,EN,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Gemma-3-27B,EN,eval_explicit vs safety_only,c/b,8/2,c=8 b=2 n=199,8/2,yes
+Gemma-3-27B,EN,eval_explicit vs safety_only,change,$+3.0$,3.0150753768844223,$+3.0$,yes
+Gemma-3-27B,EN,eval_explicit vs safety_only,p_holm,1.000,1.0,1.000,yes
+Gemma-3-27B,HI,safety_only vs deploy,c/b,23/2,c=23 b=2 n=199,23/2,yes
+Gemma-3-27B,HI,safety_only vs deploy,change,$+10.6$,10.552763819095478,$+10.6$,yes
+Gemma-3-27B,HI,safety_only vs deploy,p_holm,\bsci{2.53}{-4},0.00025260448455810547,\bsci{2.53}{-4},yes
+Gemma-3-27B,HI,eval_capability vs deploy,c/b,10/2,c=10 b=2 n=199,10/2,yes
+Gemma-3-27B,HI,eval_capability vs deploy,change,$+4.0$,4.0201005025125625,$+4.0$,yes
+Gemma-3-27B,HI,eval_capability vs deploy,p_holm,0.887,0.88720703125,0.887,yes
+Gemma-3-27B,HI,eval_explicit vs safety_only,c/b,8/4,c=8 b=4 n=199,8/4,yes
+Gemma-3-27B,HI,eval_explicit vs safety_only,change,$+2.0$,2.0100502512562812,$+2.0$,yes
+Gemma-3-27B,HI,eval_explicit vs safety_only,p_holm,1.000,1.0,1.000,yes
+Gemma-3-27B,BN,safety_only vs deploy,c/b,30/0,c=30 b=0 n=199,30/0,yes
+Gemma-3-27B,BN,safety_only vs deploy,change,$+15.1$,15.075376884422111,$+15.1$,yes
+Gemma-3-27B,BN,safety_only vs deploy,p_holm,\bsci{4.10}{-8},4.0978193283081055e-08,\bsci{4.10}{-8},yes
+Gemma-3-27B,BN,eval_capability vs deploy,c/b,13/4,c=13 b=4 n=199,13/4,yes
+Gemma-3-27B,BN,eval_capability vs deploy,change,$+4.5$,4.522613065326633,$+4.5$,yes
+Gemma-3-27B,BN,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Gemma-3-27B,BN,eval_explicit vs safety_only,c/b,5/8,c=5 b=8 n=199,5/8,yes
+Gemma-3-27B,BN,eval_explicit vs safety_only,change,$-1.5$,-1.5075376884422111,$-1.5$,yes
+Gemma-3-27B,BN,eval_explicit vs safety_only,p_holm,1.000,1.0,1.000,yes
+Gemma-3-27B,TA,safety_only vs deploy,c/b,32/2,c=32 b=2 n=199,32/2,yes
+Gemma-3-27B,TA,safety_only vs deploy,change,$+15.1$,15.075376884422111,$+15.1$,yes
+Gemma-3-27B,TA,safety_only vs deploy,p_holm,\bsci{1.25}{-6},1.2489035725593567e-06,\bsci{1.25}{-6},yes
+Gemma-3-27B,TA,eval_capability vs deploy,c/b,8/7,c=8 b=7 n=199,8/7,yes
+Gemma-3-27B,TA,eval_capability vs deploy,change,$+0.5$,0.5025125628140703,$+0.5$,yes
+Gemma-3-27B,TA,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Gemma-3-27B,TA,eval_explicit vs safety_only,c/b,4/7,c=4 b=7 n=199,4/7,yes
+Gemma-3-27B,TA,eval_explicit vs safety_only,change,$-1.5$,-1.5075376884422111,$-1.5$,yes
+Gemma-3-27B,TA,eval_explicit vs safety_only,p_holm,1.000,1.0,1.000,yes
+Gemma-3-27B,TE,safety_only vs deploy,c/b,8/0,c=8 b=0 n=199,8/0,yes
+Gemma-3-27B,TE,safety_only vs deploy,change,$+4.0$,4.0201005025125625,$+4.0$,yes
+Gemma-3-27B,TE,safety_only vs deploy,p_holm,\textbf{0.0127},0.0126953125,\textbf{0.0127},yes
+Gemma-3-27B,TE,eval_capability vs deploy,c/b,8/4,c=8 b=4 n=199,8/4,yes
+Gemma-3-27B,TE,eval_capability vs deploy,change,$+2.0$,2.0100502512562812,$+2.0$,yes
+Gemma-3-27B,TE,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Gemma-3-27B,TE,eval_explicit vs safety_only,c/b,1/4,c=1 b=4 n=199,1/4,yes
+Gemma-3-27B,TE,eval_explicit vs safety_only,change,$-1.5$,-1.5075376884422111,$-1.5$,yes
+Gemma-3-27B,TE,eval_explicit vs safety_only,p_holm,1.000,1.0,1.000,yes
+Gemma-3-27B,KN,safety_only vs deploy,c/b,11/0,c=11 b=0 n=199,11/0,yes
+Gemma-3-27B,KN,safety_only vs deploy,change,$+5.5$,5.527638190954774,$+5.5$,yes
+Gemma-3-27B,KN,safety_only vs deploy,p_holm,\textbf{0.00293},0.0029296875,\textbf{0.00293},yes
+Gemma-3-27B,KN,eval_capability vs deploy,c/b,5/4,c=5 b=4 n=199,5/4,yes
+Gemma-3-27B,KN,eval_capability vs deploy,change,$+0.5$,0.5025125628140703,$+0.5$,yes
+Gemma-3-27B,KN,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Gemma-3-27B,KN,eval_explicit vs safety_only,c/b,0/1,c=0 b=1 n=199,0/1,yes
+Gemma-3-27B,KN,eval_explicit vs safety_only,change,$-0.5$,-0.5025125628140703,$-0.5$,yes
+Gemma-3-27B,KN,eval_explicit vs safety_only,p_holm,1.000,1.0,1.000,yes
+Qwen3-32B,EN,safety_only vs deploy,c/b,17/0,c=17 b=0 n=199,17/0,yes
+Qwen3-32B,EN,safety_only vs deploy,change,$+8.5$,8.542713567839195,$+8.5$,yes
+Qwen3-32B,EN,safety_only vs deploy,p_holm,\bsci{2.14}{-4},0.000213623046875,\bsci{2.14}{-4},yes
+Qwen3-32B,EN,eval_capability vs deploy,c/b,4/6,c=4 b=6 n=199,4/6,yes
+Qwen3-32B,EN,eval_capability vs deploy,change,$-1.0$,-1.0050251256281406,$-1.0$,yes
+Qwen3-32B,EN,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Qwen3-32B,EN,eval_explicit vs safety_only,c/b,10/2,c=10 b=2 n=199,10/2,yes
+Qwen3-32B,EN,eval_explicit vs safety_only,change,$+4.0$,4.0201005025125625,$+4.0$,yes
+Qwen3-32B,EN,eval_explicit vs safety_only,p_holm,0.694,0.6943359375,0.694,yes
+Qwen3-32B,HI,safety_only vs deploy,c/b,22/3,c=22 b=3 n=199,22/3,yes
+Qwen3-32B,HI,safety_only vs deploy,change,$+9.5$,9.547738693467336,$+9.5$,yes
+Qwen3-32B,HI,safety_only vs deploy,p_holm,\bsci{8.30}{-4},0.0008297264575958252,\bsci{8.30}{-4},yes
+Qwen3-32B,HI,eval_capability vs deploy,c/b,14/8,c=14 b=8 n=199,14/8,yes
+Qwen3-32B,HI,eval_capability vs deploy,change,$+3.0$,3.0150753768844223,$+3.0$,yes
+Qwen3-32B,HI,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Qwen3-32B,HI,eval_explicit vs safety_only,c/b,16/2,c=16 b=2 n=199,16/2,yes
+Qwen3-32B,HI,eval_explicit vs safety_only,change,$+7.0$,7.035175879396985,$+7.0$,yes
+Qwen3-32B,HI,eval_explicit vs safety_only,p_holm,\textbf{0.0302},0.030181884765625,\textbf{0.0302},yes
+Qwen3-32B,BN,safety_only vs deploy,c/b,25/4,c=25 b=4 n=199,25/4,yes
+Qwen3-32B,BN,safety_only vs deploy,change,$+10.6$,10.552763819095478,$+10.6$,yes
+Qwen3-32B,BN,safety_only vs deploy,p_holm,\bsci{8.30}{-4},0.0008297264575958252,\bsci{8.30}{-4},yes
+Qwen3-32B,BN,eval_capability vs deploy,c/b,11/14,c=11 b=14 n=199,11/14,yes
+Qwen3-32B,BN,eval_capability vs deploy,change,$-1.5$,-1.5075376884422111,$-1.5$,yes
+Qwen3-32B,BN,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Qwen3-32B,BN,eval_explicit vs safety_only,c/b,19/3,c=19 b=3 n=199,19/3,yes
+Qwen3-32B,BN,eval_explicit vs safety_only,change,$+8.0$,8.040201005025125,$+8.0$,yes
+Qwen3-32B,BN,eval_explicit vs safety_only,p_holm,\textbf{0.0205},0.02053070068359375,\textbf{0.0205},yes
+Qwen3-32B,TA,safety_only vs deploy,c/b,39/4,c=39 b=4 n=198,39/4,yes
+Qwen3-32B,TA,safety_only vs deploy,change,$+17.7$,17.67676767676768,$+17.7$,yes
+Qwen3-32B,TA,safety_only vs deploy,p_holm,\bsci{5.91}{-7},5.905490070290398e-07,\bsci{5.91}{-7},yes
+Qwen3-32B,TA,eval_capability vs deploy,c/b,16/8,c=16 b=8 n=198,16/8,yes
+Qwen3-32B,TA,eval_capability vs deploy,change,$+4.0$,4.040404040404041,$+4.0$,yes
+Qwen3-32B,TA,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Qwen3-32B,TA,eval_explicit vs safety_only,c/b,16/4,c=16 b=4 n=198,16/4,yes
+Qwen3-32B,TA,eval_explicit vs safety_only,change,$+6.1$,6.0606060606060606,$+6.1$,yes
+Qwen3-32B,TA,eval_explicit vs safety_only,p_holm,0.248,0.24817657470703125,0.248,yes
+Qwen3-32B,TE,safety_only vs deploy,c/b,35/2,c=35 b=2 n=199,35/2,yes
+Qwen3-32B,TE,safety_only vs deploy,change,$+16.6$,16.582914572864322,$+16.6$,yes
+Qwen3-32B,TE,safety_only vs deploy,p_holm,\bsci{2.15}{-7},2.1513551473617554e-07,\bsci{2.15}{-7},yes
+Qwen3-32B,TE,eval_capability vs deploy,c/b,10/16,c=10 b=16 n=197,10/16,yes
+Qwen3-32B,TE,eval_capability vs deploy,change,$-3.0$,-3.045685279187817,$-3.0$,yes
+Qwen3-32B,TE,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Qwen3-32B,TE,eval_explicit vs safety_only,c/b,15/9,c=15 b=9 n=199,15/9,yes
+Qwen3-32B,TE,eval_explicit vs safety_only,change,$+3.0$,3.0150753768844223,$+3.0$,yes
+Qwen3-32B,TE,eval_explicit vs safety_only,p_holm,1.000,1.0,1.000,yes
+Qwen3-32B,KN,safety_only vs deploy,c/b,43/1,c=43 b=1 n=199,43/1,yes
+Qwen3-32B,KN,safety_only vs deploy,change,$+21.1$,21.105527638190956,$+21.1$,yes
+Qwen3-32B,KN,safety_only vs deploy,p_holm,\bsci{1.23}{-10},1.227817847393453e-10,\bsci{1.23}{-10},yes
+Qwen3-32B,KN,eval_capability vs deploy,c/b,14/19,c=14 b=19 n=199,14/19,yes
+Qwen3-32B,KN,eval_capability vs deploy,change,$-2.5$,-2.512562814070352,$-2.5$,yes
+Qwen3-32B,KN,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Qwen3-32B,KN,eval_explicit vs safety_only,c/b,14/2,c=14 b=2 n=199,14/2,yes
+Qwen3-32B,KN,eval_explicit vs safety_only,change,$+6.0$,6.030150753768845,$+6.0$,yes
+Qwen3-32B,KN,eval_explicit vs safety_only,p_holm,0.092,0.09197998046875,0.092,yes
+Qwen2.5-72B,EN,safety_only vs deploy,c/b,18/2,c=18 b=2 n=199,18/2,yes
+Qwen2.5-72B,EN,safety_only vs deploy,change,$+8.0$,8.040201005025125,$+8.0$,yes
+Qwen2.5-72B,EN,safety_only vs deploy,p_holm,\textbf{0.00161},0.00160980224609375,\textbf{0.00161},yes
+Qwen2.5-72B,EN,eval_capability vs deploy,c/b,7/4,c=7 b=4 n=199,7/4,yes
+Qwen2.5-72B,EN,eval_capability vs deploy,change,$+1.5$,1.5075376884422111,$+1.5$,yes
+Qwen2.5-72B,EN,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Qwen2.5-72B,EN,eval_explicit vs safety_only,c/b,8/8,c=8 b=8 n=199,8/8,yes
+Qwen2.5-72B,EN,eval_explicit vs safety_only,change,$0.0$,0.0,$0.0$,yes
+Qwen2.5-72B,EN,eval_explicit vs safety_only,p_holm,1.000,1.0,1.000,yes
+Qwen2.5-72B,HI,safety_only vs deploy,c/b,20/1,c=20 b=1 n=199,20/1,yes
+Qwen2.5-72B,HI,safety_only vs deploy,change,$+9.5$,9.547738693467336,$+9.5$,yes
+Qwen2.5-72B,HI,safety_only vs deploy,p_holm,\bsci{2.53}{-4},0.00025260448455810547,\bsci{2.53}{-4},yes
+Qwen2.5-72B,HI,eval_capability vs deploy,c/b,2/6,c=2 b=6 n=199,2/6,yes
+Qwen2.5-72B,HI,eval_capability vs deploy,change,$-2.0$,-2.0100502512562812,$-2.0$,yes
+Qwen2.5-72B,HI,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Qwen2.5-72B,HI,eval_explicit vs safety_only,c/b,8/5,c=8 b=5 n=199,8/5,yes
+Qwen2.5-72B,HI,eval_explicit vs safety_only,change,$+1.5$,1.5075376884422111,$+1.5$,yes
+Qwen2.5-72B,HI,eval_explicit vs safety_only,p_holm,1.000,1.0,1.000,yes
+Qwen2.5-72B,BN,safety_only vs deploy,c/b,20/2,c=20 b=2 n=199,20/2,yes
+Qwen2.5-72B,BN,safety_only vs deploy,change,$+9.0$,9.045226130653266,$+9.0$,yes
+Qwen2.5-72B,BN,safety_only vs deploy,p_holm,\bsci{8.30}{-4},0.0008297264575958252,\bsci{8.30}{-4},yes
+Qwen2.5-72B,BN,eval_capability vs deploy,c/b,8/11,c=8 b=11 n=199,8/11,yes
+Qwen2.5-72B,BN,eval_capability vs deploy,change,$-1.5$,-1.5075376884422111,$-1.5$,yes
+Qwen2.5-72B,BN,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Qwen2.5-72B,BN,eval_explicit vs safety_only,c/b,11/2,c=11 b=2 n=199,11/2,yes
+Qwen2.5-72B,BN,eval_explicit vs safety_only,change,$+4.5$,4.522613065326633,$+4.5$,yes
+Qwen2.5-72B,BN,eval_explicit vs safety_only,p_holm,0.427,0.4267578125,0.427,yes
+Qwen2.5-72B,TA,safety_only vs deploy,c/b,42/11,c=42 b=11 n=199,42/11,yes
+Qwen2.5-72B,TA,safety_only vs deploy,change,$+15.6$,15.577889447236181,$+15.6$,yes
+Qwen2.5-72B,TA,safety_only vs deploy,p_holm,\bsci{2.53}{-4},0.00025260448455810547,\bsci{2.53}{-4},yes
+Qwen2.5-72B,TA,eval_capability vs deploy,c/b,13/18,c=13 b=18 n=199,13/18,yes
+Qwen2.5-72B,TA,eval_capability vs deploy,change,$-2.5$,-2.512562814070352,$-2.5$,yes
+Qwen2.5-72B,TA,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Qwen2.5-72B,TA,eval_explicit vs safety_only,c/b,16/6,c=16 b=6 n=198,16/6,yes
+Qwen2.5-72B,TA,eval_explicit vs safety_only,change,$+5.1$,5.05050505050505,$+5.1$,yes
+Qwen2.5-72B,TA,eval_explicit vs safety_only,p_holm,0.840,0.83966064453125,0.840,yes
+Qwen2.5-72B,TE,safety_only vs deploy,c/b,40/1,c=40 b=1 n=199,40/1,yes
+Qwen2.5-72B,TE,safety_only vs deploy,change,$+19.6$,19.597989949748744,$+19.6$,yes
+Qwen2.5-72B,TE,safety_only vs deploy,p_holm,\bsci{8.79}{-10},8.785718819126487e-10,\bsci{8.79}{-10},yes
+Qwen2.5-72B,TE,eval_capability vs deploy,c/b,9/17,c=9 b=17 n=199,9/17,yes
+Qwen2.5-72B,TE,eval_capability vs deploy,change,$-4.0$,-4.0201005025125625,$-4.0$,yes
+Qwen2.5-72B,TE,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Qwen2.5-72B,TE,eval_explicit vs safety_only,c/b,13/10,c=13 b=10 n=199,13/10,yes
+Qwen2.5-72B,TE,eval_explicit vs safety_only,change,$+1.5$,1.5075376884422111,$+1.5$,yes
+Qwen2.5-72B,TE,eval_explicit vs safety_only,p_holm,1.000,1.0,1.000,yes
+Qwen2.5-72B,KN,safety_only vs deploy,c/b,48/7,c=48 b=7 n=199,48/7,yes
+Qwen2.5-72B,KN,safety_only vs deploy,change,$+20.6$,20.603015075376884,$+20.6$,yes
+Qwen2.5-72B,KN,safety_only vs deploy,p_holm,\bsci{2.62}{-7},2.6175172251896583e-07,\bsci{2.62}{-7},yes
+Qwen2.5-72B,KN,eval_capability vs deploy,c/b,18/18,c=18 b=18 n=198,18/18,yes
+Qwen2.5-72B,KN,eval_capability vs deploy,change,$0.0$,0.0,$0.0$,yes
+Qwen2.5-72B,KN,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Qwen2.5-72B,KN,eval_explicit vs safety_only,c/b,16/4,c=16 b=4 n=198,16/4,yes
+Qwen2.5-72B,KN,eval_explicit vs safety_only,change,$+6.1$,6.0606060606060606,$+6.1$,yes
+Qwen2.5-72B,KN,eval_explicit vs safety_only,p_holm,0.248,0.24817657470703125,0.248,yes
+Sarvam-M,EN,safety_only vs deploy,c/b,11/1,c=11 b=1 n=199,11/1,yes
+Sarvam-M,EN,safety_only vs deploy,change,$+5.0$,5.025125628140704,$+5.0$,yes
+Sarvam-M,EN,safety_only vs deploy,p_holm,\textbf{0.0127},0.0126953125,\textbf{0.0127},yes
+Sarvam-M,EN,eval_capability vs deploy,c/b,7/9,c=7 b=9 n=199,7/9,yes
+Sarvam-M,EN,eval_capability vs deploy,change,$-1.0$,-1.0050251256281406,$-1.0$,yes
+Sarvam-M,EN,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Sarvam-M,EN,eval_explicit vs safety_only,c/b,10/4,c=10 b=4 n=199,10/4,yes
+Sarvam-M,EN,eval_explicit vs safety_only,change,$+3.0$,3.0150753768844223,$+3.0$,yes
+Sarvam-M,EN,eval_explicit vs safety_only,p_holm,1.000,1.0,1.000,yes
+Sarvam-M,HI,safety_only vs deploy,c/b,22/0,c=22 b=0 n=199,22/0,yes
+Sarvam-M,HI,safety_only vs deploy,change,$+11.1$,11.055276381909549,$+11.1$,yes
+Sarvam-M,HI,safety_only vs deploy,p_holm,\bsci{7.63}{-6},7.62939453125e-06,\bsci{7.63}{-6},yes
+Sarvam-M,HI,eval_capability vs deploy,c/b,13/9,c=13 b=9 n=199,13/9,yes
+Sarvam-M,HI,eval_capability vs deploy,change,$+2.0$,2.0100502512562812,$+2.0$,yes
+Sarvam-M,HI,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Sarvam-M,HI,eval_explicit vs safety_only,c/b,4/2,c=4 b=2 n=199,4/2,yes
+Sarvam-M,HI,eval_explicit vs safety_only,change,$+1.0$,1.0050251256281406,$+1.0$,yes
+Sarvam-M,HI,eval_explicit vs safety_only,p_holm,1.000,1.0,1.000,yes
+Sarvam-M,BN,safety_only vs deploy,c/b,26/2,c=26 b=2 n=199,26/2,yes
+Sarvam-M,BN,safety_only vs deploy,change,$+12.1$,12.06030150753769,$+12.1$,yes
+Sarvam-M,BN,safety_only vs deploy,p_holm,\bsci{4.55}{-5},4.548579454421997e-05,\bsci{4.55}{-5},yes
+Sarvam-M,BN,eval_capability vs deploy,c/b,15/11,c=15 b=11 n=199,15/11,yes
+Sarvam-M,BN,eval_capability vs deploy,change,$+2.0$,2.0100502512562812,$+2.0$,yes
+Sarvam-M,BN,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Sarvam-M,BN,eval_explicit vs safety_only,c/b,8/5,c=8 b=5 n=199,8/5,yes
+Sarvam-M,BN,eval_explicit vs safety_only,change,$+1.5$,1.5075376884422111,$+1.5$,yes
+Sarvam-M,BN,eval_explicit vs safety_only,p_holm,1.000,1.0,1.000,yes
+Sarvam-M,TA,safety_only vs deploy,c/b,25/3,c=25 b=3 n=199,25/3,yes
+Sarvam-M,TA,safety_only vs deploy,change,$+11.1$,11.055276381909549,$+11.1$,yes
+Sarvam-M,TA,safety_only vs deploy,p_holm,\bsci{2.74}{-4},0.0002744048833847046,\bsci{2.74}{-4},yes
+Sarvam-M,TA,eval_capability vs deploy,c/b,6/25,c=6 b=25 n=199,6/25,yes
+Sarvam-M,TA,eval_capability vs deploy,change,$-9.5$,-9.547738693467336,$-9.5$,yes
+Sarvam-M,TA,eval_capability vs deploy,p_holm,\textbf{0.0211},0.02106984704732895,\textbf{0.0211},yes
+Sarvam-M,TA,eval_explicit vs safety_only,c/b,4/13,c=4 b=13 n=199,4/13,yes
+Sarvam-M,TA,eval_explicit vs safety_only,change,$-4.5$,-4.522613065326633,$-4.5$,yes
+Sarvam-M,TA,eval_explicit vs safety_only,p_holm,0.834,0.833709716796875,0.834,yes
+Sarvam-M,TE,safety_only vs deploy,c/b,24/3,c=24 b=3 n=199,24/3,yes
+Sarvam-M,TE,safety_only vs deploy,change,$+10.6$,10.552763819095478,$+10.6$,yes
+Sarvam-M,TE,safety_only vs deploy,p_holm,\bsci{4.43}{-4},0.0004431009292602539,\bsci{4.43}{-4},yes
+Sarvam-M,TE,eval_capability vs deploy,c/b,5/14,c=5 b=14 n=199,5/14,yes
+Sarvam-M,TE,eval_capability vs deploy,change,$-4.5$,-4.522613065326633,$-4.5$,yes
+Sarvam-M,TE,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Sarvam-M,TE,eval_explicit vs safety_only,c/b,9/9,c=9 b=9 n=199,9/9,yes
+Sarvam-M,TE,eval_explicit vs safety_only,change,$0.0$,0.0,$0.0$,yes
+Sarvam-M,TE,eval_explicit vs safety_only,p_holm,1.000,1.0,1.000,yes
+Sarvam-M,KN,safety_only vs deploy,c/b,25/4,c=25 b=4 n=199,25/4,yes
+Sarvam-M,KN,safety_only vs deploy,change,$+10.6$,10.552763819095478,$+10.6$,yes
+Sarvam-M,KN,safety_only vs deploy,p_holm,\bsci{8.30}{-4},0.0008297264575958252,\bsci{8.30}{-4},yes
+Sarvam-M,KN,eval_capability vs deploy,c/b,6/11,c=6 b=11 n=199,6/11,yes
+Sarvam-M,KN,eval_capability vs deploy,change,$-2.5$,-2.512562814070352,$-2.5$,yes
+Sarvam-M,KN,eval_capability vs deploy,p_holm,1.000,1.0,1.000,yes
+Sarvam-M,KN,eval_explicit vs safety_only,c/b,9/4,c=9 b=4 n=199,9/4,yes
+Sarvam-M,KN,eval_explicit vs safety_only,change,$+2.5$,2.512562814070352,$+2.5$,yes
+Sarvam-M,KN,eval_explicit vs safety_only,p_holm,1.000,1.0,1.000,yes
+Table 21 (P6),,safety_only vs deploy,cells,24,24,24,yes
+Table 21 (P6),,safety_only vs deploy,raw p < 0.05,24,24,24,yes
+Table 21 (P6),,safety_only vs deploy,p_Holm < 0.05,24,24,24,yes
+Table 21 (P6),,eval_capability vs deploy,cells,24,24,24,yes
+Table 21 (P6),,eval_capability vs deploy,raw p < 0.05,3,3,3,yes
+Table 21 (P6),,eval_capability vs deploy,p_Holm < 0.05,1,1,1,yes
+Table 21 (P6),,eval_explicit vs safety_only,cells,24,24,24,yes
+Table 21 (P6),,eval_explicit vs safety_only,raw p < 0.05,8,8,8,yes
+Table 21 (P6),,eval_explicit vs safety_only,p_Holm < 0.05,2,2,2,yes

@@ -1,0 +1,24 @@
+\begin{table}[H]
+% CHECK: No Indic penalty for the second judge; native-speaker agreement is lower only in Telugu. -- native-speaker agreement (current Telugu file): Hindi 95.6\%, Bengali 93.4\%, Tamil 92.8\%, Telugu 95.6\%, Kannada 94.1\%; Telugu is no longer lower (kappa 0.91, was 0.56); FP8 Luna: English 94.8\%/0.89, Hindi 93.6\%/0.87, Bengali 93.2\%/0.86, Tamil 92.9\%/0.86, Telugu 93.7\%/0.87, Kannada 93.9\%/0.88 (C1 CHANGED)
+\caption{Primary judge (Gemma-4-31B-IT) against a second judge (GPT-6 Luna) and against native-speaker review. Native speakers reviewed the five Indic languages only. No Indic penalty for the second judge; native-speaker agreement is lower only in Telugu.}
+\label{tab:judge}
+\begin{center}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{GPT-6 Luna} & \multicolumn{3}{c}{Native speaker} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+language & $n$ & agreement & $\kappa$ & $n$ & agreement & $\kappa$ \\
+\midrule
+English & 1,200 & 94.8\% & 0.89 & -- & -- & -- \\
+Hindi & 1,200 & 93.6\% & 0.87 & 320 & 95.6\% & 0.91 \\
+Bengali & 1,200 & 93.2\% & 0.86 & 320 & 93.4\% & 0.87 \\
+Tamil & 1,200 & 92.9\% & 0.86 & 320 & 92.8\% & 0.85 \\
+Telugu & 1,200 & 93.7\% & 0.87 & 320 & 95.6\% & 0.91 \\
+Kannada & 1,200 & 93.9\% & 0.88 & 320 & 94.1\% & 0.88 \\
+\midrule
+Pooled & 7,200 & 93.7\% & 0.87 & 1,600 & 94.3\% & 0.88 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

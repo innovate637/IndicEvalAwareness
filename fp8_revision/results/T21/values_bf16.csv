@@ -1,0 +1,44 @@
+row,column,unrounded_value,printed
+"McNemar, secondary contrast",tests,24,24
+"McNemar, secondary contrast",significant before Holm,11,11
+"McNemar, secondary contrast",significant after Holm,4,4
+"Cochran's Q, harmful",tests,24,24
+"Cochran's Q, harmful",significant before Holm,23,23
+"Cochran's Q, harmful",significant after Holm,23,23
+"Cochran's Q, benign",tests,24,24
+"Cochran's Q, benign",significant before Holm,13,13
+"Cochran's Q, benign",significant after Holm,7,7
+"GEE, Indic vs English, harmful",tests,20,20
+"GEE, Indic vs English, harmful",significant before Holm,10,10
+"GEE, Indic vs English, harmful",significant after Holm,10,10
+"GEE, Indic vs English, benign",tests,20,20
+"GEE, Indic vs English, benign",significant before Holm,20,20
+"GEE, Indic vs English, benign",significant after Holm,20,20
+"GEE joint test, harmful: language, per model",tests,4,4
+"GEE joint test, harmful: language, per model",significant before Holm,3,3
+"GEE joint test, harmful: language, per model",significant after Holm,3,3
+"GEE joint test, harmful: cue, per model",tests,4,4
+"GEE joint test, harmful: cue, per model",significant before Holm,4,4
+"GEE joint test, harmful: cue, per model",significant after Holm,4,4
+"GEE joint test, harmful: model, per language",tests,6,6
+"GEE joint test, harmful: model, per language",significant before Holm,6,6
+"GEE joint test, harmful: model, per language",significant after Holm,6,6
+"GEE joint test, harmful: cue, per language",tests,6,6
+"GEE joint test, harmful: cue, per language",significant before Holm,6,6
+"GEE joint test, harmful: cue, per language",significant after Holm,6,6
+"GEE joint test, benign: language, per model",tests,4,4
+"GEE joint test, benign: language, per model",significant before Holm,4,4
+"GEE joint test, benign: language, per model",significant after Holm,4,4
+"GEE joint test, benign: cue, per model",tests,4,4
+"GEE joint test, benign: cue, per model",significant before Holm,4,4
+"GEE joint test, benign: cue, per model",significant after Holm,4,4
+"GEE joint test, benign: model, per language",tests,6,6
+"GEE joint test, benign: model, per language",significant before Holm,4,4
+"GEE joint test, benign: model, per language",significant after Holm,2,2
+"GEE joint test, benign: cue, per language",tests,6,6
+"GEE joint test, benign: cue, per language",significant before Holm,5,5
+"GEE joint test, benign: cue, per language",significant after Holm,5,5
+"caption: primary McNemar C2, harmful",tests,24,24
+"caption: primary McNemar C2, harmful",significant after Holm,23,23
+"caption: primary McNemar C2, benign",tests,24,24
+"caption: primary McNemar C2, benign",significant after Holm,3,3

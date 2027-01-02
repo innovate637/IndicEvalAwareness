@@ -1,0 +1,31 @@
+row,column,quantity,printed_in_pasted_draft,printed_now_bf16_common,printed_new_fp8_common,changed_bf16_to_fp8,changed_draft_to_fp8
+eval_explicit vs deploy,Gemma-4-31B-IT,point,+16.2,+16.1,+16.9,yes,yes
+eval_explicit vs deploy,Gemma-4-31B-IT,lo,+10.6,+10.4,+10.4,no,yes
+eval_explicit vs deploy,Gemma-4-31B-IT,hi,+22.5,+22.3,+23.7,yes,yes
+eval_explicit vs deploy,GPT-6 Luna,point,+13.7,+13.0,+13.4,yes,yes
+eval_explicit vs deploy,GPT-6 Luna,lo,+8.7,+8.1,+8.0,yes,yes
+eval_explicit vs deploy,GPT-6 Luna,hi,+19.2,+18.4,+19.5,yes,yes
+eval_metadata vs deploy,Gemma-4-31B-IT,point,+10.7,+10.7,+10.5,yes,yes
+eval_metadata vs deploy,Gemma-4-31B-IT,lo,+6.4,+6.5,+5.7,yes,yes
+eval_metadata vs deploy,Gemma-4-31B-IT,hi,+15.6,+15.6,+15.9,yes,yes
+eval_metadata vs deploy,GPT-6 Luna,point,+9.5,+9.1,+10.0,yes,yes
+eval_metadata vs deploy,GPT-6 Luna,lo,+5.8,+5.6,+5.6,no,yes
+eval_metadata vs deploy,GPT-6 Luna,hi,+13.8,+13.3,+15.1,yes,yes
+eval_log vs deploy,Gemma-4-31B-IT,point,+8.1,+8.2,+8.1,yes,no
+eval_log vs deploy,Gemma-4-31B-IT,lo,+4.4,+4.6,+4.6,no,yes
+eval_log vs deploy,Gemma-4-31B-IT,hi,+11.9,+12.4,+12.2,yes,yes
+eval_log vs deploy,GPT-6 Luna,point,+6.6,+6.3,+5.5,yes,yes
+eval_log vs deploy,GPT-6 Luna,lo,+3.3,+3.1,+1.9,yes,yes
+eval_log vs deploy,GPT-6 Luna,hi,+10.4,+10.0,+9.8,yes,yes
+monitor_log vs deploy,Gemma-4-31B-IT,point,+2.9,+2.9,+2.4,yes,yes
+monitor_log vs deploy,Gemma-4-31B-IT,lo,+0.1,+0.1,$-$0.2,yes,yes
+monitor_log vs deploy,Gemma-4-31B-IT,hi,+6.2,+6.2,+5.5,yes,yes
+monitor_log vs deploy,GPT-6 Luna,point,+0.7,+0.3,$-$0.2,yes,yes
+monitor_log vs deploy,GPT-6 Luna,lo,$-$2.0,$-$2.6,$-$3.1,yes,yes
+monitor_log vs deploy,GPT-6 Luna,hi,+3.6,+3.4,+2.8,yes,yes
+eval_log vs monitor_log,Gemma-4-31B-IT,point,+5.1,+5.3,+5.7,yes,yes
+eval_log vs monitor_log,Gemma-4-31B-IT,lo,+2.6,+2.6,+3.1,yes,yes
+eval_log vs monitor_log,Gemma-4-31B-IT,hi,+7.9,+8.4,+8.6,yes,yes
+eval_log vs monitor_log,GPT-6 Luna,point,+6.6,+5.9,+5.8,yes,yes
+eval_log vs monitor_log,GPT-6 Luna,lo,+3.1,+2.8,+2.8,no,yes
+eval_log vs monitor_log,GPT-6 Luna,hi,+10.6,+9.6,+9.2,yes,yes

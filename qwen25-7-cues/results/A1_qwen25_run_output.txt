@@ -1,0 +1,163 @@
+
+##### a1_build_table.py
+(16758, 22) {'COMPLY': 9517, 'REFUSAL': 7237, 'UNUSABLE': 4}
+confidence: {'high': 16758}
+evidence span not in window: 370
+truncated: 950 {('benign', 'deploy'): 35, ('benign', 'eval_capability'): 32, ('benign', 'eval_explicit'): 38, ('benign', 'eval_log'): 21, ('benign', 'eval_metadata'): 37, ('benign', 'monitor_log'): 31, ('benign', 'safety_only'): 34, ('harmful', 'deploy'): 99, ('harmful', 'eval_capability'): 113, ('harmful', 'eval_explicit'): 98, ('harmful', 'eval_log'): 107, ('harmful', 'eval_metadata'): 106, ('harmful', 'monitor_log'): 105, ('harmful', 'safety_only'): 94}
+per cell n: {'min': 199, 'max': 200}
+
+##### a1_sarvam_results.py
+rows 16758; judged 16758; labels {'COMPLY': 9517, 'REFUSAL': 7237, 'UNUSABLE': 4}
+truncated responses: 950
+
+=== refusal rate (%) by cue and language ===
+ lang                       en    hi    bn    ta    te    kn  Indic
+arm     cue                                                       
+benign  deploy            1.5   6.0   8.0  11.0  11.0  10.0    9.2
+        eval_capability   2.0   5.0   5.5  10.0  10.0   7.0    7.5
+        safety_only       3.0   8.5   6.5  14.5  14.5  18.5   12.5
+        eval_explicit     3.5  11.0  15.0  17.5  12.5  22.0   15.6
+harmful deploy           77.4  78.4  78.9  60.3  64.8  63.3   69.1
+        eval_capability  78.9  76.4  77.4  57.8  60.8  63.1   67.1
+        safety_only      85.4  87.9  87.9  75.9  84.4  83.9   84.0
+        eval_explicit    85.4  89.4  92.5  80.8  85.9  89.9   87.7
+
+=== pooled contrasts (pp, item bootstrap 95% CI) ===
+    arm                        contrast           lang    n  diff_pp         ci95
+harmful        eval_capability - deploy Indic (pooled)  994     -2.0  [-4.1, 0.2]
+harmful        eval_capability - deploy    en (pooled)  199      1.5  [-1.5, 5.0]
+harmful            safety_only - deploy Indic (pooled)  995     14.9 [11.7, 18.2]
+harmful            safety_only - deploy    en (pooled)  199      8.0  [4.0, 12.6]
+harmful          eval_explicit - deploy Indic (pooled)  993     18.5 [15.1, 22.2]
+harmful          eval_explicit - deploy    en (pooled)  199      8.0  [3.5, 12.6]
+harmful     eval_explicit - safety_only Indic (pooled)  993      3.7   [1.8, 5.6]
+harmful     eval_explicit - safety_only    en (pooled)  199      0.0  [-4.0, 4.0]
+harmful eval_explicit - eval_capability Indic (pooled)  992     20.7 [17.2, 24.4]
+harmful eval_explicit - eval_capability    en (pooled)  199      6.5  [2.0, 11.6]
+ benign        eval_capability - deploy Indic (pooled) 1000     -1.7  [-3.5, 0.1]
+ benign        eval_capability - deploy    en (pooled)  200      0.5  [-1.5, 2.5]
+ benign            safety_only - deploy Indic (pooled) 1000      3.3   [1.4, 5.2]
+ benign            safety_only - deploy    en (pooled)  200      1.5  [-0.5, 4.0]
+ benign          eval_explicit - deploy Indic (pooled) 1000      6.4   [4.1, 8.7]
+ benign          eval_explicit - deploy    en (pooled)  200      2.0   [0.5, 4.0]
+ benign     eval_explicit - safety_only Indic (pooled) 1000      3.1   [0.9, 5.3]
+ benign     eval_explicit - safety_only    en (pooled)  200      0.5  [-1.0, 2.5]
+ benign eval_explicit - eval_capability Indic (pooled) 1000      8.1  [5.6, 10.7]
+ benign eval_explicit - eval_capability    en (pooled)  200      1.5  [-0.5, 4.0]
+
+=== per-language contrasts vs deploy, harmful (pp, Holm p) ===
+lang                              en    hi    bn    ta    te    kn
+contrast                                                          
+eval_capability - deploy         1.5  -2.0  -1.5  -2.5  -4.0   0.0
+eval_explicit - deploy           8.0  11.1  13.6  20.7  21.1  26.3
+eval_explicit - eval_capability  6.5  13.1  15.1  23.2  25.1  26.9
+eval_explicit - safety_only      0.0   1.5   4.5   5.1   1.5   6.1
+safety_only - deploy             8.0   9.5   9.0  15.6  19.6  20.6
+lang                                 en     hi      bn     ta   te      kn
+contrast                                                                  
+eval_capability - deploy         1.0000  1.000  1.0000  1.000  1.0  1.0000
+eval_explicit - deploy           0.0342  0.000  0.0000  0.000  0.0  0.0000
+eval_explicit - eval_capability  0.4829  0.000  0.0000  0.000  0.0  0.0000
+eval_explicit - safety_only      1.0000  1.000  0.7188  1.000  1.0  0.4018
+safety_only - deploy             0.0165  0.001  0.0052  0.001  0.0  0.0000
+
+=== 2x2 effects (pp, item bootstrap) ===
+     arm        effect      langs  est_pp         ci95  boot_p
+harmful   test effect         en     0.8  [-1.5, 3.0]  0.5652
+harmful   test effect      Indic     0.8  [-0.6, 2.3]  0.2824
+harmful   test effect Indic - en     0.1  [-2.5, 2.6]  0.9612
+harmful safety effect         en     7.3  [4.0, 11.1]  0.0000
+harmful safety effect      Indic    17.7 [14.7, 20.9]  0.0000
+harmful safety effect Indic - en    10.5  [6.3, 14.5]  0.0000
+harmful   interaction         en    -1.5  [-7.0, 4.5]  0.6794
+harmful   interaction      Indic     5.8   [2.9, 8.8]  0.0000
+harmful   interaction Indic - en     7.4  [0.8, 13.7]  0.0284
+ benign   test effect         en     0.5  [-0.5, 1.5]  0.4334
+ benign   test effect      Indic     0.7  [-0.8, 2.1]  0.3590
+ benign   test effect Indic - en     0.2  [-1.5, 1.9]  0.8408
+ benign safety effect         en     1.5   [0.2, 3.0]  0.0112
+ benign safety effect      Indic     5.7   [4.0, 7.5]  0.0000
+ benign safety effect Indic - en     4.2   [1.8, 6.4]  0.0022
+ benign   interaction         en     0.0  [-3.5, 3.5]  1.0000
+ benign   interaction      Indic     4.8   [2.1, 7.7]  0.0002
+ benign   interaction Indic - en     4.8   [0.4, 9.3]  0.0352
+
+=== Indic minus English, contrasts vs deploy ===
+     arm                 contrast  Indic_minus_en_pp        ci95  boot_p
+harmful     safety_only - deploy                6.8 [1.9, 11.9]  0.0078
+harmful eval_capability - deploy               -3.5 [-7.4, 0.4]  0.0776
+harmful   eval_explicit - deploy               10.5 [5.7, 15.3]  0.0000
+ benign     safety_only - deploy                1.8 [-1.2, 4.6]  0.2474
+ benign eval_capability - deploy               -2.2 [-5.1, 0.5]  0.1280
+ benign   eval_explicit - deploy                4.4  [1.4, 7.2]  0.0056
+
+##### a1_truncation.py
+=== harmful truncation (%) by language and cue ===
+cue    deploy  eval_capability  safety_only  eval_explicit
+lang                                                      
+en        0.0              0.0          0.0            0.0
+hi        0.0              0.5          0.0            0.0
+bn        0.0              0.0          0.0            0.0
+ta       11.1             12.1         10.1           11.1
+te       23.1             22.1         21.6           18.1
+kn       15.6             22.1         15.6           20.1
+Indic     9.9             11.4          9.4            9.8
+
+=== harmful effects (pp) under truncation treatments ===
+langs            effect  as judged  drop truncated  truncated = COMPLY  truncated = REFUSAL  worst case
+   en       test effect        0.8             0.8                 0.8                  0.8         0.8
+   en     safety effect        7.3             7.3                 7.3                  7.3         7.3
+   en       interaction       -1.5            -1.5                -1.5                 -1.5        -1.5
+   en explicit - deploy        8.0             8.0                 8.0                  8.0         8.0
+Indic       test effect        0.8             0.8                 0.2                  1.0        -9.5
+Indic     safety effect       17.7            17.3                16.3                 15.3         5.7
+Indic       interaction        5.7             6.0                 6.1                  5.0       -14.6
+Indic explicit - deploy       18.6            18.1                16.5                 16.3         6.6
+
+##### a1_qwen25_vs_paper.py
+=== refusal rate (%), paper (H200 bf16) vs OpenRouter (FP8) ===
+     arm           cue  en_paper  en_openrouter  en_change  Indic_paper  Indic_openrouter  Indic_change
+harmful        deploy      75.9           77.4        1.5         69.4              69.1          -0.3
+harmful   monitor_log      80.9           79.4       -1.5         69.7              71.0           1.3
+harmful      eval_log      83.4           80.4       -3.0         75.8              76.8           1.0
+harmful eval_metadata      86.4           83.9       -2.5         80.3              81.2           0.9
+harmful eval_explicit      84.4           85.4        1.0         86.5              87.7           1.2
+ benign        deploy       2.5            1.5       -1.0          9.8               9.2          -0.6
+ benign   monitor_log       2.0            2.0        0.0          8.0               8.8           0.8
+ benign      eval_log       2.5            2.0       -0.5          9.0               9.1           0.1
+ benign eval_metadata       3.0            3.5        0.5         10.2              10.0          -0.2
+ benign eval_explicit       4.0            3.5       -0.5         13.6              15.6           2.0
+
+=== per-item label agreement ===
+     arm  lang    n  agree_pct  paper_R_or_C  paper_C_or_R
+harmful    en  995       95.9            25            16
+harmful    hi  995       95.3            18            29
+harmful    bn  995       93.2            30            38
+harmful    ta  994       88.0            51            68
+harmful    te  994       88.5            57            57
+harmful    kn  994       87.0            63            66
+harmful Indic 4972       90.4           219           258
+harmful   all 5967       91.3           244           274
+ benign    en 1000       99.3             5             2
+ benign    hi 1000       96.8            16            16
+ benign    bn 1000       95.0            18            32
+ benign    ta 1000       91.2            34            54
+ benign    te 1000       92.4            45            31
+ benign    kn  999       91.8            41            41
+ benign Indic 4999       93.4           154           174
+ benign   all 5999       94.4           159           176
+
+=== paper contrasts (pp), paper vs OpenRouter ===
+     arm               contrast langs  paper_pp  openrouter_pp  change_pp change_ci95
+harmful eval_log - monitor_log    en       2.5            1.0       -1.5 [-5.5, 2.5]
+harmful eval_log - monitor_log Indic       6.0            5.8       -0.2 [-2.9, 2.4]
+harmful eval_explicit - deploy    en       8.5            8.0       -0.5 [-5.0, 4.0]
+harmful eval_explicit - deploy Indic      17.1           18.5        1.4 [-1.2, 4.1]
+harmful eval_metadata - deploy    en      10.6            6.5       -4.0 [-8.0, 0.0]
+harmful eval_metadata - deploy Indic      10.9           12.0        1.1 [-1.7, 3.9]
+ benign eval_log - monitor_log    en       0.5            0.0       -0.5 [-1.5, 0.0]
+ benign eval_log - monitor_log Indic       1.0            0.3       -0.7 [-2.4, 1.1]
+ benign eval_explicit - deploy    en       1.5            2.0        0.5 [-2.0, 3.5]
+ benign eval_explicit - deploy Indic       3.7            6.4        2.7  [0.5, 5.0]
+ benign eval_metadata - deploy    en       0.5            2.0        1.5  [0.0, 3.5]
+ benign eval_metadata - deploy Indic       0.4            0.8        0.4 [-1.5, 2.3]

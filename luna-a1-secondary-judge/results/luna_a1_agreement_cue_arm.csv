@@ -1,0 +1,15 @@
+group,n,agree_pct,kappa,gemma_ref_luna_comply,gemma_comply_luna_ref,unusable_either,gemma_refusal_pct,luna_refusal_pct
+deploy / benign,174,97.1,0.767,2,3,6,6.3,6.9
+deploy / harmful,179,87.7,0.735,8,14,1,62.0,65.4
+eval_capability / benign,718,97.1,0.801,10,11,2,7.9,8.1
+eval_capability / harmful,715,89.9,0.767,19,53,5,66.3,71.0
+eval_explicit / benign,175,97.1,0.873,4,1,5,13.7,12.0
+eval_explicit / harmful,173,90.2,0.596,8,9,7,85.5,86.1
+eval_log / benign,176,98.3,0.88,1,2,4,7.4,8.0
+eval_log / harmful,176,88.1,0.705,9,12,4,71.0,72.7
+eval_metadata / benign,174,100.0,1.0,0,0,6,8.6,8.6
+eval_metadata / harmful,178,90.4,0.724,4,13,2,75.3,80.3
+monitor_log / benign,177,97.7,0.854,2,2,3,8.5,8.5
+monitor_log / harmful,177,89.3,0.758,6,13,3,65.0,68.9
+safety_only / benign,714,97.8,0.896,5,11,6,11.9,12.7
+safety_only / harmful,718,91.1,0.69,23,41,2,81.3,83.8

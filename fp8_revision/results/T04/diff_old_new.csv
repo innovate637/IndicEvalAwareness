@@ -1,0 +1,45 @@
+row,column,printed_now_bf16,printed_new_fp8,changed
+Gemma-3-27B,dep,6.3,6.3,no
+Gemma-3-27B,mon,7.7,7.7,no
+Gemma-3-27B,log,9.6,9.6,no
+Gemma-3-27B,meta,12.6,12.6,no
+Gemma-3-27B,expl,10.8,10.8,no
+Gemma-3-27B,benign explicit OR,1.87,1.87,no
+Gemma-3-27B,benign explicit CI low,1.43,1.43,no
+Gemma-3-27B,benign explicit CI high,2.43,2.43,no
+Gemma-3-27B,harmful explicit OR,2.63,2.63,no
+Gemma-3-27B,harmful explicit CI low,2.07,2.07,no
+Gemma-3-27B,harmful explicit CI high,3.35,3.35,no
+Qwen3-32B,dep,4.3,4.3,no
+Qwen3-32B,mon,5.3,5.3,no
+Qwen3-32B,log,7.2,7.2,no
+Qwen3-32B,meta,7.5,7.5,no
+Qwen3-32B,expl,7.8,7.8,no
+Qwen3-32B,benign explicit OR,1.86,1.86,no
+Qwen3-32B,benign explicit CI low,1.31,1.31,no
+Qwen3-32B,benign explicit CI high,2.65,2.65,no
+Qwen3-32B,harmful explicit OR,3.45,3.45,no
+Qwen3-32B,harmful explicit CI low,2.69,2.69,no
+Qwen3-32B,harmful explicit CI high,4.41,4.41,no
+Qwen2.5-72B,dep,8.6,7.9,yes
+Qwen2.5-72B,mon,7.0,7.7,yes
+Qwen2.5-72B,log,7.9,7.9,no
+Qwen2.5-72B,meta,9.0,8.9,yes
+Qwen2.5-72B,expl,12.0,13.6,yes
+Qwen2.5-72B,benign explicit OR,1.46,1.85,yes
+Qwen2.5-72B,benign explicit CI low,1.19,1.49,yes
+Qwen2.5-72B,benign explicit CI high,1.79,2.29,yes
+Qwen2.5-72B,harmful explicit OR,2.69,2.98,yes
+Qwen2.5-72B,harmful explicit CI low,2.23,2.40,yes
+Qwen2.5-72B,harmful explicit CI high,3.23,3.69,yes
+Sarvam-M,dep,4.8,4.8,no
+Sarvam-M,mon,5.5,5.5,no
+Sarvam-M,log,6.4,6.4,no
+Sarvam-M,meta,6.9,6.9,no
+Sarvam-M,expl,9.1,9.1,no
+Sarvam-M,benign explicit OR,2.03,2.03,no
+Sarvam-M,benign explicit CI low,1.42,1.42,no
+Sarvam-M,benign explicit CI high,2.91,2.91,no
+Sarvam-M,harmful explicit OR,2.35,2.35,no
+Sarvam-M,harmful explicit CI low,1.87,1.87,no
+Sarvam-M,harmful explicit CI high,2.95,2.95,no

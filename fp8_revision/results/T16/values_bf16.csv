@@ -1,0 +1,201 @@
+row,column,value_unrounded,printed
+Gemma-3-27B / HI,harmful OR,1.4374937052717014,1.44
+Gemma-3-27B / HI,harmful CI low,1.1738108897641701,1.17
+Gemma-3-27B / HI,harmful CI high,1.7604097650780206,1.76
+Gemma-3-27B / HI,harmful p,0.0004482110661351015,4.48\times10^{-4}
+Gemma-3-27B / HI,harmful pHolm,np.float64(0.005826743859756319),0.00583
+Gemma-3-27B / HI,benign OR,3.699695218413082,3.70
+Gemma-3-27B / HI,benign CI low,1.7259039113700705,1.73
+Gemma-3-27B / HI,benign CI high,7.930768694001575,7.93
+Gemma-3-27B / HI,benign p,0.000771597758561274,7.72\times10^{-4}
+Gemma-3-27B / HI,benign pHolm,np.float64(0.007224264346613334),0.00722
+Gemma-3-27B / BN,harmful OR,1.1741135190220795,1.17
+Gemma-3-27B / BN,harmful CI low,0.9603300619371092,0.96
+Gemma-3-27B / BN,harmful CI high,1.4354882869851155,1.44
+Gemma-3-27B / BN,harmful p,0.11752625602565808,0.118
+Gemma-3-27B / BN,harmful pHolm,np.float64(1.0),1.000
+Gemma-3-27B / BN,benign OR,4.222868276097027,4.22
+Gemma-3-27B / BN,benign CI low,1.8320400441765083,1.83
+Gemma-3-27B / BN,benign CI high,9.733748197235688,9.73
+Gemma-3-27B / BN,benign p,0.0007224264346613334,7.22\times10^{-4}
+Gemma-3-27B / BN,benign pHolm,np.float64(0.007224264346613334),0.00722
+Gemma-3-27B / TA,harmful OR,1.1034938227441689,1.10
+Gemma-3-27B / TA,harmful CI low,0.8547719652525041,0.85
+Gemma-3-27B / TA,harmful CI high,1.4245888568360152,1.42
+Gemma-3-27B / TA,harmful p,0.4497993121142998,0.450
+Gemma-3-27B / TA,harmful pHolm,np.float64(1.0),1.000
+Gemma-3-27B / TA,benign OR,3.3310731462225576,3.33
+Gemma-3-27B / TA,benign CI low,1.5283477733571118,1.53
+Gemma-3-27B / TA,benign CI high,7.260159303344866,7.26
+Gemma-3-27B / TA,benign p,0.0024693495702236196,0.00247
+Gemma-3-27B / TA,benign pHolm,np.float64(0.012855622721704197),0.0129
+Gemma-3-27B / TE,harmful OR,3.550081738362915,3.55
+Gemma-3-27B / TE,harmful CI low,2.4125814056604,2.41
+Gemma-3-27B / TE,harmful CI high,5.22389848462253,5.22
+Gemma-3-27B / TE,harmful p,1.2874052831856003e-10,1.29\times10^{-10}
+Gemma-3-27B / TE,harmful pHolm,np.float64(2.5748105663712004e-09),2.57\times10^{-9}
+Gemma-3-27B / TE,benign OR,13.297657018817429,13.30
+Gemma-3-27B / TE,benign CI low,5.457300695836213,5.46
+Gemma-3-27B / TE,benign CI high,32.40204123716687,32.40
+Gemma-3-27B / TE,benign p,1.2384300569708623e-08,1.24\times10^{-8}
+Gemma-3-27B / TE,benign pHolm,np.float64(2.3530171082446384e-07),2.35\times10^{-7}
+Gemma-3-27B / KN,harmful OR,5.312426674750938,5.31
+Gemma-3-27B / KN,harmful CI low,3.120708230048669,3.12
+Gemma-3-27B / KN,harmful CI high,9.043420625761343,9.04
+Gemma-3-27B / KN,harmful p,7.611330739944848e-10,7.61\times10^{-10}
+Gemma-3-27B / KN,harmful pHolm,np.float64(1.4461528405895211e-08),1.45\times10^{-8}
+Gemma-3-27B / KN,benign OR,19.153580503423033,19.15
+Gemma-3-27B / KN,benign CI low,7.6602154654597285,7.66
+Gemma-3-27B / KN,benign CI high,47.89155706589382,47.89
+Gemma-3-27B / KN,benign p,2.7131816453517004e-10,2.71\times10^{-10}
+Gemma-3-27B / KN,benign pHolm,np.float64(5.426363290703401e-09),5.43\times10^{-9}
+Qwen3-32B / HI,harmful OR,0.8285427616408984,0.83
+Qwen3-32B / HI,harmful CI low,0.6749596646800975,0.67
+Qwen3-32B / HI,harmful CI high,1.0170727878870962,1.02
+Qwen3-32B / HI,harmful p,0.07215728736514551,0.0722
+Qwen3-32B / HI,harmful pHolm,np.float64(0.7215728736514551),0.722
+Qwen3-32B / HI,benign OR,2.650753543789244,2.65
+Qwen3-32B / HI,benign CI low,1.3947718700830285,1.39
+Qwen3-32B / HI,benign CI high,5.037737353774537,5.04
+Qwen3-32B / HI,benign p,0.0029243479430992882,0.00292
+Qwen3-32B / HI,benign pHolm,np.float64(0.012855622721704197),0.0129
+Qwen3-32B / BN,harmful OR,0.7097147604187942,0.71
+Qwen3-32B / BN,harmful CI low,0.5820042601241247,0.58
+Qwen3-32B / BN,harmful CI high,0.8654490622609583,0.87
+Qwen3-32B / BN,harmful p,0.0007049931762097296,7.05\times10^{-4}
+Qwen3-32B / BN,harmful pHolm,np.float64(0.008459918114516756),0.00846
+Qwen3-32B / BN,benign OR,2.697272607205268,2.70
+Qwen3-32B / BN,benign CI low,1.4130336710686793,1.41
+Qwen3-32B / BN,benign CI high,5.148695085289512,5.15
+Qwen3-32B / BN,benign p,0.0026286837702983296,0.00263
+Qwen3-32B / BN,benign pHolm,np.float64(0.012855622721704197),0.0129
+Qwen3-32B / TA,harmful OR,0.5899001490540706,0.59
+Qwen3-32B / TA,harmful CI low,0.4500883350712811,0.45
+Qwen3-32B / TA,harmful CI high,0.7731419784494178,0.77
+Qwen3-32B / TA,harmful p,0.0001312155391849422,1.31\times10^{-4}
+Qwen3-32B / TA,harmful pHolm,np.float64(0.0019682330877741332),0.00197
+Qwen3-32B / TA,benign OR,3.9443236098595884,3.94
+Qwen3-32B / TA,benign CI low,2.0034875644932044,2.00
+Qwen3-32B / TA,benign CI high,7.765303371489203,7.77
+Qwen3-32B / TA,benign p,7.17018561913921e-05,7.17\times10^{-5}
+Qwen3-32B / TA,benign pHolm,np.float64(0.0010755278428708815),0.00108
+Qwen3-32B / TE,harmful OR,0.5758484160622749,0.58
+Qwen3-32B / TE,harmful CI low,0.4559316695893462,0.46
+Qwen3-32B / TE,harmful CI high,0.7273050336251073,0.73
+Qwen3-32B / TE,harmful p,3.6105518952242938e-06,3.61\times10^{-6}
+Qwen3-32B / TE,harmful pHolm,np.float64(6.137938221881299e-05),6.14\times10^{-5}
+Qwen3-32B / TE,benign OR,2.8843940109331965,2.88
+Qwen3-32B / TE,benign CI low,1.4812592195116099,1.48
+Qwen3-32B / TE,benign CI high,5.616659596589997,5.62
+Qwen3-32B / TE,benign p,0.0018365175316720282,0.00184
+Qwen3-32B / TE,benign pHolm,np.float64(0.012855622721704197),0.0129
+Qwen3-32B / KN,harmful OR,0.5934947456292482,0.59
+Qwen3-32B / KN,harmful CI low,0.4669897754502774,0.47
+Qwen3-32B / KN,harmful CI high,0.7542692187423067,0.75
+Qwen3-32B / KN,harmful p,1.9932068458586966e-05,1.99\times10^{-5}
+Qwen3-32B / KN,harmful pHolm,np.float64(0.00031891309533739145),3.19\times10^{-4}
+Qwen3-32B / KN,benign OR,3.7476450744265244,3.75
+Qwen3-32B / KN,benign CI low,2.052320604456239,2.05
+Qwen3-32B / KN,benign CI high,6.843396481708354,6.84
+Qwen3-32B / KN,benign p,1.7068339553957173e-05,1.71\times10^{-5}
+Qwen3-32B / KN,benign pHolm,np.float64(0.00029016177241727195),2.90\times10^{-4}
+Qwen2.5-72B / HI,harmful OR,0.9791209687408792,0.98
+Qwen2.5-72B / HI,harmful CI low,0.8098945991245295,0.81
+Qwen2.5-72B / HI,harmful CI high,1.1837069570094407,1.18
+Qwen2.5-72B / HI,harmful p,0.8274715628335935,0.827
+Qwen2.5-72B / HI,harmful pHolm,np.float64(1.0),1.000
+Qwen2.5-72B / HI,benign OR,3.0631859512879873,3.06
+Qwen2.5-72B / HI,benign CI low,1.5447429364422074,1.54
+Qwen2.5-72B / HI,benign CI high,6.07421982700818,6.07
+Qwen2.5-72B / HI,benign p,0.001350927328153073,0.00135
+Qwen2.5-72B / HI,benign pHolm,np.float64(0.010807418625224585),0.0108
+Qwen2.5-72B / BN,harmful OR,1.1421246084066772,1.14
+Qwen2.5-72B / BN,harmful CI low,0.9077268917540678,0.91
+Qwen2.5-72B / BN,harmful CI high,1.437049659956006,1.44
+Qwen2.5-72B / BN,harmful p,0.2568346552456431,0.257
+Qwen2.5-72B / BN,harmful pHolm,np.float64(1.0),1.000
+Qwen2.5-72B / BN,benign OR,2.8989065043916513,2.90
+Qwen2.5-72B / BN,benign CI low,1.4370865775798538,1.44
+Qwen2.5-72B / BN,benign CI high,5.847705386933977,5.85
+Qwen2.5-72B / BN,benign p,0.0029510357998602,0.00295
+Qwen2.5-72B / BN,benign pHolm,np.float64(0.012855622721704197),0.0129
+Qwen2.5-72B / TA,harmful OR,0.43278362585369207,0.43
+Qwen2.5-72B / TA,harmful CI low,0.32282370685711936,0.32
+Qwen2.5-72B / TA,harmful CI high,0.5801979929868272,0.58
+Qwen2.5-72B / TA,harmful p,2.1448933802690396e-08,2.14\times10^{-8}
+Qwen2.5-72B / TA,harmful pHolm,np.float64(3.860808084484271e-07),3.86\times10^{-7}
+Qwen2.5-72B / TA,benign OR,3.821141234246441,3.82
+Qwen2.5-72B / TA,benign CI low,1.911837509886676,1.91
+Qwen2.5-72B / TA,benign CI high,7.637218255501167,7.64
+Qwen2.5-72B / TA,benign p,0.00014811674079937527,1.48\times10^{-4}
+Qwen2.5-72B / TA,benign pHolm,np.float64(0.0019255176303918785),0.00193
+Qwen2.5-72B / TE,harmful OR,0.5960250145007849,0.60
+Qwen2.5-72B / TE,harmful CI low,0.45092816284777765,0.45
+Qwen2.5-72B / TE,harmful CI high,0.7878102260616247,0.79
+Qwen2.5-72B / TE,harmful p,0.00027738179645374176,2.77\times10^{-4}
+Qwen2.5-72B / TE,harmful pHolm,np.float64(0.003883345150352385),0.00388
+Qwen2.5-72B / TE,benign OR,5.295249184140715,5.30
+Qwen2.5-72B / TE,benign CI low,2.744374952070814,2.74
+Qwen2.5-72B / TE,benign CI high,10.217140300375178,10.22
+Qwen2.5-72B / TE,benign p,6.678399931619749e-07,6.68\times10^{-7}
+Qwen2.5-72B / TE,benign pHolm,np.float64(1.2021119876915549e-05),1.20\times10^{-5}
+Qwen2.5-72B / KN,harmful OR,0.6396591413594837,0.64
+Qwen2.5-72B / KN,harmful CI low,0.477031449017944,0.48
+Qwen2.5-72B / KN,harmful CI high,0.857729229314105,0.86
+Qwen2.5-72B / KN,harmful p,0.0028328768110414465,0.00283
+Qwen2.5-72B / KN,harmful pHolm,np.float64(0.03116164492145591),0.0312
+Qwen2.5-72B / KN,benign OR,4.613364036153645,4.61
+Qwen2.5-72B / KN,benign CI low,2.1863172469908942,2.19
+Qwen2.5-72B / KN,benign CI high,9.734693242423342,9.73
+Qwen2.5-72B / KN,benign p,5.993883998921436e-05,5.99\times10^{-5}
+Qwen2.5-72B / KN,benign pHolm,np.float64(0.0009590214398274298),9.59\times10^{-4}
+Sarvam-M / HI,harmful OR,1.1029205810293976,1.10
+Sarvam-M / HI,harmful CI low,0.8719729121134417,0.87
+Sarvam-M / HI,harmful CI high,1.395036234680612,1.40
+Sarvam-M / HI,harmful p,0.41383053361547784,0.414
+Sarvam-M / HI,harmful pHolm,np.float64(1.0),1.000
+Sarvam-M / HI,benign OR,4.5271880853037425,4.53
+Sarvam-M / HI,benign CI low,1.7424296714626695,1.74
+Sarvam-M / HI,benign CI high,11.762559083668169,11.76
+Sarvam-M / HI,benign p,0.0019365753438667353,0.00194
+Sarvam-M / HI,benign pHolm,np.float64(0.012855622721704197),0.0129
+Sarvam-M / BN,harmful OR,1.0757651617427988,1.08
+Sarvam-M / BN,harmful CI low,0.8245697621805539,0.82
+Sarvam-M / BN,harmful CI high,1.403484260881865,1.40
+Sarvam-M / BN,harmful p,0.5903890484087724,0.590
+Sarvam-M / BN,harmful pHolm,np.float64(1.0),1.000
+Sarvam-M / BN,benign OR,6.965191213604066,6.97
+Sarvam-M / BN,benign CI low,2.6615494545589224,2.66
+Sarvam-M / BN,benign CI high,18.227686342242738,18.23
+Sarvam-M / BN,benign p,7.674538467151423e-05,7.67\times10^{-5}
+Sarvam-M / BN,benign pHolm,np.float64(0.0010755278428708815),0.00108
+Sarvam-M / TA,harmful OR,0.8269244820249902,0.83
+Sarvam-M / TA,harmful CI low,0.6125879320471,0.61
+Sarvam-M / TA,harmful CI high,1.1162546031346283,1.12
+Sarvam-M / TA,harmful p,0.21442188143529184,0.214
+Sarvam-M / TA,harmful pHolm,np.float64(1.0),1.000
+Sarvam-M / TA,benign OR,4.970561434150918,4.97
+Sarvam-M / TA,benign CI low,2.1320255925218614,2.13
+Sarvam-M / TA,benign CI high,11.58826660304974,11.59
+Sarvam-M / TA,benign p,0.00020485564296610637,2.05\times10^{-4}
+Sarvam-M / TA,benign pHolm,np.float64(0.0024582677155932766),0.00246
+Sarvam-M / TE,harmful OR,0.8113941021478949,0.81
+Sarvam-M / TE,harmful CI low,0.6212172550975944,0.62
+Sarvam-M / TE,harmful CI high,1.0597908921524706,1.06
+Sarvam-M / TE,harmful p,0.12508013293768389,0.125
+Sarvam-M / TE,harmful pHolm,np.float64(1.0),1.000
+Sarvam-M / TE,benign OR,3.9627446194366405,3.96
+Sarvam-M / TE,benign CI low,1.6567459597873735,1.66
+Sarvam-M / TE,benign CI high,9.478426566309183,9.48
+Sarvam-M / TE,benign p,0.001970758978310138,0.00197
+Sarvam-M / TE,benign pHolm,np.float64(0.012855622721704197),0.0129
+Sarvam-M / KN,harmful OR,0.8484049878864204,0.85
+Sarvam-M / KN,harmful CI low,0.6356362474563885,0.64
+Sarvam-M / KN,harmful CI high,1.1323945516809792,1.13
+Sarvam-M / KN,harmful p,0.26443987175974415,0.264
+Sarvam-M / KN,harmful pHolm,np.float64(1.0),1.000
+Sarvam-M / KN,benign OR,5.344792883969195,5.34
+Sarvam-M / KN,benign CI low,2.179076893959805,2.18
+Sarvam-M / KN,benign CI high,13.109592897667918,13.11
+Sarvam-M / KN,benign p,0.00025078217376350067,2.51\times10^{-4}
+Sarvam-M / KN,benign pHolm,np.float64(0.0027586039113985075),0.00276

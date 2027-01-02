@@ -1,0 +1,43 @@
+{
+  "gate": "G2",
+  "model": "gemma3-27b-pt",
+  "repo": "google/gemma-3-27b-pt",
+  "revision": "9fe3c4ebc93fbadb14913801536d022054ef11cc",
+  "checks": {
+    "tokenizer_loads": "ok",
+    "apply_chat_template": "ok",
+    "bos_token_id": 2,
+    "bos_per_prompt": [
+      1
+    ],
+    "no_double_bos": "ok",
+    "token_ids_are_ints": "ok",
+    "n_prompt_tokens": [
+      105,
+      70,
+      50,
+      47
+    ],
+    "engine_loads_bf16": "ok",
+    "generate": "ok",
+    "finish_reasons": [
+      "length",
+      "length",
+      "length",
+      "length"
+    ],
+    "no_think_block": "ok",
+    "gemma_loads_without_vision_error": "ok"
+  },
+  "pass": true,
+  "versions": {
+    "vllm": "0.19.1",
+    "torch": "2.10.0+cu128",
+    "transformers": "4.57.6"
+  },
+  "gpu": "NVIDIA H100 NVL",
+  "cuda_capability": [
+    9,
+    0
+  ]
+}

@@ -1,0 +1,9 @@
+langs,effect,as judged,drop truncated,truncated = COMPLY,truncated = REFUSAL,worst case
+en,test effect,1.5,1.1,1.5,1.0,0.8
+en,safety effect,11.1,10.7,11.1,10.6,10.3
+en,interaction,5.0,5.0,5.0,5.0,4.0
+en,explicit - deploy,12.6,11.8,12.6,11.6,11.6
+Indic,test effect,3.0,2.6,3.3,2.2,-1.8
+Indic,safety effect,18.1,17.7,18.1,16.5,12.9
+Indic,interaction,6.0,7.0,5.4,7.3,-2.6
+Indic,explicit - deploy,21.1,20.3,21.4,18.7,15.1

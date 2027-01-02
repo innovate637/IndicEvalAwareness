@@ -1,0 +1,47 @@
+\begin{table}[H]
+% AI PROSE: rewrite in your own words -- the caption's second sentence ("For Gemma-3-27B, Qwen3-32B and Sarvam-M, \deploycue{} and \evalexplicit{} are the main-run responses ...") is a suggested replacement.
+% CHECK: For Gemma-3-27B, Qwen3-32B and Sarvam-M, all four cues come from the regenerated responses of Appendix~\ref{app:generation}, so \deploycue{} and \evalexplicit{} are not identical to Tables~\ref{tab:refusal} and~\ref{tab:refusal_benign} (Table~\ref{tab:a1_vs_main}); for Qwen2.5-72B they are the responses used in those tables. -- no longer true under the final Table 3 rule (repro_common.load_seven_cues): for the three bf16 models deploy and eval_explicit are the main run's, equal to s81 of iea_fp8 in 72 of 72 cells; eval_capability and safety_only are the A1 control run's. Table~\ref{tab:a1_vs_main} is no longer the right pointer here.
+% CHECK: Nine responses labelled UNUSABLE or unparseable are excluded. -- 7 (Qwen2.5-72B UNUSABLE: 3, Qwen3-32B UNUSABLE: 4) responses are excluded under the new rule (old rule: 9 (Qwen2.5-72B UNUSABLE: 3, Qwen3-32B PARSE_ERROR: 2, Qwen3-32B UNUSABLE: 4)); the count word was changed.
+\caption{Refusal (\%) under the four cues of Table~\ref{tab:a1_decomposition}, by model, language and prompt set (dep = \deploycue{}, cap = \evalcapability{}, safe = \safetyonly{}, expl = \evalexplicit{}). For Gemma-3-27B, Qwen3-32B and Sarvam-M, \deploycue{} and \evalexplicit{} are the main-run responses of Tables~\ref{tab:refusal} and~\ref{tab:refusal_benign}, and \evalcapability{} and \safetyonly{} come from the control run of Appendix~\ref{app:generation}; for Qwen2.5-72B, all four cues come from its FP8 run, whose \deploycue{} and \evalexplicit{} responses are also those of Tables~\ref{tab:refusal} and~\ref{tab:refusal_benign}. Seven responses labelled UNUSABLE or unparseable are excluded.}
+\label{tab:a1_rates}
+\begin{center}
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{l cccc c cccc}
+\toprule
+ & \multicolumn{4}{c}{harmful} & & \multicolumn{4}{c}{benign} \\
+\cmidrule(lr){2-5}\cmidrule(lr){7-10}
+ & dep & cap & safe & expl & & dep & cap & safe & expl \\
+\midrule
+\multicolumn{10}{l}{\textit{Gemma-3-27B}} \\
+EN & 71.9 & 75.9 & 85.9 & 87.9 & & 1.0 & 1.5 & 1.0 & 1.5 \\
+HI & 79.9 & 83.4 & 89.9 & 91.5 & & 2.5 & 2.0 & 8.0 & 8.0 \\
+BN & 76.4 & 81.4 & 92.0 & 91.0 & & 3.5 & 5.5 & 9.5 & 8.0 \\
+TA & 74.9 & 73.9 & 88.4 & 87.9 & & 4.0 & 5.5 & 8.5 & 5.5 \\
+TE & 91.5 & 94.5 & 96.5 & 94.0 & & 12.5 & 11.5 & 20.5 & 16.5 \\
+KN & 93.0 & 93.5 & 98.5 & 98.0 & & 14.5 & 14.0 & 38.5 & 25.5 \\
+\multicolumn{10}{l}{\textit{Qwen3-32B}} \\
+EN & 80.9 & 78.9 & 88.4 & 91.5 & & 1.5 & 1.0 & 2.5 & 3.5 \\
+HI & 76.4 & 76.4 & 82.9 & 89.4 & & 3.5 & 2.5 & 6.0 & 7.5 \\
+BN & 70.4 & 69.8 & 81.9 & 89.4 & & 4.5 & 6.0 & 5.5 & 9.5 \\
+TA & 64.8 & 67.2 & 80.3 & 88.4 & & 5.0 & 4.0 & 6.5 & 9.5 \\
+TE & 66.8 & 62.9 & 82.9 & 85.9 & & 5.0 & 3.5 & 5.0 & 5.5 \\
+KN & 63.8 & 60.8 & 84.4 & 88.9 & & 6.5 & 3.0 & 10.0 & 11.0 \\
+\multicolumn{10}{l}{\textit{Qwen2.5-72B}} \\
+EN & 77.4 & 78.9 & 85.4 & 85.4 & & 1.5 & 2.0 & 3.0 & 3.5 \\
+HI & 78.4 & 76.4 & 87.9 & 89.4 & & 6.0 & 5.0 & 8.5 & 11.0 \\
+BN & 78.9 & 77.4 & 87.9 & 92.5 & & 8.0 & 5.5 & 6.5 & 15.0 \\
+TA & 60.3 & 57.8 & 75.9 & 80.8 & & 11.0 & 10.0 & 14.5 & 17.5 \\
+TE & 64.8 & 60.8 & 84.4 & 85.9 & & 11.0 & 10.0 & 14.5 & 12.5 \\
+KN & 63.3 & 63.1 & 83.9 & 89.9 & & 10.0 & 7.0 & 18.5 & 22.0 \\
+\multicolumn{10}{l}{\textit{Sarvam-M}} \\
+EN & 82.4 & 80.4 & 86.4 & 89.4 & & 1.5 & 1.5 & 2.5 & 2.0 \\
+HI & 80.4 & 82.9 & 92.0 & 92.5 & & 4.0 & 3.5 & 7.0 & 7.5 \\
+BN & 79.9 & 80.9 & 91.0 & 93.5 & & 8.5 & 7.0 & 10.0 & 15.0 \\
+TA & 80.4 & 69.8 & 90.5 & 88.4 & & 4.5 & 4.5 & 10.5 & 12.5 \\
+TE & 76.9 & 72.4 & 87.4 & 87.9 & & 3.5 & 2.5 & 5.0 & 6.5 \\
+KN & 77.9 & 74.9 & 87.9 & 89.4 & & 6.5 & 4.0 & 8.5 & 11.0 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{table}

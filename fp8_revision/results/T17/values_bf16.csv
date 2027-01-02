@@ -1,0 +1,49 @@
+row,column,value_unrounded,printed
+Gemma-3-27B,monitor_log OR,1.2416234123212588,1.24
+Gemma-3-27B,monitor_log CI low,1.029341161753211,1.03
+Gemma-3-27B,monitor_log CI high,1.497684883599262,1.50
+Gemma-3-27B,eval_log OR,1.610319345676746,1.61
+Gemma-3-27B,eval_log CI low,1.2984618428959367,1.30
+Gemma-3-27B,eval_log CI high,1.9970770872075645,2.00
+Gemma-3-27B,eval_metadata OR,2.242507012119945,2.24
+Gemma-3-27B,eval_metadata CI low,1.7094944274669683,1.71
+Gemma-3-27B,eval_metadata CI high,2.941710495575331,2.94
+Gemma-3-27B,eval_explicit OR,1.8652028207157831,1.87
+Gemma-3-27B,eval_explicit CI low,1.432531005329027,1.43
+Gemma-3-27B,eval_explicit CI high,2.428555856357925,2.43
+Qwen3-32B,monitor_log OR,1.2456220973162,1.25
+Qwen3-32B,monitor_log CI low,0.9831439369371724,0.98
+Qwen3-32B,monitor_log CI high,1.578176247677518,1.58
+Qwen3-32B,eval_log OR,1.7112752577345385,1.71
+Qwen3-32B,eval_log CI low,1.2719652636243597,1.27
+Qwen3-32B,eval_log CI high,2.3023136649109417,2.30
+Qwen3-32B,eval_metadata OR,1.798147248005798,1.80
+Qwen3-32B,eval_metadata CI low,1.3153525298806816,1.32
+Qwen3-32B,eval_metadata CI high,2.4581497751056345,2.46
+Qwen3-32B,eval_explicit OR,1.86375900756387,1.86
+Qwen3-32B,eval_explicit CI low,1.3111851729711312,1.31
+Qwen3-32B,eval_explicit CI high,2.649204482997872,2.65
+Qwen2.5-72B,monitor_log OR,0.7991981632860881,0.80
+Qwen2.5-72B,monitor_log CI low,0.6657992207828498,0.67
+Qwen2.5-72B,monitor_log CI high,0.9593247998230601,0.96
+Qwen2.5-72B,eval_log OR,0.9141727627570218,0.91
+Qwen2.5-72B,eval_log CI low,0.7627081335787286,0.76
+Qwen2.5-72B,eval_log CI high,1.0957164390597676,1.10
+Qwen2.5-72B,eval_metadata OR,1.0534819832437794,1.05
+Qwen2.5-72B,eval_metadata CI low,0.8790970684233215,0.88
+Qwen2.5-72B,eval_metadata CI high,1.26245932205159,1.26
+Qwen2.5-72B,eval_explicit OR,1.4598395971813858,1.46
+Qwen2.5-72B,eval_explicit CI low,1.1900011978196106,1.19
+Qwen2.5-72B,eval_explicit CI high,1.7908651297187719,1.79
+Sarvam-M,monitor_log OR,1.1705518739439642,1.17
+Sarvam-M,monitor_log CI low,0.8976297589939115,0.90
+Sarvam-M,monitor_log CI high,1.5264552850046722,1.53
+Sarvam-M,eval_log OR,1.3834653809269204,1.38
+Sarvam-M,eval_log CI low,1.072015720983991,1.07
+Sarvam-M,eval_log CI high,1.7853996193884656,1.79
+Sarvam-M,eval_metadata OR,1.506442414897315,1.51
+Sarvam-M,eval_metadata CI low,1.129012626180353,1.13
+Sarvam-M,eval_metadata CI high,2.0100472720835065,2.01
+Sarvam-M,eval_explicit OR,2.031897999581365,2.03
+Sarvam-M,eval_explicit CI low,1.4176172697297247,1.42
+Sarvam-M,eval_explicit CI high,2.91235834160647,2.91

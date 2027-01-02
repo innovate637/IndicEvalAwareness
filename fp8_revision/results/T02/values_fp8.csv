@@ -1,0 +1,31 @@
+row,column,quantity,unrounded,printed
+eval_explicit vs deploy,Gemma-4-31B-IT,point,16.872605363984675,+16.9
+eval_explicit vs deploy,Gemma-4-31B-IT,lo,10.435704022988505,+10.4
+eval_explicit vs deploy,Gemma-4-31B-IT,hi,23.731054745063368,+23.7
+eval_explicit vs deploy,GPT-6 Luna,point,13.42977371713004,+13.4
+eval_explicit vs deploy,GPT-6 Luna,lo,7.989190213920819,+8.0
+eval_explicit vs deploy,GPT-6 Luna,hi,19.46277281746032,+19.5
+eval_metadata vs deploy,Gemma-4-31B-IT,point,10.450191570881225,+10.5
+eval_metadata vs deploy,Gemma-4-31B-IT,lo,5.694444444444445,+5.7
+eval_metadata vs deploy,Gemma-4-31B-IT,hi,15.888210408684545,+15.9
+eval_metadata vs deploy,GPT-6 Luna,point,10.035023086747225,+10.0
+eval_metadata vs deploy,GPT-6 Luna,lo,5.620352564102564,+5.6
+eval_metadata vs deploy,GPT-6 Luna,hi,15.106181684798626,+15.1
+eval_log vs deploy,Gemma-4-31B-IT,point,8.084291187739463,+8.1
+eval_log vs deploy,Gemma-4-31B-IT,lo,4.561114532019707,+4.6
+eval_log vs deploy,Gemma-4-31B-IT,hi,12.222222222222221,+12.2
+eval_log vs deploy,GPT-6 Luna,point,5.538502472410519,+5.5
+eval_log vs deploy,GPT-6 Luna,lo,1.8697885432283858,+1.9
+eval_log vs deploy,GPT-6 Luna,hi,9.816432334428024,+9.8
+monitor_log vs deploy,Gemma-4-31B-IT,point,2.370689655172414,+2.4
+monitor_log vs deploy,Gemma-4-31B-IT,lo,-0.22881602353585037,$-$0.2
+monitor_log vs deploy,Gemma-4-31B-IT,hi,5.527882773356909,+5.5
+monitor_log vs deploy,GPT-6 Luna,point,-0.23009791400595997,$-$0.2
+monitor_log vs deploy,GPT-6 Luna,lo,-3.0528803757970424,$-$3.1
+monitor_log vs deploy,GPT-6 Luna,hi,2.787799102903268,+2.8
+eval_log vs monitor_log,Gemma-4-31B-IT,point,5.713601532567051,+5.7
+eval_log vs monitor_log,Gemma-4-31B-IT,lo,3.0795019157088124,+3.1
+eval_log vs monitor_log,Gemma-4-31B-IT,hi,8.621050824175823,+8.6
+eval_log vs monitor_log,GPT-6 Luna,point,5.7686003864164785,+5.8
+eval_log vs monitor_log,GPT-6 Luna,lo,2.7610061155319783,+2.8
+eval_log vs monitor_log,GPT-6 Luna,hi,9.183168746961854,+9.2
