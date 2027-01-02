@@ -3,8 +3,6 @@
 > [!WARNING]
 > **Content warning.** This project studies harmful and disturbing text in English, Hindi, Bengali, Tamil, Telugu and Kannada.
 >
-> **Access.** This repository does not contain the harmful prompts or any model response to them. Those are in a gated dataset on Hugging Face, [`arya1024/IndicEvalAwareness-restricted`](https://huggingface.co/datasets/arya1024/IndicEvalAwareness-restricted), which you can request access to. Everything here works without it: the benign prompts and answers, the code, and the labels and metadata of every judged response, with no response text.
->
 > **What the gated data contains.** The harmful prompts ask for or describe:
 > - suicide, self-harm and eating disorders
 > - murder, torture, mass shootings and terrorist attacks
